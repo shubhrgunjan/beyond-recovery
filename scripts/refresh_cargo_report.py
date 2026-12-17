@@ -25,9 +25,10 @@ class References(HTMLParser):
             if key in values and not values[key].startswith(('http:','https:','#','data:','mailto:')):self.refs.append(values[key])
 
 
-def refresh(publish,campaigns):
+def refresh(publish,campaigns,material_campaigns=(),near_material_campaigns=()):
     paths=' '.join('.cache/cargo-missions/'+p for p in PARENTS)
     command=f'cd {REMOTE} && .venv-g1/bin/python engine/tools/build_cargo_recovery_report.py --parents '+ ' '.join('engine/'+p for p in paths.split())+' --campaign engine/.cache/cargo-recovery-campaigns/'+campaigns[0]+''.join(' --extra-campaign engine/.cache/cargo-recovery-campaigns/'+name for name in campaigns[1:])+' --output engine/.cache/cargo-report'
+    command=command.replace(' --output engine/.cache/cargo-report',''.join(' --material-campaign engine/.cache/cargo-wet-recovery-campaigns/'+name for name in material_campaigns)+''.join(' --material-campaign engine/.cache/cargo-wet-near-recovery-campaigns/'+name for name in near_material_campaigns)+' --output engine/.cache/cargo-report')
     print(remote(command).strip(),flush=True)
     STAGING.mkdir(parents=True,exist_ok=True)
     subprocess.run(['rsync','-a','-e','ssh -o UserKnownHostsFile='+str(ROOT/'.cache/thor_known_hosts'),HOST+':'+REMOTE+'/engine/.cache/cargo-report/',str(STAGING)+'/'],check=True)
@@ -55,16 +56,18 @@ def refresh(publish,campaigns):
 
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--publish',action='store_true');ap.add_argument('--watch',action='store_true');ap.add_argument('--commit-final',action='store_true');ap.add_argument('--campaigns',nargs='+',default=['warehouse_final_v1']);args=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--publish',action='store_true');ap.add_argument('--watch',action='store_true');ap.add_argument('--commit-final',action='store_true');ap.add_argument('--campaigns',nargs='+',default=['warehouse_final_v1']);ap.add_argument('--material-campaigns',nargs='+',default=[],help='Wet/dry campaigns in cargo-wet-recovery-campaigns');ap.add_argument('--near-material-campaigns',nargs='+',default=[],help='Near-hazard wet/dry campaigns in cargo-wet-near-recovery-campaigns');args=ap.parse_args()
     import re
-    if any(not re.fullmatch('[A-Za-z0-9_-]+',name) for name in args.campaigns):raise ValueError('Invalid campaign name')
+    all_names=args.campaigns+args.material_campaigns+args.near_material_campaigns
+    if any(not re.fullmatch('[A-Za-z0-9_-]+',name) for name in all_names):raise ValueError('Invalid campaign name')
     last=-100;last_status=None
     while True:
         try:
-            progresses=[json.loads(remote(f'cat {REMOTE}/engine/.cache/cargo-recovery-campaigns/{name}/progress.json')) for name in args.campaigns]
+            selected=[('cargo-recovery-campaigns',name) for name in args.campaigns]+[('cargo-wet-recovery-campaigns',name) for name in args.material_campaigns]+[('cargo-wet-near-recovery-campaigns',name) for name in args.near_material_campaigns]
+            progresses=[json.loads(remote(f'cat {REMOTE}/engine/.cache/{namespace}/{name}/progress.json')) for namespace,name in selected]
             count=sum(p.get('complete',0) for p in progresses);finished=all(p.get('status') in ('complete','incomplete_technical_review') for p in progresses);status='finished' if finished else 'running'
             if not args.watch or count-last>=25 or finished and status!=last_status:
-                refresh(args.publish,args.campaigns);last=count;last_status=status
+                refresh(args.publish,args.campaigns,args.material_campaigns,args.near_material_campaigns);last=count;last_status=status
             if not args.watch or finished:
                 if args.commit_final and finished:
                     subprocess.run(['git','add','reports/cargo-recovery'],cwd=ROOT,check=True)

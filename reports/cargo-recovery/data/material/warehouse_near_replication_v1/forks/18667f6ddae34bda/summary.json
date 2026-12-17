@@ -1,0 +1,451 @@
+{
+  "absolute_task_clock_at_intervention_s": 305.3799999997921,
+  "advance_seconds": 4.0,
+  "deadline_control": false,
+  "effective_deadline_s": 900.0,
+  "final_object": {
+    "bottom_height_m": 0.7601550193802746,
+    "broad_hand_normal_force_n": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "contact_bodies": [
+      "delivery_Adjustable_Table"
+    ],
+    "hand_normal_force_n": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "hand_world_force_n": {
+      "left": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "right": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "position": [
+      6.407030211025354,
+      23.98618152524538,
+      0.8601550193918913
+    ],
+    "quat": [
+      0.9984041903100731,
+      -2.785582086717548e-12,
+      -4.948621408666892e-11,
+      -0.05647187593206731
+    ],
+    "support_contacts": [
+      "delivery_Adjustable_Table"
+    ],
+    "velocity": [
+      2.4145793489854497e-10,
+      -2.7337341289183954e-11,
+      2.4139822091754617e-14,
+      -3.2749744506082435e-13,
+      1.287952363960025e-09,
+      7.772175578814857e-18
+    ]
+  },
+  "final_phase": "verify",
+  "final_route_index": 9,
+  "first_task_resumption_s_after_fork": 9.379999999991469,
+  "first_wet_contact_s_after_fork": 0.49999999999954525,
+  "force_magnitude_n": 160.0,
+  "fork_elapsed_s": 186.27999999983058,
+  "id": "18667f6ddae34bda",
+  "impulse_magnitude_ns": 32.0,
+  "impulse_sign_base_local_y": -1,
+  "intervention_checkpoint_digest": "f9dbdf59624178c464430d30908d40b2d4d3ad59a2a66816ee2f2706f5993199",
+  "intervention_checkpoint_path": "intervention-checkpoint",
+  "last_trace_sample": {
+    "actuator_force": [
+      4.344981113355519,
+      -1.1733779382469118,
+      0.7500647145944114,
+      -12.813341868478208,
+      1.7485041180258059,
+      0.538688855252802,
+      4.644034057614141,
+      0.2818842536810441,
+      -0.10155421716959787,
+      -12.783141884123175,
+      1.9599948667021667,
+      -0.17034259505128027,
+      0.11332204874676044,
+      0.03188371892076358,
+      -11.2513210297122,
+      -4.0303534724417895,
+      5.344322601802432,
+      0.7980529801489228,
+      -2.6641683142023678,
+      -0.5977929396173138,
+      -1.0371617331830487,
+      0.04640121133263608,
+      -0.07601024102489032,
+      0.30432372391983487,
+      0.200312153055093,
+      0.038866429301776056,
+      0.03359211668983561,
+      0.03871412693815152,
+      0.033592311746436565,
+      -5.908754117946705,
+      -7.261988669385786,
+      -0.8699816809259131,
+      -3.4384132115401576,
+      0.2827715966239291,
+      -1.0510769924761378,
+      -0.37714896657281716,
+      -0.10669042516818983,
+      -0.30137204029681736,
+      -0.20195998135905402,
+      -0.03645219735797998,
+      -0.033171733115529047,
+      -0.03619020784888815,
+      -0.03316476211534817
+    ],
+    "base_height_m": 0.7470975086301956,
+    "command": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "elapsed_s": 186.2599999998306,
+    "motor_utilization_max": 0.8587791069687821,
+    "phase": "verify",
+    "placement": {
+      "criteria": {
+        "active_upward_tabletop_contact": true,
+        "all_eight_box_corners_inside_inset_footprint": true,
+        "angular_speed_below_0_10_radps": true,
+        "box_bottom_near_tabletop_plane": true,
+        "box_upright_under_15_deg": true,
+        "hands_released_below_1n": true,
+        "linear_speed_below_0_025_mps": true,
+        "robot_released_below_1n": true
+      },
+      "object": {
+        "angular_speed_radps": 6.445653868883103e-10,
+        "bottom_plane_delta_m": -3.200964156413466e-05,
+        "box_bottom_z_m": 0.7601550193833415,
+        "corner_inside_inset": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "corners_world_m": [
+          [
+            6.281944914916322,
+            23.859478452285746,
+            0.7601550193833415
+          ],
+          [
+            6.281944914900879,
+            23.859478452287494,
+            0.9601550193833414
+          ],
+          [
+            6.313518699152859,
+            24.137692571533826,
+            0.7601550193833466
+          ],
+          [
+            6.313518699137417,
+            24.137692571535574,
+            0.9601550193833466
+          ],
+          [
+            6.500541722896955,
+            23.834670478957037,
+            0.7601550194004372
+          ],
+          [
+            6.500541722881512,
+            23.834670478958785,
+            0.9601550194004371
+          ],
+          [
+            6.532115507133493,
+            24.112884598205117,
+            0.7601550194004424
+          ],
+          [
+            6.53211550711805,
+            24.112884598206865,
+            0.9601550194004422
+          ]
+        ],
+        "hand_normal_force_n": {
+          "left": 0.0,
+          "right": 0.0
+        },
+        "linear_speed_mps": 1.9858272949803417e-10,
+        "name": "cargo_box",
+        "position_m": [
+          6.407030211017186,
+          23.986181525246305,
+          0.8601550193918919
+        ],
+        "quaternion_wxyz": [
+          0.9984041903100731,
+          -2.184868259744122e-12,
+          -3.879240363402126e-11,
+          -0.05647187593206731
+        ],
+        "robot_contact_body_names": [],
+        "robot_contact_normal_force_n": 0.0,
+        "robot_contact_normal_force_n_by_body": {},
+        "upright_angle_deg": 1.9090959104164224e-06
+      },
+      "qualified_sample": true,
+      "robot_contacts": [],
+      "surface": {
+        "area_m2": 0.8867524085162586,
+        "geom_ids": [
+          233
+        ],
+        "plane_z_m": 0.7601870290249056,
+        "polygon_xy_m": [
+          [
+            6.243054040670393,
+            23.251459635624727
+          ],
+          [
+            6.243465163707731,
+            23.247054852375825
+          ],
+          [
+            6.244698503017424,
+            23.24279669655307
+          ],
+          [
+            6.246754118204115,
+            23.239126004109224
+          ],
+          [
+            6.249455758333204,
+            23.23574904335483
+          ],
+          [
+            6.252803453207014,
+            23.232959307560762
+          ],
+          [
+            6.2566210114955885,
+            23.230903662571748
+          ],
+          [
+            6.260732212066649,
+            23.229728974232515
+          ],
+          [
+            6.2651957654952986,
+            23.229288615116914
+          ],
+          [
+            6.8148042345047,
+            23.229288615116914
+          ],
+          [
+            6.81926778793335,
+            23.229728974232515
+          ],
+          [
+            6.823379018306732,
+            23.230903662571748
+          ],
+          [
+            6.827196546792984,
+            23.232959307560762
+          ],
+          [
+            6.830544241666794,
+            23.23574904335483
+          ],
+          [
+            6.833245881795883,
+            23.239126004109224
+          ],
+          [
+            6.8353014969825745,
+            23.24279669655307
+          ],
+          [
+            6.836534836292267,
+            23.247054852375825
+          ],
+          [
+            6.836945959329605,
+            23.251459635624727
+          ],
+          [
+            6.836945959329605,
+            24.700950659642068
+          ],
+          [
+            6.836534836292267,
+            24.70535544289097
+          ],
+          [
+            6.8353014969825745,
+            24.709613598713723
+          ],
+          [
+            6.833245881795883,
+            24.71328429115757
+          ],
+          [
+            6.830544241666794,
+            24.716661251911965
+          ],
+          [
+            6.827196546792984,
+            24.719450987706033
+          ],
+          [
+            6.823379018306732,
+            24.721506632695046
+          ],
+          [
+            6.81926778793335,
+            24.72268132103428
+          ],
+          [
+            6.8148042345047,
+            24.72312179935917
+          ],
+          [
+            6.2651957654952986,
+            24.72312179935917
+          ],
+          [
+            6.260732212066649,
+            24.72268132103428
+          ],
+          [
+            6.2566210114955885,
+            24.721506632695046
+          ],
+          [
+            6.252803453207014,
+            24.719450987706033
+          ],
+          [
+            6.249455758333204,
+            24.716661251911965
+          ],
+          [
+            6.246754118204115,
+            24.71328429115757
+          ],
+          [
+            6.244698503017424,
+            24.709613598713723
+          ],
+          [
+            6.243465163707731,
+            24.70535544289097
+          ],
+          [
+            6.243054040670393,
+            24.700950659642068
+          ]
+        ]
+      },
+      "thresholds": {
+        "bottom_plane_delta_range_m": [
+          -0.01,
+          0.02
+        ],
+        "footprint_inset_m": 0.01,
+        "maximum_angular_speed_radps": 0.1,
+        "maximum_hand_force_n": 1.0,
+        "maximum_linear_speed_mps": 0.025,
+        "maximum_upright_angle_deg": 15.0,
+        "surface_contact_plane_tolerance_m": 0.01
+      },
+      "upward_tabletop_contacts": [
+        {
+          "contact_id": 16,
+          "position_m": [
+            6.313518699152859,
+            24.137692571533826,
+            0.7601710242041262
+          ],
+          "table_geom_id": 233,
+          "table_geom_name": "delivery_GS_Desk_Top.001_0_0_visual_collision_0",
+          "upward_force_n": 4.90500000409125
+        },
+        {
+          "contact_id": 17,
+          "position_m": [
+            6.532115507133493,
+            24.112884598205117,
+            0.760171024212674
+          ],
+          "table_geom_id": 233,
+          "table_geom_name": "delivery_GS_Desk_Top.001_0_0_visual_collision_0",
+          "upward_force_n": 4.904999995911215
+        },
+        {
+          "contact_id": 18,
+          "position_m": [
+            6.500541722896955,
+            23.834670478957037,
+            0.7601710242126714
+          ],
+          "table_geom_id": 233,
+          "table_geom_name": "delivery_GS_Desk_Top.001_0_0_visual_collision_0",
+          "upward_force_n": 4.904999995915017
+        },
+        {
+          "contact_id": 19,
+          "position_m": [
+            6.281944914916322,
+            23.859478452285746,
+            0.7601710242041235
+          ],
+          "table_geom_id": 233,
+          "table_geom_name": "delivery_GS_Desk_Top.001_0_0_visual_collision_0",
+          "upward_force_n": 4.9050000040950525
+        }
+      ]
+    },
+    "recovery_phase": "mission_policy",
+    "route_arc_m": 47.22339185061066,
+    "route_index": 9,
+    "t": 494.63999999962266,
+    "task_time_s": 491.6399999996227,
+    "tilt_deg": 3.036114889661289,
+    "type": "sample",
+    "wet_contacts": []
+  },
+  "limitation": "Bounded engineering fork with finite native G1 inference and privileged IK; no hardware, VLA, general recovery, or causal controller comparison claim.",
+  "max_motor_utilization": 0.8587791069687821,
+  "max_tilt_deg": 10.541705294962535,
+  "min_payload_bottom_height_m": 0.7592773705554732,
+  "original_deadline_s": 900.0,
+  "original_mission_completed": true,
+  "outcome": "completed",
+  "parent_checkpoint": "restricted_rough_approach",
+  "parent_checkpoint_digest": "b58454fdfa41d43dc71430527b96c4d495c714e995cba9f9dbe04c85cac39fb8",
+  "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/5e4d72e502b745f2",
+  "pre_roll_sample_count": 99,
+  "pre_roll_trace": "pre-roll-trace.jsonl",
+  "recovery": "backstep",
+  "task_clock_s": 491.6599999996227,
+  "task_resumption_rule": "first sample after intervention with route-arc advance >=0.5 m from fork, tilt <20 deg, and retained payload (bottom >0.5 m, unsupported, and both hand normal forces >1 N)",
+  "terminal_checkpoint_digest": "9e25880dc1ece5a258e6a342220ca97c8455bb80b5b44cb3cb84c2d27f2f5541",
+  "wet_contact_samples": 46,
+  "wet_mu": 1.0,
+  "zero_force_parent_terminal_native_exact": null
+}

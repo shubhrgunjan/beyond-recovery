@@ -1,0 +1,25 @@
+{
+  "scope": "Exact independent seeded material matching before replication",
+  "pairs": [
+    {
+      "seed": 1,
+      "dry_zero": "953ad65a1d724e6f",
+      "wet_zero": "0c2eedcc074d4e7e",
+      "native_exact": true,
+      "max_native_error": 0.0,
+      "controller_exact": true,
+      "policy_exact": true,
+      "friction_rows_differ": 8
+    },
+    {
+      "seed": 2,
+      "dry_zero": "1b1506acf64d439a",
+      "wet_zero": "3322a2e8c986465c",
+      "native_exact": true,
+      "max_native_error": 0.0,
+      "controller_exact": true,
+      "policy_exact": true,
+      "friction_rows_differ": 8
+    }
+  ]
+}

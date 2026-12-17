@@ -1,0 +1,59 @@
+{
+  "actuator_metric": "Mapped |recorded actuator force| / profile effort limit",
+  "artifacts": {
+    "figure": "cargo-replay-0p02-3p58-trace.png"
+  },
+  "camera": {
+    "azimuth_deg": 135,
+    "distance_m": 2.8,
+    "elevation_deg": -65,
+    "renderer": "twinbench_engine.camera.Camera.draw",
+    "spec": null
+  },
+  "ffprobe": {
+    "avg_frame_rate": "25/1",
+    "codec_name": "h264",
+    "height": 720,
+    "r_frame_rate": "25/1",
+    "width": 1280
+  },
+  "frames": 89,
+  "layout_source": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/e83bfc1f3f36401b/layout.json",
+  "note": "Archived evidence replay. This tool reconstructs recorded poses and runs forward kinematics for rendering; it does not run policy inference or integrate physics.",
+  "outcome": "payload_dropped",
+  "qualification": null,
+  "repeated_source_frame_count": 0,
+  "run_id": "2f7f9b5dd025427e",
+  "source": "archived_native_state_replay",
+  "source_frames_used": 89,
+  "source_sha256": {
+    "layout.json": "c679ad71fcb872f53b8cf0e7610bf45dcd166069f0b4ca9e235d2166c5acd707",
+    "manifest.json": "1c5acd3cb4e7b456a80faa27d6674c9633ddee13d7c7653d5e621574cb4372df",
+    "scene.mjb": "5ad1dd28fe26bab782a15d3228280fcb8c1a2ab309c36cc31d750253e1bb56c0",
+    "summary.json": "a45a2e0cbc692ff27358511dc6acf8ab7911777fd1e38736d3753f5366e11171",
+    "trace.jsonl": "e50b6b8e853f3bae30538c80e34d427215c73539e431186075a62811471c323f"
+  },
+  "source_trace": {
+    "dt_range_s": [
+      0.03999999999996362,
+      0.03999999999996362
+    ],
+    "median_hz": 25.000000000022737,
+    "sample_count": 90
+  },
+  "status": "ready",
+  "video": {
+    "avg_frame_rate": "25/1",
+    "bytes": 784875,
+    "codec": "h264",
+    "file": "cargo-replay-0p02-3p58.mp4",
+    "fps": 25,
+    "height": 720,
+    "playback": "recorded-state replay; nearest saved sample per output timestamp; no interpolation",
+    "width": 1280
+  },
+  "window_elapsed_s": {
+    "end": 3.58,
+    "start": 0.02
+  }
+}

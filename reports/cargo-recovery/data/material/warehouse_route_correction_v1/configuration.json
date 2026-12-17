@@ -1,0 +1,99 @@
+{
+  "id": "warehouse_route_correction_v1",
+  "family": "cargo-wet-near-recovery-campaigns",
+  "cases": [
+    {
+      "parent": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/8eb770c5111c4c8a",
+      "zero_control": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-route-controls/8106b517a4554152",
+      "runner": "run_cargo_route_control.py",
+      "checkpoint": "restricted_rough_approach",
+      "advance_seconds": 4,
+      "impulse_ns": 32,
+      "sign": -1,
+      "recovery": "continue"
+    },
+    {
+      "parent": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/8eb770c5111c4c8a",
+      "zero_control": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-route-controls/8106b517a4554152",
+      "runner": "run_cargo_route_control.py",
+      "checkpoint": "restricted_rough_approach",
+      "advance_seconds": 4,
+      "impulse_ns": 32,
+      "sign": -1,
+      "recovery": "lateral_escape"
+    },
+    {
+      "parent": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/266f750772b84161",
+      "zero_control": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-route-controls/d4d9309074494de5",
+      "runner": "run_cargo_route_control.py",
+      "checkpoint": "restricted_rough_approach",
+      "advance_seconds": 4,
+      "impulse_ns": 32,
+      "sign": -1,
+      "recovery": "backstep"
+    },
+    {
+      "parent": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/266f750772b84161",
+      "zero_control": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-route-controls/d4d9309074494de5",
+      "runner": "run_cargo_route_control.py",
+      "checkpoint": "restricted_rough_approach",
+      "advance_seconds": 4,
+      "impulse_ns": 32,
+      "sign": -1,
+      "recovery": "lateral_escape"
+    }
+  ],
+  "advance_seconds": 4,
+  "checkpoints": [
+    "restricted_rough_approach"
+  ],
+  "recoveries": [
+    "continue",
+    "backstep",
+    "lateral_escape"
+  ],
+  "impulses_ns": [
+    32
+  ],
+  "sign": -1,
+  "scope": "Isolated waypoint engineering ablation; selected diagnostics, not a complete five-option bank",
+  "parents": {
+    "8eb770c5111c4c8a": {
+      "path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/8eb770c5111c4c8a",
+      "wet_mu": 1.0,
+      "seed": 0,
+      "model_sha256": "26c31c0292e5f358e7c78866803b6b250d5c1e3233833ead4be3e476949f42d2"
+    },
+    "266f750772b84161": {
+      "path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/266f750772b84161",
+      "wet_mu": 0.2,
+      "seed": 0,
+      "model_sha256": "5ad1dd28fe26bab782a15d3228280fcb8c1a2ab309c36cc31d750253e1bb56c0"
+    }
+  },
+  "zero_controls": [
+    {
+      "parent": "8eb770c5111c4c8a",
+      "zero_control": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-route-controls/8106b517a4554152",
+      "checkpoint": "restricted_rough_approach",
+      "advance_seconds": 4,
+      "native_arrays_equal": true,
+      "max_native_error": 0,
+      "zero_summary_sha256": "683a6f0ce92a371e1af4a970a3430b0f30b5bc2f98449667eb41412e9061694b"
+    },
+    {
+      "parent": "266f750772b84161",
+      "zero_control": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-route-controls/d4d9309074494de5",
+      "checkpoint": "restricted_rough_approach",
+      "advance_seconds": 4,
+      "native_arrays_equal": true,
+      "max_native_error": 0,
+      "zero_summary_sha256": "8cff6f571953a456655c38003a38102231c287d9295098725abff0eaca4fcaed"
+    }
+  ],
+  "runner_hashes": {
+    "run_cargo_route_control.py": "5dbd84650e10df2eff140e817b4203836ee4bdeed0210721d3404f95797b7d6d"
+  },
+  "plan_sha256": "857f5dd9160865a1ba8e0af67780f1f06a7f824d1129369130a17198a099b75b",
+  "workers": 4
+}

@@ -1,0 +1,207 @@
+{
+  "absolute_task_clock_at_intervention_s": 305.3799999997921,
+  "advance_seconds": 4.0,
+  "deadline_control": false,
+  "effective_deadline_s": 900.0,
+  "final_object": {
+    "bottom_height_m": -3.328707651494012e-05,
+    "broad_hand_normal_force_n": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "contact_bodies": [
+      "world"
+    ],
+    "hand_normal_force_n": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "hand_world_force_n": {
+      "left": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "right": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "position": [
+      -0.5260690678422028,
+      16.906974248836146,
+      0.10996799055024722
+    ],
+    "quat": [
+      -0.4681442257642962,
+      -0.5299450649674564,
+      -0.46815020698422627,
+      0.5299382942388786
+    ],
+    "support_contacts": [
+      "world"
+    ],
+    "velocity": [
+      2.5522433536927047e-11,
+      2.0528101399929105e-10,
+      3.985512324806233e-11,
+      3.461973309093339e-16,
+      3.6273903959791312e-09,
+      -1.0941280275693082e-13
+    ]
+  },
+  "final_phase": "carry",
+  "final_route_index": 5,
+  "first_task_resumption_s_after_fork": 2.299999999997908,
+  "first_wet_contact_s_after_fork": 0.45999999999958163,
+  "force_magnitude_n": 200.0,
+  "fork_elapsed_s": 10.859999999990123,
+  "id": "c67e237d35fe401d",
+  "impulse_magnitude_ns": 40.0,
+  "impulse_sign_base_local_y": -1,
+  "intervention_checkpoint_digest": "f9dbdf59624178c464430d30908d40b2d4d3ad59a2a66816ee2f2706f5993199",
+  "intervention_checkpoint_path": "intervention-checkpoint",
+  "last_trace_sample": {
+    "actuator_force": [
+      -15.863771722048629,
+      -88.0,
+      44.577146288308064,
+      -116.02733673058324,
+      5.279915510200112,
+      1.591941409543601,
+      -88.0,
+      12.650890588162458,
+      26.589976534623396,
+      -45.30228636283089,
+      -2.925497350177917,
+      -1.0240250174317491,
+      -44.15814409891657,
+      14.686639433525507,
+      33.55868501418061,
+      -20.61986428070118,
+      -14.827814578939185,
+      -17.721029142947728,
+      9.903656063180772,
+      0.094114653078748,
+      3.2251752485967566,
+      1.4414184380863564,
+      0.03249369891196122,
+      -0.0489871286029878,
+      -0.030186865798672045,
+      0.08350608472163629,
+      0.22348616720290496,
+      -0.0312583631911828,
+      -0.005917393035190674,
+      -20.112598654242564,
+      -21.40198663759028,
+      -11.983127104572558,
+      14.271522679647063,
+      0.13860948203935028,
+      5.0,
+      0.464785784169679,
+      -0.01850841662747914,
+      0.015809267778603288,
+      0.031136901600568763,
+      0.0001801914606085111,
+      0.0041304787125059405,
+      -0.05018547671010918,
+      -0.07987787050623094
+    ],
+    "base_height_m": 0.15159759557290903,
+    "command": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "elapsed_s": 10.859999999990123,
+    "motor_utilization_max": 1.0,
+    "phase": "carry",
+    "placement": null,
+    "recovery_phase": "continue_policy",
+    "route_arc_m": 31.472221292849085,
+    "route_index": 5,
+    "t": 319.2399999997822,
+    "task_time_s": 316.23999999978224,
+    "tilt_deg": 97.90711453217826,
+    "type": "sample",
+    "wet_contacts": [
+      {
+        "contact_distance_m": -0.0008178304763699958,
+        "contact_force_frame_n": [
+          80.01204988760087,
+          -31.44533994993067,
+          -8.215892100972198,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "effective_mu": 1.0,
+        "geoms": [
+          100,
+          167
+        ],
+        "native_contact_time_s": 319.2374999997822,
+        "normal_force_n": 80.01204988760087,
+        "other_body": "left_wrist_pitch_link",
+        "position_m": [
+          -0.5730885526835228,
+          15.550325362337391,
+          0.009591084761815003
+        ],
+        "tangential_force_n": 32.50092748801983
+      },
+      {
+        "contact_distance_m": -0.0007682267105852177,
+        "contact_force_frame_n": [
+          89.2596545268144,
+          -36.09614313980701,
+          -7.469540187480689,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "effective_mu": 1.0,
+        "geoms": [
+          100,
+          167
+        ],
+        "native_contact_time_s": 319.2374999997822,
+        "normal_force_n": 89.2596545268144,
+        "other_body": "left_wrist_pitch_link",
+        "position_m": [
+          -0.5713230805486806,
+          15.55023597285027,
+          0.009615886644707392
+        ],
+        "tangential_force_n": 36.86089499973957
+      }
+    ]
+  },
+  "limitation": "Bounded engineering fork with finite native G1 inference and privileged IK; no hardware, VLA, general recovery, or causal controller comparison claim.",
+  "max_motor_utilization": 1.0,
+  "max_tilt_deg": 135.3040778544148,
+  "min_payload_bottom_height_m": -0.005581692552282802,
+  "native_reference_terminal_exact": null,
+  "original_deadline_s": 900.0,
+  "original_mission_completed": false,
+  "outcome": "robot_fell",
+  "outcome_matches_reference": null,
+  "parent_checkpoint": "restricted_rough_approach",
+  "parent_checkpoint_digest": "b58454fdfa41d43dc71430527b96c4d495c714e995cba9f9dbe04c85cac39fb8",
+  "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/5e4d72e502b745f2",
+  "pd_substep_counts": {
+    "applies": 2172,
+    "held": 2172,
+    "index": 4344
+  },
+  "pre_roll_sample_count": 99,
+  "pre_roll_trace": "pre-roll-trace.jsonl",
+  "recovery": "continue",
+  "reference_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/dc280d1256d448d0",
+  "task_clock_s": 316.23999999978224,
+  "task_resumption_rule": "first sample after intervention with route-arc advance >=0.5 m from fork, tilt <20 deg, and retained payload (bottom >0.5 m, unsupported, and both hand normal forces >1 N)",
+  "terminal_checkpoint_digest": "5d59e3c3a0150d5659f45bc82f878f05b5de05f12f679b69ff63d0ff04c98cad",
+  "wet_contact_samples": 87,
+  "wet_mu": 1.0
+}

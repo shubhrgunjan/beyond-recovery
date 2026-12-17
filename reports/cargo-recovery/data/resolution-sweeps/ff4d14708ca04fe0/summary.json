@@ -1,0 +1,156 @@
+{
+  "absolute_task_clock_at_intervention_s": 305.3799999997921,
+  "advance_seconds": 4.0,
+  "deadline_control": false,
+  "effective_deadline_s": 900.0,
+  "final_object": {
+    "bottom_height_m": -6.221783300808248e-05,
+    "broad_hand_normal_force_n": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "contact_bodies": [
+      "world"
+    ],
+    "hand_normal_force_n": {
+      "left": 0.0,
+      "right": 0.0
+    },
+    "hand_world_force_n": {
+      "left": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "right": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "position": [
+      -1.4906405236027889,
+      14.693875807605023,
+      0.13425024446261266
+    ],
+    "quat": [
+      0.1047167262364396,
+      -0.7563808077351192,
+      -0.6395777885313683,
+      0.08867205508848951
+    ],
+    "support_contacts": [
+      "world"
+    ],
+    "velocity": [
+      0.0006370187552447904,
+      0.0001923476555457656,
+      -0.002357312141309569,
+      -0.02191352127990075,
+      -0.0013343265274481239,
+      -0.0047272759634492305
+    ]
+  },
+  "final_phase": "carry",
+  "final_route_index": 5,
+  "first_task_resumption_s_after_fork": null,
+  "first_wet_contact_s_after_fork": 0.5000000000109139,
+  "force_magnitude_n": 180.0,
+  "fork_elapsed_s": 14.400000000314321,
+  "id": "ff4d14708ca04fe0",
+  "impulse_magnitude_ns": 36.0,
+  "impulse_sign_base_local_y": -1,
+  "intervention_checkpoint_digest": "362b685b9b0df68b6fdd28303b29dd7dd13df55b67e14503311f588746d41067",
+  "intervention_checkpoint_path": "intervention-checkpoint",
+  "last_trace_sample": {
+    "actuator_force": [
+      18.788474738822046,
+      15.255492059130479,
+      14.651474086065207,
+      -9.127355043588008,
+      -0.5915302416322943,
+      -0.5510823537316187,
+      -53.36049535902527,
+      -43.75917304290339,
+      30.367632167223903,
+      -55.37639741004414,
+      -11.386169368956544,
+      -3.018570967340004,
+      -34.17219016218624,
+      26.27659458224304,
+      -35.735459140749455,
+      2.8036098379430427,
+      3.8232849160241065,
+      1.1600485809175862,
+      3.284411418618115,
+      0.13040827141326036,
+      1.6643180679356395,
+      0.35743408590446907,
+      -0.013750689066423311,
+      -0.00671142532298237,
+      -0.053631847374339056,
+      0.06436523527640423,
+      0.0004403650701065227,
+      0.02018826925936112,
+      0.03354444349264922,
+      -10.208543980689853,
+      5.176174391007089,
+      3.3818806485983144,
+      1.020359768433334,
+      -0.3578942109525568,
+      0.7263967182522861,
+      0.36264375220273026,
+      -0.010888889775054717,
+      -0.023633059537742383,
+      0.008724823280996476,
+      0.008633625105755188,
+      0.0006967616730640675,
+      0.01723617333451059,
+      0.0005362276982030668
+    ],
+    "base_height_m": 0.17761565916026265,
+    "command": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "elapsed_s": 14.380000000313885,
+    "motor_utilization_max": 1.0,
+    "phase": "carry",
+    "placement": null,
+    "recovery_phase": "mission_policy",
+    "route_arc_m": 29.909891193705178,
+    "route_index": 5,
+    "t": 322.76000000010595,
+    "task_time_s": 319.760000000106,
+    "tilt_deg": 124.87700617898898,
+    "type": "sample",
+    "wet_contacts": []
+  },
+  "limitation": "Bounded engineering fork with finite native G1 inference and privileged IK; no hardware, VLA, general recovery, or causal controller comparison claim.",
+  "max_motor_utilization": 1.0,
+  "max_tilt_deg": 137.04167752121575,
+  "min_payload_bottom_height_m": -0.0038594967536955405,
+  "native_reference_terminal_exact": null,
+  "original_deadline_s": 900.0,
+  "original_mission_completed": false,
+  "outcome": "robot_fell",
+  "outcome_matches_reference": null,
+  "parent_checkpoint": "restricted_rough_approach",
+  "parent_checkpoint_digest": "176bcfa4d9ec06295ace4a63a66042d6664173a87dc4a35bd8f30b338ed7a75d",
+  "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/e83bfc1f3f36401b",
+  "pd_substep_counts": {
+    "applies": 2880,
+    "held": 8640,
+    "index": 11520
+  },
+  "pre_roll_sample_count": 99,
+  "pre_roll_trace": "pre-roll-trace.jsonl",
+  "recovery": "lateral_negative",
+  "reference_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/1250e0aa072b4768",
+  "task_clock_s": 319.78000000010644,
+  "task_resumption_rule": "first sample after intervention with route-arc advance >=0.5 m from fork, tilt <20 deg, and retained payload (bottom >0.5 m, unsupported, and both hand normal forces >1 N)",
+  "terminal_checkpoint_digest": "5597c60777280a0bcb04e84a9e5b25bfefd5510ae33cbd70eb773eb13ff2544e",
+  "wet_contact_samples": 221,
+  "wet_mu": 0.2
+}

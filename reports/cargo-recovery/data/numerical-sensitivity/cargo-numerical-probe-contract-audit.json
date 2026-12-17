@@ -1,0 +1,1938 @@
+{
+  "audit": "cargo_fine_timestep_probe_contract",
+  "cases": {
+    "wet_backstep": {
+      "all_non_timestep_protocol_fields_equal": true,
+      "all_placement_criteria_pass": true,
+      "command_phase_transitions_probe": [
+        {
+          "command": [
+            0.17938368360273668,
+            0.023428002884356966,
+            0.0
+          ],
+          "elapsed_s": 0.01999999999998181,
+          "phase": "continue_policy"
+        },
+        {
+          "command": [
+            -0.1,
+            0.0,
+            0.0
+          ],
+          "elapsed_s": 0.25999999999976353,
+          "phase": "backstep"
+        },
+        {
+          "command": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "elapsed_s": 1.7399999999984175,
+          "phase": "recovery_stop"
+        },
+        {
+          "command": [
+            0.18296242825550377,
+            0.17698799351043457,
+            0.0
+          ],
+          "elapsed_s": 3.259999999997035,
+          "phase": "mission_policy"
+        }
+      ],
+      "command_phase_transitions_reference": [
+        {
+          "command": [
+            0.17938368360273668,
+            0.023428002884356966,
+            0.0
+          ],
+          "elapsed_s": 0.01999999999998181,
+          "phase": "continue_policy"
+        },
+        {
+          "command": [
+            -0.1,
+            0.0,
+            0.0
+          ],
+          "elapsed_s": 0.25999999999976353,
+          "phase": "backstep"
+        },
+        {
+          "command": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "elapsed_s": 1.7399999999984175,
+          "phase": "recovery_stop"
+        },
+        {
+          "command": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "elapsed_s": 3.259999999997035,
+          "phase": "mission_policy"
+        }
+      ],
+      "controller_timing_note": "Mission/WBC remains 50 Hz; PD apply is held on alternating .0025 s steps so feedback refresh remains 200 Hz. ctl.tick still advances each physics step; action delay must remain zero.",
+      "fine_control_family": "finer_dt_0.0025_numerical_control",
+      "fine_resolution_dt_s": 0.0025,
+      "first_task_resumption_s_after_fork": 9.019999999991796,
+      "force_vector_and_sign_validation": {
+        "fine_declared_sign": -1,
+        "fine_world_force_vector_n": [
+          159.7933184331178,
+          -4.024332148512064,
+          -7.064002752739685
+        ],
+        "impulse_consistent_with_force_duration": true,
+        "projected_reference_sign_on_saved_local_y": -1,
+        "reference_world_force_vector_n": [
+          159.7933184331178,
+          -4.024332148512064,
+          -7.064002752739685
+        ],
+        "sign_consistent": true,
+        "world_force_vectors_exact_equal": true
+      },
+      "fork_elapsed_s": 183.69999999983293,
+      "intervention_checkpoint_digest": "8671e054c11a07c1933523cfdd60b4b10dd43776042135c8320a455c1228635d",
+      "intervention_schedule_equal": true,
+      "intervention_schedule_probe": [
+        {
+          "command": [
+            -0.1,
+            0.0,
+            0.0
+          ],
+          "elapsed_s": 0.25999999999976353,
+          "phase": "backstep"
+        },
+        {
+          "command": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "elapsed_s": 1.7399999999984175,
+          "phase": "recovery_stop"
+        }
+      ],
+      "intervention_schedule_reference": [
+        {
+          "command": [
+            -0.1,
+            0.0,
+            0.0
+          ],
+          "elapsed_s": 0.25999999999976353,
+          "phase": "backstep"
+        },
+        {
+          "command": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "elapsed_s": 1.7399999999984175,
+          "phase": "recovery_stop"
+        }
+      ],
+      "max_tilt_deg": 9.589212960751599,
+      "min_payload_bottom_height_m": 0.7598531545865999,
+      "mission_hz": 50,
+      "model_option_change_declaration": {
+        "only_model_option_changed": "timestep",
+        "original_dt_s": 0.005,
+        "parent_model_sha256": "5ad1dd28fe26bab782a15d3228280fcb8c1a2ab309c36cc31d750253e1bb56c0",
+        "reference_model_sha256": "5ad1dd28fe26bab782a15d3228280fcb8c1a2ab309c36cc31d750253e1bb56c0",
+        "requested_dt_s": 0.0025,
+        "saved_scene": "resolution-scene.mjb",
+        "saved_scene_sha256": "6583e6fe3079725058b2318685b3f73fed6f4aa060ff43b2d154622f15e8306b"
+      },
+      "model_physics_comparison": {
+        "all_non_timestep_model_fields_equal": true,
+        "counts": {
+          "na": {
+            "equal": true,
+            "reference": 0,
+            "resolution": 0
+          },
+          "nactuator": {
+            "equal": true,
+            "reference": 43,
+            "resolution": 43
+          },
+          "nbody": {
+            "equal": true,
+            "reference": 53,
+            "resolution": 53
+          },
+          "neq": {
+            "equal": true,
+            "reference": 0,
+            "resolution": 0
+          },
+          "ngeom": {
+            "equal": true,
+            "reference": 561,
+            "resolution": 561
+          },
+          "njnt": {
+            "equal": true,
+            "reference": 45,
+            "resolution": 45
+          },
+          "nq": {
+            "equal": true,
+            "reference": 57,
+            "resolution": 57
+          },
+          "nsensor": {
+            "equal": true,
+            "reference": 265,
+            "resolution": 265
+          },
+          "nsite": {
+            "equal": true,
+            "reference": 4,
+            "resolution": 4
+          },
+          "ntendon": {
+            "equal": true,
+            "reference": 0,
+            "resolution": 0
+          },
+          "nu": {
+            "equal": true,
+            "reference": 43,
+            "resolution": 43
+          },
+          "nv": {
+            "equal": true,
+            "reference": 55,
+            "resolution": 55
+          }
+        },
+        "entity_names_equal": {
+          "actuator": true,
+          "body": true,
+          "geom": true,
+          "joint": true
+        },
+        "model_arrays": {
+          "actuator_biasprm": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              43,
+              10
+            ],
+            "shape_resolution": [
+              43,
+              10
+            ]
+          },
+          "actuator_biastype": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              43
+            ],
+            "shape_resolution": [
+              43
+            ]
+          },
+          "actuator_ctrlrange": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              43,
+              2
+            ],
+            "shape_resolution": [
+              43,
+              2
+            ]
+          },
+          "actuator_dyntype": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              43
+            ],
+            "shape_resolution": [
+              43
+            ]
+          },
+          "actuator_forcerange": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              43,
+              2
+            ],
+            "shape_resolution": [
+              43,
+              2
+            ]
+          },
+          "actuator_gainprm": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              43,
+              10
+            ],
+            "shape_resolution": [
+              43,
+              10
+            ]
+          },
+          "actuator_gaintype": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              43
+            ],
+            "shape_resolution": [
+              43
+            ]
+          },
+          "actuator_trnid": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              43,
+              2
+            ],
+            "shape_resolution": [
+              43,
+              2
+            ]
+          },
+          "actuator_trntype": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              43
+            ],
+            "shape_resolution": [
+              43
+            ]
+          },
+          "body_inertia": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              53,
+              3
+            ],
+            "shape_resolution": [
+              53,
+              3
+            ]
+          },
+          "body_ipos": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              53,
+              3
+            ],
+            "shape_resolution": [
+              53,
+              3
+            ]
+          },
+          "body_iquat": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              53,
+              4
+            ],
+            "shape_resolution": [
+              53,
+              4
+            ]
+          },
+          "body_mass": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              53
+            ],
+            "shape_resolution": [
+              53
+            ]
+          },
+          "body_parentid": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              53
+            ],
+            "shape_resolution": [
+              53
+            ]
+          },
+          "dof_armature": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              55
+            ],
+            "shape_resolution": [
+              55
+            ]
+          },
+          "dof_damping": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              55
+            ],
+            "shape_resolution": [
+              55
+            ]
+          },
+          "dof_frictionloss": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              55
+            ],
+            "shape_resolution": [
+              55
+            ]
+          },
+          "geom_bodyid": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561
+            ],
+            "shape_resolution": [
+              561
+            ]
+          },
+          "geom_conaffinity": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561
+            ],
+            "shape_resolution": [
+              561
+            ]
+          },
+          "geom_condim": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561
+            ],
+            "shape_resolution": [
+              561
+            ]
+          },
+          "geom_contype": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561
+            ],
+            "shape_resolution": [
+              561
+            ]
+          },
+          "geom_friction": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561,
+              3
+            ],
+            "shape_resolution": [
+              561,
+              3
+            ]
+          },
+          "geom_pos": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561,
+              3
+            ],
+            "shape_resolution": [
+              561,
+              3
+            ]
+          },
+          "geom_priority": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561
+            ],
+            "shape_resolution": [
+              561
+            ]
+          },
+          "geom_quat": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561,
+              4
+            ],
+            "shape_resolution": [
+              561,
+              4
+            ]
+          },
+          "geom_size": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561,
+              3
+            ],
+            "shape_resolution": [
+              561,
+              3
+            ]
+          },
+          "geom_solimp": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561,
+              5
+            ],
+            "shape_resolution": [
+              561,
+              5
+            ]
+          },
+          "geom_solref": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561,
+              2
+            ],
+            "shape_resolution": [
+              561,
+              2
+            ]
+          },
+          "geom_type": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561
+            ],
+            "shape_resolution": [
+              561
+            ]
+          },
+          "jnt_bodyid": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              45
+            ],
+            "shape_resolution": [
+              45
+            ]
+          },
+          "jnt_dofadr": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              45
+            ],
+            "shape_resolution": [
+              45
+            ]
+          },
+          "jnt_limited": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              45
+            ],
+            "shape_resolution": [
+              45
+            ]
+          },
+          "jnt_qposadr": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              45
+            ],
+            "shape_resolution": [
+              45
+            ]
+          },
+          "jnt_range": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              45,
+              2
+            ],
+            "shape_resolution": [
+              45,
+              2
+            ]
+          },
+          "jnt_type": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              45
+            ],
+            "shape_resolution": [
+              45
+            ]
+          }
+        },
+        "only_timestep_differs": true,
+        "options": {
+          "ccd_iterations": {
+            "equal": true,
+            "reference": 35,
+            "resolution": 35
+          },
+          "ccd_tolerance": {
+            "equal": true,
+            "reference": 1e-06,
+            "resolution": 1e-06
+          },
+          "cone": {
+            "equal": true,
+            "reference": 0,
+            "resolution": 0
+          },
+          "density": {
+            "equal": true,
+            "reference": 0.0,
+            "resolution": 0.0
+          },
+          "disableactuator": {
+            "equal": true,
+            "reference": 0,
+            "resolution": 0
+          },
+          "disableflags": {
+            "equal": true,
+            "reference": 0,
+            "resolution": 0
+          },
+          "enableflags": {
+            "equal": true,
+            "reference": 0,
+            "resolution": 0
+          },
+          "gravity": {
+            "equal": true,
+            "reference": [
+              0.0,
+              0.0,
+              -9.81
+            ],
+            "resolution": [
+              0.0,
+              0.0,
+              -9.81
+            ]
+          },
+          "impratio": {
+            "equal": true,
+            "reference": 1.0,
+            "resolution": 1.0
+          },
+          "integrator": {
+            "equal": true,
+            "reference": 0,
+            "resolution": 0
+          },
+          "iterations": {
+            "equal": true,
+            "reference": 100,
+            "resolution": 100
+          },
+          "jacobian": {
+            "equal": true,
+            "reference": 2,
+            "resolution": 2
+          },
+          "ls_iterations": {
+            "equal": true,
+            "reference": 50,
+            "resolution": 50
+          },
+          "ls_tolerance": {
+            "equal": true,
+            "reference": 0.01,
+            "resolution": 0.01
+          },
+          "magnetic": {
+            "equal": true,
+            "reference": [
+              0.0,
+              -0.5,
+              0.0
+            ],
+            "resolution": [
+              0.0,
+              -0.5,
+              0.0
+            ]
+          },
+          "noslip_iterations": {
+            "equal": true,
+            "reference": 0,
+            "resolution": 0
+          },
+          "noslip_tolerance": {
+            "equal": true,
+            "reference": 1e-06,
+            "resolution": 1e-06
+          },
+          "o_friction": {
+            "equal": true,
+            "reference": [
+              1.0,
+              1.0,
+              0.005,
+              0.0001,
+              0.0001
+            ],
+            "resolution": [
+              1.0,
+              1.0,
+              0.005,
+              0.0001,
+              0.0001
+            ]
+          },
+          "o_margin": {
+            "equal": true,
+            "reference": 0.0,
+            "resolution": 0.0
+          },
+          "o_solimp": {
+            "equal": true,
+            "reference": [
+              0.9,
+              0.95,
+              0.001,
+              0.5,
+              2.0
+            ],
+            "resolution": [
+              0.9,
+              0.95,
+              0.001,
+              0.5,
+              2.0
+            ]
+          },
+          "o_solref": {
+            "equal": true,
+            "reference": [
+              0.02,
+              1.0
+            ],
+            "resolution": [
+              0.02,
+              1.0
+            ]
+          },
+          "sdf_initpoints": {
+            "equal": true,
+            "reference": 40,
+            "resolution": 40
+          },
+          "sdf_iterations": {
+            "equal": true,
+            "reference": 10,
+            "resolution": 10
+          },
+          "sleep_tolerance": {
+            "equal": true,
+            "reference": 0.001,
+            "resolution": 0.001
+          },
+          "solver": {
+            "equal": true,
+            "reference": 2,
+            "resolution": 2
+          },
+          "timestep": {
+            "only_option_changed": true,
+            "reference": 0.005,
+            "resolution": 0.0025
+          },
+          "tolerance": {
+            "equal": true,
+            "reference": 1e-08,
+            "resolution": 1e-08
+          },
+          "viscosity": {
+            "equal": true,
+            "reference": 0.0,
+            "resolution": 0.0
+          },
+          "wind": {
+            "equal": true,
+            "reference": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resolution": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "reference_scene_sha256": "5ad1dd28fe26bab782a15d3228280fcb8c1a2ab309c36cc31d750253e1bb56c0",
+        "resolution_scene_sha256": "6583e6fe3079725058b2318685b3f73fed6f4aa060ff43b2d154622f15e8306b"
+      },
+      "native_exact_replay_id": "7fa19aa90fdf4d36",
+      "native_reference_dt_s": 0.005,
+      "native_replay_exact_to_reference": true,
+      "native_replay_terminal_digest_matches_reference": true,
+      "parent_checkpoint_digest": "e0a38f5a8abac898c6a8847716fb076403089d007a540259f5b076efc23633fd",
+      "parent_model_sha256": "5ad1dd28fe26bab782a15d3228280fcb8c1a2ab309c36cc31d750253e1bb56c0",
+      "pd_hz": 200,
+      "pd_substep_counts": {
+        "applies_equal_holds": true,
+        "count_matches_elapsed_physics_steps": true,
+        "fine_declared_pd_update_hz": 200,
+        "fine_policy_update_hz": 50,
+        "held_torque_substeps": 36740,
+        "inferred_apply_hz": 200.0000000001819,
+        "native_policy_update_hz": 50,
+        "native_replay_declared_pd_update_hz": 200,
+        "physics_substeps": 73480,
+        "torque_recomputations": 36740
+      },
+      "placement_criteria": {
+        "active_upward_tabletop_contact": true,
+        "all_eight_box_corners_inside_inset_footprint": true,
+        "angular_speed_below_0_10_radps": true,
+        "box_bottom_near_tabletop_plane": true,
+        "box_upright_under_15_deg": true,
+        "hands_released_below_1n": true,
+        "linear_speed_below_0_025_mps": true,
+        "robot_released_below_1n": true
+      },
+      "probe_id": "f80cfd2ee82042aa",
+      "probe_outcome": "completed",
+      "probe_parent_run": "266f750772b84161",
+      "probe_status": "complete",
+      "protocol_field_comparison": {
+        "advance_seconds": {
+          "all_equal": true,
+          "native_replay": 4.0,
+          "probe": 4.0,
+          "reference": 4.0
+        },
+        "effective_deadline_s_from_pick_start": {
+          "all_equal": true,
+          "native_replay": 900.0,
+          "probe": 900.0,
+          "reference": 900.0
+        },
+        "force_duration_s": {
+          "all_equal": true,
+          "native_replay": 0.2,
+          "probe": 0.2,
+          "reference": 0.2
+        },
+        "force_magnitude_n": {
+          "all_equal": true,
+          "native_replay": 160.0,
+          "probe": 160.0,
+          "reference": 160.0
+        },
+        "impulse_magnitude_ns": {
+          "all_equal": true,
+          "native_replay": 32.0,
+          "probe": 32.0,
+          "reference": 32.0
+        },
+        "mission_update_hz": {
+          "all_equal": true,
+          "native_replay": 50,
+          "probe": 50,
+          "reference": 50
+        },
+        "original_deadline_s_from_pick_start": {
+          "all_equal": true,
+          "native_replay": 900.0,
+          "probe": 900.0,
+          "reference": 900.0
+        },
+        "recovery": {
+          "all_equal": true,
+          "native_replay": "backstep",
+          "probe": "backstep",
+          "reference": "backstep"
+        },
+        "trace_hz": {
+          "all_equal": true,
+          "native_replay": 25,
+          "probe": 25,
+          "reference": 25
+        },
+        "wet_mu": {
+          "all_equal": true,
+          "native_replay": 0.2,
+          "probe": 0.2,
+          "reference": 0.2
+        },
+        "world_force_vector_n": {
+          "all_equal": true,
+          "native_replay": [
+            159.7933184331178,
+            -4.024332148512064,
+            -7.064002752739685
+          ],
+          "probe": [
+            159.7933184331178,
+            -4.024332148512064,
+            -7.064002752739685
+          ],
+          "reference": [
+            159.7933184331178,
+            -4.024332148512064,
+            -7.064002752739685
+          ]
+        }
+      },
+      "reference_intervention_digest_equal": true,
+      "reference_outcome": "robot_fell",
+      "reference_run_id": "a73b969be64640ad",
+      "reference_wet_patch_contacts": {
+        "contact_bodies": [
+          "right_ankle_roll_link"
+        ],
+        "contact_records": 52,
+        "effective_mu_values": [
+          0.2
+        ],
+        "first_contact_elapsed_s": 0.5399999999995089,
+        "last_contact_elapsed_s": 2.419999999997799,
+        "peak_normal_force_n": 1447.7681721505517,
+        "peak_tangential_force_n": 240.83895805591732,
+        "trace_samples": 253
+      },
+      "runner_sha256": "8eb9da1c375ee8141e5fcd63e7e5033d80d1772bcfb5a584cf9f7174245ceff1",
+      "source_hashes": {
+        "twinbench_engine/cargo.py": "c2c5dd2e4de695bfc63c964081137a0a29767aef8083ea1e6a742a537db3812e",
+        "twinbench_engine/cargo_mission.py": "11326508019f6a935ef7d0164d3f063d9b5e58c9deabfc7aa3ed4f0042c825df",
+        "twinbench_engine/cargo_placement.py": "33d14ed45e14e67708d3fcb3b50761cab921ddefcb15e317d51cd4c0ac589e14",
+        "twinbench_engine/cargo_wet_mission.py": "311039a5e057b407b698bcd386c0f6e8e4abe7a125c8068799cc5c004ebe81f7",
+        "twinbench_engine/control.py": "227d047e4173aca8feca496f9d5e503b0976f67d61fbf938d176bf90851f635a",
+        "twinbench_engine/g1_wbc.py": "b5f48722b8e31cc5bb41c4834378551412c4195e8b33cc38c6cb8f1340269fe2",
+        "twinbench_engine/recovery_checkpoint.py": "479694f1be2a6a26b35146bcd5c205b843b731d698111b087b47d513e119237e",
+        "twinbench_engine/sim.py": "56cbf67080db85170e7e59d7a33c75ddc0ecfcd3c550d6b32d307f2c690e88cc",
+        "twinbench_engine/task_assets.py": "d59e7f163ce19330c87e220b906bc5610e7dfcda684630c0a064008c73e2ea9a"
+      },
+      "wbc_hz": 50,
+      "wet_patch_contacts": {
+        "contact_bodies": [
+          "right_ankle_roll_link"
+        ],
+        "contact_records": 23,
+        "effective_mu_values": [
+          0.2
+        ],
+        "first_contact_elapsed_s": 0.5399999999995089,
+        "last_contact_elapsed_s": 0.9799999999991087,
+        "peak_normal_force_n": 290.45295888471037,
+        "peak_tangential_force_n": 58.09059177694208,
+        "trace_samples": 4593
+      }
+    },
+    "wet_stop": {
+      "all_non_timestep_protocol_fields_equal": true,
+      "all_placement_criteria_pass": true,
+      "command_phase_transitions_probe": [
+        {
+          "command": [
+            0.1798252162645232,
+            0.007937024688545131,
+            0.050497704631515906
+          ],
+          "elapsed_s": 0.01999999999998181,
+          "phase": "continue_policy"
+        },
+        {
+          "command": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "elapsed_s": 0.25999999999976353,
+          "phase": "recovery_stop"
+        },
+        {
+          "command": [
+            0.17146104981307236,
+            0.18,
+            0.051017872652496424
+          ],
+          "elapsed_s": 2.2599999999979445,
+          "phase": "mission_policy"
+        }
+      ],
+      "command_phase_transitions_reference": [
+        {
+          "command": [
+            0.1798252162645232,
+            0.007937024688545131,
+            0.050497704631515906
+          ],
+          "elapsed_s": 0.01999999999998181,
+          "phase": "continue_policy"
+        },
+        {
+          "command": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "elapsed_s": 0.25999999999976353,
+          "phase": "recovery_stop"
+        },
+        {
+          "command": [
+            0.2171152039765914,
+            0.1328946507659473,
+            -0.25974775561432994
+          ],
+          "elapsed_s": 2.2599999999979445,
+          "phase": "mission_policy"
+        }
+      ],
+      "controller_timing_note": "Mission/WBC remains 50 Hz; PD apply is held on alternating .0025 s steps so feedback refresh remains 200 Hz. ctl.tick still advances each physics step; action delay must remain zero.",
+      "fine_control_family": "finer_dt_0.0025_numerical_control",
+      "fine_resolution_dt_s": 0.0025,
+      "first_task_resumption_s_after_fork": 7.539999999993142,
+      "force_vector_and_sign_validation": {
+        "fine_declared_sign": -1,
+        "fine_world_force_vector_n": [
+          159.82018260260264,
+          -7.107844847061209,
+          -2.64343989923989
+        ],
+        "impulse_consistent_with_force_duration": true,
+        "projected_reference_sign_on_saved_local_y": -1,
+        "reference_world_force_vector_n": [
+          159.82018260260264,
+          -7.107844847061209,
+          -2.64343989923989
+        ],
+        "sign_consistent": true,
+        "world_force_vectors_exact_equal": true
+      },
+      "fork_elapsed_s": 180.83999999983553,
+      "intervention_checkpoint_digest": "362b685b9b0df68b6fdd28303b29dd7dd13df55b67e14503311f588746d41067",
+      "intervention_schedule_equal": true,
+      "intervention_schedule_probe": [
+        {
+          "command": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "elapsed_s": 0.25999999999976353,
+          "phase": "recovery_stop"
+        }
+      ],
+      "intervention_schedule_reference": [
+        {
+          "command": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "elapsed_s": 0.25999999999976353,
+          "phase": "recovery_stop"
+        }
+      ],
+      "max_tilt_deg": 10.84279742129807,
+      "min_payload_bottom_height_m": 0.7547973105292605,
+      "mission_hz": 50,
+      "model_option_change_declaration": {
+        "only_model_option_changed": "timestep",
+        "original_dt_s": 0.005,
+        "parent_model_sha256": "5ad1dd28fe26bab782a15d3228280fcb8c1a2ab309c36cc31d750253e1bb56c0",
+        "reference_model_sha256": "5ad1dd28fe26bab782a15d3228280fcb8c1a2ab309c36cc31d750253e1bb56c0",
+        "requested_dt_s": 0.0025,
+        "saved_scene": "resolution-scene.mjb",
+        "saved_scene_sha256": "6583e6fe3079725058b2318685b3f73fed6f4aa060ff43b2d154622f15e8306b"
+      },
+      "model_physics_comparison": {
+        "all_non_timestep_model_fields_equal": true,
+        "counts": {
+          "na": {
+            "equal": true,
+            "reference": 0,
+            "resolution": 0
+          },
+          "nactuator": {
+            "equal": true,
+            "reference": 43,
+            "resolution": 43
+          },
+          "nbody": {
+            "equal": true,
+            "reference": 53,
+            "resolution": 53
+          },
+          "neq": {
+            "equal": true,
+            "reference": 0,
+            "resolution": 0
+          },
+          "ngeom": {
+            "equal": true,
+            "reference": 561,
+            "resolution": 561
+          },
+          "njnt": {
+            "equal": true,
+            "reference": 45,
+            "resolution": 45
+          },
+          "nq": {
+            "equal": true,
+            "reference": 57,
+            "resolution": 57
+          },
+          "nsensor": {
+            "equal": true,
+            "reference": 265,
+            "resolution": 265
+          },
+          "nsite": {
+            "equal": true,
+            "reference": 4,
+            "resolution": 4
+          },
+          "ntendon": {
+            "equal": true,
+            "reference": 0,
+            "resolution": 0
+          },
+          "nu": {
+            "equal": true,
+            "reference": 43,
+            "resolution": 43
+          },
+          "nv": {
+            "equal": true,
+            "reference": 55,
+            "resolution": 55
+          }
+        },
+        "entity_names_equal": {
+          "actuator": true,
+          "body": true,
+          "geom": true,
+          "joint": true
+        },
+        "model_arrays": {
+          "actuator_biasprm": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              43,
+              10
+            ],
+            "shape_resolution": [
+              43,
+              10
+            ]
+          },
+          "actuator_biastype": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              43
+            ],
+            "shape_resolution": [
+              43
+            ]
+          },
+          "actuator_ctrlrange": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              43,
+              2
+            ],
+            "shape_resolution": [
+              43,
+              2
+            ]
+          },
+          "actuator_dyntype": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              43
+            ],
+            "shape_resolution": [
+              43
+            ]
+          },
+          "actuator_forcerange": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              43,
+              2
+            ],
+            "shape_resolution": [
+              43,
+              2
+            ]
+          },
+          "actuator_gainprm": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              43,
+              10
+            ],
+            "shape_resolution": [
+              43,
+              10
+            ]
+          },
+          "actuator_gaintype": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              43
+            ],
+            "shape_resolution": [
+              43
+            ]
+          },
+          "actuator_trnid": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              43,
+              2
+            ],
+            "shape_resolution": [
+              43,
+              2
+            ]
+          },
+          "actuator_trntype": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              43
+            ],
+            "shape_resolution": [
+              43
+            ]
+          },
+          "body_inertia": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              53,
+              3
+            ],
+            "shape_resolution": [
+              53,
+              3
+            ]
+          },
+          "body_ipos": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              53,
+              3
+            ],
+            "shape_resolution": [
+              53,
+              3
+            ]
+          },
+          "body_iquat": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              53,
+              4
+            ],
+            "shape_resolution": [
+              53,
+              4
+            ]
+          },
+          "body_mass": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              53
+            ],
+            "shape_resolution": [
+              53
+            ]
+          },
+          "body_parentid": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              53
+            ],
+            "shape_resolution": [
+              53
+            ]
+          },
+          "dof_armature": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              55
+            ],
+            "shape_resolution": [
+              55
+            ]
+          },
+          "dof_damping": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              55
+            ],
+            "shape_resolution": [
+              55
+            ]
+          },
+          "dof_frictionloss": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              55
+            ],
+            "shape_resolution": [
+              55
+            ]
+          },
+          "geom_bodyid": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561
+            ],
+            "shape_resolution": [
+              561
+            ]
+          },
+          "geom_conaffinity": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561
+            ],
+            "shape_resolution": [
+              561
+            ]
+          },
+          "geom_condim": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561
+            ],
+            "shape_resolution": [
+              561
+            ]
+          },
+          "geom_contype": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561
+            ],
+            "shape_resolution": [
+              561
+            ]
+          },
+          "geom_friction": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561,
+              3
+            ],
+            "shape_resolution": [
+              561,
+              3
+            ]
+          },
+          "geom_pos": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561,
+              3
+            ],
+            "shape_resolution": [
+              561,
+              3
+            ]
+          },
+          "geom_priority": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561
+            ],
+            "shape_resolution": [
+              561
+            ]
+          },
+          "geom_quat": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561,
+              4
+            ],
+            "shape_resolution": [
+              561,
+              4
+            ]
+          },
+          "geom_size": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561,
+              3
+            ],
+            "shape_resolution": [
+              561,
+              3
+            ]
+          },
+          "geom_solimp": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561,
+              5
+            ],
+            "shape_resolution": [
+              561,
+              5
+            ]
+          },
+          "geom_solref": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561,
+              2
+            ],
+            "shape_resolution": [
+              561,
+              2
+            ]
+          },
+          "geom_type": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              561
+            ],
+            "shape_resolution": [
+              561
+            ]
+          },
+          "jnt_bodyid": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              45
+            ],
+            "shape_resolution": [
+              45
+            ]
+          },
+          "jnt_dofadr": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              45
+            ],
+            "shape_resolution": [
+              45
+            ]
+          },
+          "jnt_limited": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              45
+            ],
+            "shape_resolution": [
+              45
+            ]
+          },
+          "jnt_qposadr": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              45
+            ],
+            "shape_resolution": [
+              45
+            ]
+          },
+          "jnt_range": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              45,
+              2
+            ],
+            "shape_resolution": [
+              45,
+              2
+            ]
+          },
+          "jnt_type": {
+            "equal": true,
+            "max_abs_difference": 0.0,
+            "shape_reference": [
+              45
+            ],
+            "shape_resolution": [
+              45
+            ]
+          }
+        },
+        "only_timestep_differs": true,
+        "options": {
+          "ccd_iterations": {
+            "equal": true,
+            "reference": 35,
+            "resolution": 35
+          },
+          "ccd_tolerance": {
+            "equal": true,
+            "reference": 1e-06,
+            "resolution": 1e-06
+          },
+          "cone": {
+            "equal": true,
+            "reference": 0,
+            "resolution": 0
+          },
+          "density": {
+            "equal": true,
+            "reference": 0.0,
+            "resolution": 0.0
+          },
+          "disableactuator": {
+            "equal": true,
+            "reference": 0,
+            "resolution": 0
+          },
+          "disableflags": {
+            "equal": true,
+            "reference": 0,
+            "resolution": 0
+          },
+          "enableflags": {
+            "equal": true,
+            "reference": 0,
+            "resolution": 0
+          },
+          "gravity": {
+            "equal": true,
+            "reference": [
+              0.0,
+              0.0,
+              -9.81
+            ],
+            "resolution": [
+              0.0,
+              0.0,
+              -9.81
+            ]
+          },
+          "impratio": {
+            "equal": true,
+            "reference": 1.0,
+            "resolution": 1.0
+          },
+          "integrator": {
+            "equal": true,
+            "reference": 0,
+            "resolution": 0
+          },
+          "iterations": {
+            "equal": true,
+            "reference": 100,
+            "resolution": 100
+          },
+          "jacobian": {
+            "equal": true,
+            "reference": 2,
+            "resolution": 2
+          },
+          "ls_iterations": {
+            "equal": true,
+            "reference": 50,
+            "resolution": 50
+          },
+          "ls_tolerance": {
+            "equal": true,
+            "reference": 0.01,
+            "resolution": 0.01
+          },
+          "magnetic": {
+            "equal": true,
+            "reference": [
+              0.0,
+              -0.5,
+              0.0
+            ],
+            "resolution": [
+              0.0,
+              -0.5,
+              0.0
+            ]
+          },
+          "noslip_iterations": {
+            "equal": true,
+            "reference": 0,
+            "resolution": 0
+          },
+          "noslip_tolerance": {
+            "equal": true,
+            "reference": 1e-06,
+            "resolution": 1e-06
+          },
+          "o_friction": {
+            "equal": true,
+            "reference": [
+              1.0,
+              1.0,
+              0.005,
+              0.0001,
+              0.0001
+            ],
+            "resolution": [
+              1.0,
+              1.0,
+              0.005,
+              0.0001,
+              0.0001
+            ]
+          },
+          "o_margin": {
+            "equal": true,
+            "reference": 0.0,
+            "resolution": 0.0
+          },
+          "o_solimp": {
+            "equal": true,
+            "reference": [
+              0.9,
+              0.95,
+              0.001,
+              0.5,
+              2.0
+            ],
+            "resolution": [
+              0.9,
+              0.95,
+              0.001,
+              0.5,
+              2.0
+            ]
+          },
+          "o_solref": {
+            "equal": true,
+            "reference": [
+              0.02,
+              1.0
+            ],
+            "resolution": [
+              0.02,
+              1.0
+            ]
+          },
+          "sdf_initpoints": {
+            "equal": true,
+            "reference": 40,
+            "resolution": 40
+          },
+          "sdf_iterations": {
+            "equal": true,
+            "reference": 10,
+            "resolution": 10
+          },
+          "sleep_tolerance": {
+            "equal": true,
+            "reference": 0.001,
+            "resolution": 0.001
+          },
+          "solver": {
+            "equal": true,
+            "reference": 2,
+            "resolution": 2
+          },
+          "timestep": {
+            "only_option_changed": true,
+            "reference": 0.005,
+            "resolution": 0.0025
+          },
+          "tolerance": {
+            "equal": true,
+            "reference": 1e-08,
+            "resolution": 1e-08
+          },
+          "viscosity": {
+            "equal": true,
+            "reference": 0.0,
+            "resolution": 0.0
+          },
+          "wind": {
+            "equal": true,
+            "reference": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resolution": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "reference_scene_sha256": "5ad1dd28fe26bab782a15d3228280fcb8c1a2ab309c36cc31d750253e1bb56c0",
+        "resolution_scene_sha256": "6583e6fe3079725058b2318685b3f73fed6f4aa060ff43b2d154622f15e8306b"
+      },
+      "native_exact_replay_id": "fba4ddae14ee4d68",
+      "native_reference_dt_s": 0.005,
+      "native_replay_exact_to_reference": true,
+      "native_replay_terminal_digest_matches_reference": true,
+      "parent_checkpoint_digest": "176bcfa4d9ec06295ace4a63a66042d6664173a87dc4a35bd8f30b338ed7a75d",
+      "parent_model_sha256": "5ad1dd28fe26bab782a15d3228280fcb8c1a2ab309c36cc31d750253e1bb56c0",
+      "pd_hz": 200,
+      "pd_substep_counts": {
+        "applies_equal_holds": true,
+        "count_matches_elapsed_physics_steps": true,
+        "fine_declared_pd_update_hz": 200,
+        "fine_policy_update_hz": 50,
+        "held_torque_substeps": 36168,
+        "inferred_apply_hz": 200.0000000001819,
+        "native_policy_update_hz": 50,
+        "native_replay_declared_pd_update_hz": 200,
+        "physics_substeps": 72336,
+        "torque_recomputations": 36168
+      },
+      "placement_criteria": {
+        "active_upward_tabletop_contact": true,
+        "all_eight_box_corners_inside_inset_footprint": true,
+        "angular_speed_below_0_10_radps": true,
+        "box_bottom_near_tabletop_plane": true,
+        "box_upright_under_15_deg": true,
+        "hands_released_below_1n": true,
+        "linear_speed_below_0_025_mps": true,
+        "robot_released_below_1n": true
+      },
+      "probe_id": "931162e0bd1046ac",
+      "probe_outcome": "completed",
+      "probe_parent_run": "e83bfc1f3f36401b",
+      "probe_status": "complete",
+      "protocol_field_comparison": {
+        "advance_seconds": {
+          "all_equal": true,
+          "native_replay": 4.0,
+          "probe": 4.0,
+          "reference": 4.0
+        },
+        "effective_deadline_s_from_pick_start": {
+          "all_equal": true,
+          "native_replay": 900.0,
+          "probe": 900.0,
+          "reference": 900.0
+        },
+        "force_duration_s": {
+          "all_equal": true,
+          "native_replay": 0.2,
+          "probe": 0.2,
+          "reference": 0.2
+        },
+        "force_magnitude_n": {
+          "all_equal": true,
+          "native_replay": 160.0,
+          "probe": 160.0,
+          "reference": 160.0
+        },
+        "impulse_magnitude_ns": {
+          "all_equal": true,
+          "native_replay": 32.0,
+          "probe": 32.0,
+          "reference": 32.0
+        },
+        "mission_update_hz": {
+          "all_equal": true,
+          "native_replay": 50,
+          "probe": 50,
+          "reference": 50
+        },
+        "original_deadline_s_from_pick_start": {
+          "all_equal": true,
+          "native_replay": 900.0,
+          "probe": 900.0,
+          "reference": 900.0
+        },
+        "recovery": {
+          "all_equal": true,
+          "native_replay": "stop",
+          "probe": "stop",
+          "reference": "stop"
+        },
+        "trace_hz": {
+          "all_equal": true,
+          "native_replay": 25,
+          "probe": 25,
+          "reference": 25
+        },
+        "wet_mu": {
+          "all_equal": true,
+          "native_replay": 0.2,
+          "probe": 0.2,
+          "reference": 0.2
+        },
+        "world_force_vector_n": {
+          "all_equal": true,
+          "native_replay": [
+            159.82018260260264,
+            -7.107844847061209,
+            -2.64343989923989
+          ],
+          "probe": [
+            159.82018260260264,
+            -7.107844847061209,
+            -2.64343989923989
+          ],
+          "reference": [
+            159.82018260260264,
+            -7.107844847061209,
+            -2.64343989923989
+          ]
+        }
+      },
+      "reference_intervention_digest_equal": true,
+      "reference_outcome": "robot_fell",
+      "reference_run_id": "7b898135b04c49f0",
+      "reference_wet_patch_contacts": {
+        "contact_bodies": [
+          "left_ankle_roll_link",
+          "left_elbow_link",
+          "left_hip_pitch_link",
+          "left_hip_roll_link",
+          "left_hip_yaw_link",
+          "left_knee_link",
+          "left_shoulder_yaw_link",
+          "pelvis",
+          "right_ankle_roll_link",
+          "right_hip_yaw_link",
+          "torso_link"
+        ],
+        "contact_records": 775,
+        "effective_mu_values": [
+          0.2
+        ],
+        "first_contact_elapsed_s": 0.5399999999995089,
+        "last_contact_elapsed_s": 17.379999999984193,
+        "peak_normal_force_n": 3431.6593524107084,
+        "peak_tangential_force_n": 433.4935669255173,
+        "trace_samples": 435
+      },
+      "runner_sha256": "8eb9da1c375ee8141e5fcd63e7e5033d80d1772bcfb5a584cf9f7174245ceff1",
+      "source_hashes": {
+        "twinbench_engine/cargo.py": "c2c5dd2e4de695bfc63c964081137a0a29767aef8083ea1e6a742a537db3812e",
+        "twinbench_engine/cargo_mission.py": "11326508019f6a935ef7d0164d3f063d9b5e58c9deabfc7aa3ed4f0042c825df",
+        "twinbench_engine/cargo_placement.py": "33d14ed45e14e67708d3fcb3b50761cab921ddefcb15e317d51cd4c0ac589e14",
+        "twinbench_engine/cargo_wet_mission.py": "311039a5e057b407b698bcd386c0f6e8e4abe7a125c8068799cc5c004ebe81f7",
+        "twinbench_engine/control.py": "227d047e4173aca8feca496f9d5e503b0976f67d61fbf938d176bf90851f635a",
+        "twinbench_engine/g1_wbc.py": "b5f48722b8e31cc5bb41c4834378551412c4195e8b33cc38c6cb8f1340269fe2",
+        "twinbench_engine/recovery_checkpoint.py": "479694f1be2a6a26b35146bcd5c205b843b731d698111b087b47d513e119237e",
+        "twinbench_engine/sim.py": "56cbf67080db85170e7e59d7a33c75ddc0ecfcd3c550d6b32d307f2c690e88cc",
+        "twinbench_engine/task_assets.py": "d59e7f163ce19330c87e220b906bc5610e7dfcda684630c0a064008c73e2ea9a"
+      },
+      "wbc_hz": 50,
+      "wet_patch_contacts": {
+        "contact_bodies": [
+          "left_ankle_roll_link",
+          "right_ankle_roll_link"
+        ],
+        "contact_records": 108,
+        "effective_mu_values": [
+          0.2
+        ],
+        "first_contact_elapsed_s": 0.5399999999995089,
+        "last_contact_elapsed_s": 5.259999999995216,
+        "peak_normal_force_n": 215.98989272335334,
+        "peak_tangential_force_n": 42.24178201549008,
+        "trace_samples": 4521
+      }
+    }
+  },
+  "criteria": {
+    "all_force_vectors_signs_and_pulses_match": true,
+    "all_intervention_command_schedules_match_reference": true,
+    "all_model_non_timestep_fields_equal": true,
+    "all_native_replays_exact": true,
+    "all_protocol_fields_equal_to_native_and_reference": true,
+    "fine_positive_outcomes_have_all_placement_gates": true,
+    "fine_runs_have_actual_mu_0_2_contact": true,
+    "pd_cadence_count_valid": true,
+    "same_200hz_pd_and_50hz_policy_cadences": true
+  },
+  "interpretation": {
+    "conclusion_limit": "Opposite outcomes across these two timestep settings establish resolution sensitivity for these saved cases, not convergence or a universal outcome at either setting. The finer run is a numerical control, not a pooled campaign success or a new controller result.",
+    "control_outputs": "State-dependent torques and policy outputs can diverge after the numerical trajectory diverges; matching cadence and command schedule do not imply identical control-output histories.",
+    "controller": "The fine branch uses the same PD apply callable and gains, recalculating torque on alternating 0.0025 s steps and holding the result on the intervening step. That is a zero-order hold at the original 200 Hz; it does not add a 400 Hz controller. Mission/WBC policy updates remain 50 Hz. The saved action delay is required to be zero; ctl.tick still advances per physics step, but this does not affect applied targets when delay is zero.",
+    "numerical_change": "Only model option timestep changes from 0.005 s to 0.0025 s; the audit compares compiled body/geom/joint/dof/actuator arrays and all other solver options."
+  },
+  "scope": "Read-only review of saved .005 s reference/native exact-replay and .0025 s fine-resolution runs; no simulation was run."
+}

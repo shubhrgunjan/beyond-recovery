@@ -1,0 +1,96 @@
+[
+  {
+    "key": "reference-zero",
+    "run_id": "4f60f35224d6435a",
+    "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-convergence-1600/4f60f35224d6435a",
+    "status": "complete",
+    "outcome": "completed",
+    "original_mission_completed": true
+  },
+  {
+    "key": "material-zero",
+    "run_id": "ac39919832da4eac",
+    "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-contact-convergence-1600/ac39919832da4eac",
+    "status": "complete",
+    "outcome": "completed",
+    "original_mission_completed": true
+  },
+  {
+    "key": "dry-stop36",
+    "run_id": "dccd0a9854794ca1",
+    "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-convergence-1600/dccd0a9854794ca1",
+    "status": "complete",
+    "outcome": "completed",
+    "original_mission_completed": true
+  },
+  {
+    "key": "continue",
+    "reference": "571ddac04dff4129",
+    "native_control": "a5d9ec915e8e4a1f",
+    "dt": 0.000625,
+    "mu": 0.1,
+    "impulse_ns": 36,
+    "recovery": "continue",
+    "status": "complete",
+    "run_id": "498885cbe60a4978",
+    "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-contact-convergence-1600/498885cbe60a4978",
+    "outcome": "robot_fell",
+    "original_mission_completed": false
+  },
+  {
+    "key": "stop",
+    "reference": "7b898135b04c49f0",
+    "native_control": "fba4ddae14ee4d68",
+    "dt": 0.000625,
+    "mu": 0.1,
+    "impulse_ns": 36,
+    "recovery": "stop",
+    "status": "complete",
+    "run_id": "a64b0a52633c49f0",
+    "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-contact-convergence-1600/a64b0a52633c49f0",
+    "outcome": "robot_fell",
+    "original_mission_completed": false
+  },
+  {
+    "key": "backstep",
+    "reference": "2f7f9b5dd025427e",
+    "native_control": "b04d9960d9654e9c",
+    "dt": 0.000625,
+    "mu": 0.1,
+    "impulse_ns": 36,
+    "recovery": "backstep",
+    "status": "complete",
+    "run_id": "be4beb0a75104ea3",
+    "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-contact-convergence-1600/be4beb0a75104ea3",
+    "outcome": "completed",
+    "original_mission_completed": true
+  },
+  {
+    "key": "lateral_escape",
+    "reference": "d2844cf473174ab7",
+    "native_control": "ecfbc248c9aa4408",
+    "dt": 0.000625,
+    "mu": 0.1,
+    "impulse_ns": 36,
+    "recovery": "lateral_escape",
+    "status": "complete",
+    "run_id": "7fda9d20e9c64aaa",
+    "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-contact-convergence-1600/7fda9d20e9c64aaa",
+    "outcome": "robot_fell",
+    "original_mission_completed": false
+  },
+  {
+    "key": "lateral_negative",
+    "reference": "1250e0aa072b4768",
+    "native_control": "78bec8f2e7c34c20",
+    "dt": 0.000625,
+    "mu": 0.1,
+    "impulse_ns": 36,
+    "recovery": "lateral_negative",
+    "status": "complete",
+    "run_id": "aceef36197c445c1",
+    "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-contact-convergence-1600/aceef36197c445c1",
+    "outcome": "robot_fell",
+    "original_mission_completed": false
+  }
+]

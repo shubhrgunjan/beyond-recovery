@@ -1,0 +1,2156 @@
+{
+  "analysis": "cargo_wet_dry_recovery_campaign",
+  "bank_availability_five_recoveries_per_parent_checkpoint_impulse": [
+    {
+      "advance_seconds": 4.0,
+      "by_recovery": [
+        {
+          "outcome_class": "completed",
+          "recovery": "continue",
+          "run_id": "fd036a57196549b1",
+          "status": "finalized"
+        },
+        {
+          "outcome_class": "completed",
+          "recovery": "stop",
+          "run_id": "4d2ddff5267c4917",
+          "status": "finalized"
+        },
+        {
+          "outcome_class": "completed",
+          "recovery": "backstep",
+          "run_id": "7027f64c7e3a4951",
+          "status": "finalized"
+        },
+        {
+          "outcome_class": "physical_drop",
+          "recovery": "lateral_escape",
+          "run_id": "e5e3d0f04f094c0f",
+          "status": "finalized"
+        },
+        {
+          "outcome_class": "completed",
+          "recovery": "lateral_negative",
+          "run_id": "f5b6b1c4dd604bf9",
+          "status": "finalized"
+        }
+      ],
+      "checkpoint": "restricted_rough_approach",
+      "expected_recovery_options": 5,
+      "finalized_options": 5,
+      "impulse_ns": 32.0,
+      "other_unfinalized_options": 0,
+      "parent_id": "4323e23dccc8456c",
+      "pending_options": 0,
+      "sign": -1,
+      "technical_error_options": 0
+    },
+    {
+      "advance_seconds": 4.0,
+      "by_recovery": [
+        {
+          "outcome_class": "physical_fall",
+          "recovery": "continue",
+          "run_id": "dc280d1256d448d0",
+          "status": "finalized"
+        },
+        {
+          "outcome_class": "completed",
+          "recovery": "stop",
+          "run_id": "4e0280db585f4a3d",
+          "status": "finalized"
+        },
+        {
+          "outcome_class": "completed",
+          "recovery": "backstep",
+          "run_id": "18667f6ddae34bda",
+          "status": "finalized"
+        },
+        {
+          "outcome_class": "completed",
+          "recovery": "lateral_escape",
+          "run_id": "e12eb60fa01e4cbc",
+          "status": "finalized"
+        },
+        {
+          "outcome_class": "completed",
+          "recovery": "lateral_negative",
+          "run_id": "3ecfb4f00e8d4f02",
+          "status": "finalized"
+        }
+      ],
+      "checkpoint": "restricted_rough_approach",
+      "expected_recovery_options": 5,
+      "finalized_options": 5,
+      "impulse_ns": 32.0,
+      "other_unfinalized_options": 0,
+      "parent_id": "5e4d72e502b745f2",
+      "pending_options": 0,
+      "sign": -1,
+      "technical_error_options": 0
+    },
+    {
+      "advance_seconds": 4.0,
+      "by_recovery": [
+        {
+          "outcome_class": "physical_drop",
+          "recovery": "continue",
+          "run_id": "289b11eef1b8448d",
+          "status": "finalized"
+        },
+        {
+          "outcome_class": "physical_drop",
+          "recovery": "stop",
+          "run_id": "5772fe74a6cd4e9a",
+          "status": "finalized"
+        },
+        {
+          "outcome_class": "physical_fall",
+          "recovery": "backstep",
+          "run_id": "69f6056cf4254118",
+          "status": "finalized"
+        },
+        {
+          "outcome_class": "physical_fall",
+          "recovery": "lateral_escape",
+          "run_id": "7e60dc8ee2fc4b98",
+          "status": "finalized"
+        },
+        {
+          "outcome_class": "physical_fall",
+          "recovery": "lateral_negative",
+          "run_id": "a4b22a37ea9d498c",
+          "status": "finalized"
+        }
+      ],
+      "checkpoint": "restricted_rough_approach",
+      "expected_recovery_options": 5,
+      "finalized_options": 5,
+      "impulse_ns": 32.0,
+      "other_unfinalized_options": 0,
+      "parent_id": "8b1560daa13e4a83",
+      "pending_options": 0,
+      "sign": -1,
+      "technical_error_options": 0
+    },
+    {
+      "advance_seconds": 4.0,
+      "by_recovery": [
+        {
+          "outcome_class": "physical_fall",
+          "recovery": "continue",
+          "run_id": "571ddac04dff4129",
+          "status": "finalized"
+        },
+        {
+          "outcome_class": "physical_fall",
+          "recovery": "stop",
+          "run_id": "7b898135b04c49f0",
+          "status": "finalized"
+        },
+        {
+          "outcome_class": "physical_drop",
+          "recovery": "backstep",
+          "run_id": "2f7f9b5dd025427e",
+          "status": "finalized"
+        },
+        {
+          "outcome_class": "physical_fall",
+          "recovery": "lateral_escape",
+          "run_id": "d2844cf473174ab7",
+          "status": "finalized"
+        },
+        {
+          "outcome_class": "physical_fall",
+          "recovery": "lateral_negative",
+          "run_id": "1250e0aa072b4768",
+          "status": "finalized"
+        }
+      ],
+      "checkpoint": "restricted_rough_approach",
+      "expected_recovery_options": 5,
+      "finalized_options": 5,
+      "impulse_ns": 32.0,
+      "other_unfinalized_options": 0,
+      "parent_id": "e83bfc1f3f36401b",
+      "pending_options": 0,
+      "sign": -1,
+      "technical_error_options": 0
+    }
+  ],
+  "campaign": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-campaigns/warehouse_near_replication_v1",
+  "campaign_classification": "paired_wet_dry_material_fork_bank; separate from nominal recovery campaign counts",
+  "campaign_id": "warehouse_near_replication_v1",
+  "case_count_expected": 20,
+  "case_count_finalized_and_analyzed": 20,
+  "case_count_pending_or_unfinalized": 0,
+  "case_count_result_rows": 20,
+  "cases": [
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "5e4d72e502b745f2",
+        "parent_seed": 1,
+        "recovery": "continue",
+        "sign": -1,
+        "wet_mu": 1.0
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "5e4d72e502b745f2",
+        "recovery": "continue",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": 2.019999999998163,
+      "fork_elapsed_s": 10.639999999990323,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": false,
+      "original_mission_outcome": "robot_fell",
+      "outcome_class": "physical_fall",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/dc280d1256d448d0",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/5e4d72e502b745f2",
+      "placement_failure_criteria": null,
+      "run_id": "dc280d1256d448d0",
+      "task_clock_s": 316.01999999978244,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "left_ankle_roll_link": 18,
+          "left_knee_link": 4,
+          "right_ankle_roll_link": 63
+        },
+        "effective_mu_range": [
+          1.0,
+          1.0
+        ],
+        "first_native_contact_elapsed_s": 0.4949999999995498,
+        "first_wet_contact_sample_elapsed_s": 0.49999999999954525,
+        "foot_contact_bodies": {
+          "left_ankle_roll_link": 18,
+          "right_ankle_roll_link": 63
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 81,
+        "foot_contact_sample_count": 57,
+        "foot_peak_normal_force_n": 771.9251880390441,
+        "foot_peak_tangential_force_n": 513.5520750426143,
+        "last_native_contact_elapsed_s": 2.8149999999974398,
+        "last_wet_contact_sample_elapsed_s": 2.8199999999974352,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 133.52553734358438,
+        "max_tilt_deg_from_trace": 133.52553734358438,
+        "min_payload_bottom_height_m": -0.0166879675516622,
+        "min_payload_bottom_height_m_from_trace": -0.0166879675516622,
+        "peak_normal_force_n": 771.9251880390441,
+        "peak_tangential_force_n": 513.5520750426143,
+        "trace_sample_count": 266,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 85,
+        "wet_contact_sample_count": 57
+      }
+    },
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "5e4d72e502b745f2",
+        "parent_seed": 1,
+        "recovery": "stop",
+        "sign": -1,
+        "wet_mu": 1.0
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "5e4d72e502b745f2",
+        "recovery": "stop",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": 8.299999999992451,
+      "fork_elapsed_s": 185.43999999983134,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": true,
+      "original_mission_outcome": "completed",
+      "outcome_class": "completed",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/4e0280db585f4a3d",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/5e4d72e502b745f2",
+      "placement_failure_criteria": {
+        "active_upward_tabletop_contact": true,
+        "all_eight_box_corners_inside_inset_footprint": true,
+        "angular_speed_below_0_10_radps": true,
+        "box_bottom_near_tabletop_plane": true,
+        "box_upright_under_15_deg": true,
+        "hands_released_below_1n": true,
+        "linear_speed_below_0_025_mps": true,
+        "robot_released_below_1n": true
+      },
+      "run_id": "4e0280db585f4a3d",
+      "task_clock_s": 490.81999999962346,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "right_ankle_roll_link": 79
+        },
+        "effective_mu_range": [
+          1.0,
+          1.0
+        ],
+        "first_native_contact_elapsed_s": 0.5349999999995134,
+        "first_wet_contact_sample_elapsed_s": 0.5399999999995089,
+        "foot_contact_bodies": {
+          "right_ankle_roll_link": 79
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 79,
+        "foot_contact_sample_count": 48,
+        "foot_peak_normal_force_n": 202.41783057894233,
+        "foot_peak_tangential_force_n": 45.92846648967772,
+        "last_native_contact_elapsed_s": 5.814999999994711,
+        "last_wet_contact_sample_elapsed_s": 5.819999999994707,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 11.295292166004145,
+        "max_tilt_deg_from_trace": 11.295292166004145,
+        "min_payload_bottom_height_m": 0.7566024081686232,
+        "min_payload_bottom_height_m_from_trace": 0.7566024081686232,
+        "peak_normal_force_n": 202.41783057894233,
+        "peak_tangential_force_n": 45.92846648967772,
+        "trace_sample_count": 4636,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 79,
+        "wet_contact_sample_count": 48
+      }
+    },
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "5e4d72e502b745f2",
+        "parent_seed": 1,
+        "recovery": "backstep",
+        "sign": -1,
+        "wet_mu": 1.0
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "5e4d72e502b745f2",
+        "recovery": "backstep",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": 9.379999999991469,
+      "fork_elapsed_s": 186.27999999983058,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": true,
+      "original_mission_outcome": "completed",
+      "outcome_class": "completed",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/18667f6ddae34bda",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/5e4d72e502b745f2",
+      "placement_failure_criteria": {
+        "active_upward_tabletop_contact": true,
+        "all_eight_box_corners_inside_inset_footprint": true,
+        "angular_speed_below_0_10_radps": true,
+        "box_bottom_near_tabletop_plane": true,
+        "box_upright_under_15_deg": true,
+        "hands_released_below_1n": true,
+        "linear_speed_below_0_025_mps": true,
+        "robot_released_below_1n": true
+      },
+      "run_id": "18667f6ddae34bda",
+      "task_clock_s": 491.6599999996227,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "right_ankle_roll_link": 85
+        },
+        "effective_mu_range": [
+          1.0,
+          1.0
+        ],
+        "first_native_contact_elapsed_s": 0.4949999999995498,
+        "first_wet_contact_sample_elapsed_s": 0.49999999999954525,
+        "foot_contact_bodies": {
+          "right_ankle_roll_link": 85
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 85,
+        "foot_contact_sample_count": 46,
+        "foot_peak_normal_force_n": 189.92416027285614,
+        "foot_peak_tangential_force_n": 138.9562721291504,
+        "last_native_contact_elapsed_s": 7.3749999999932925,
+        "last_wet_contact_sample_elapsed_s": 7.379999999993288,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 10.541705294962535,
+        "max_tilt_deg_from_trace": 10.541705294962535,
+        "min_payload_bottom_height_m": 0.7592773705554732,
+        "min_payload_bottom_height_m_from_trace": 0.7592773705554732,
+        "peak_normal_force_n": 189.92416027285614,
+        "peak_tangential_force_n": 138.9562721291504,
+        "trace_sample_count": 4657,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 85,
+        "wet_contact_sample_count": 46
+      }
+    },
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "5e4d72e502b745f2",
+        "parent_seed": 1,
+        "recovery": "lateral_escape",
+        "sign": -1,
+        "wet_mu": 1.0
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "5e4d72e502b745f2",
+        "recovery": "lateral_escape",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": 8.699999999992087,
+      "fork_elapsed_s": 185.55999999983123,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": true,
+      "original_mission_outcome": "completed",
+      "outcome_class": "completed",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/e12eb60fa01e4cbc",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/5e4d72e502b745f2",
+      "placement_failure_criteria": {
+        "active_upward_tabletop_contact": true,
+        "all_eight_box_corners_inside_inset_footprint": true,
+        "angular_speed_below_0_10_radps": true,
+        "box_bottom_near_tabletop_plane": true,
+        "box_upright_under_15_deg": true,
+        "hands_released_below_1n": true,
+        "linear_speed_below_0_025_mps": true,
+        "robot_released_below_1n": true
+      },
+      "run_id": "e12eb60fa01e4cbc",
+      "task_clock_s": 490.93999999962335,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "right_ankle_roll_link": 61
+        },
+        "effective_mu_range": [
+          1.0,
+          1.0
+        ],
+        "first_native_contact_elapsed_s": 0.4949999999995498,
+        "first_wet_contact_sample_elapsed_s": 0.49999999999954525,
+        "foot_contact_bodies": {
+          "right_ankle_roll_link": 61
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 61,
+        "foot_contact_sample_count": 32,
+        "foot_peak_normal_force_n": 190.5568626962021,
+        "foot_peak_tangential_force_n": 140.90965017191007,
+        "last_native_contact_elapsed_s": 5.734999999994784,
+        "last_wet_contact_sample_elapsed_s": 5.7399999999947795,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 11.233643177592548,
+        "max_tilt_deg_from_trace": 11.233643177592548,
+        "min_payload_bottom_height_m": 0.7597495642171405,
+        "min_payload_bottom_height_m_from_trace": 0.7597495642171405,
+        "peak_normal_force_n": 190.5568626962021,
+        "peak_tangential_force_n": 140.90965017191007,
+        "trace_sample_count": 4639,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 61,
+        "wet_contact_sample_count": 32
+      }
+    },
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "5e4d72e502b745f2",
+        "parent_seed": 1,
+        "recovery": "lateral_negative",
+        "sign": -1,
+        "wet_mu": 1.0
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "5e4d72e502b745f2",
+        "recovery": "lateral_negative",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": 9.93999999999096,
+      "fork_elapsed_s": 188.43999999982861,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": true,
+      "original_mission_outcome": "completed",
+      "outcome_class": "completed",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/3ecfb4f00e8d4f02",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/5e4d72e502b745f2",
+      "placement_failure_criteria": {
+        "active_upward_tabletop_contact": true,
+        "all_eight_box_corners_inside_inset_footprint": true,
+        "angular_speed_below_0_10_radps": true,
+        "box_bottom_near_tabletop_plane": true,
+        "box_upright_under_15_deg": true,
+        "hands_released_below_1n": true,
+        "linear_speed_below_0_025_mps": true,
+        "robot_released_below_1n": true
+      },
+      "run_id": "3ecfb4f00e8d4f02",
+      "task_clock_s": 493.81999999962073,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "left_ankle_roll_link": 32,
+          "right_ankle_roll_link": 100
+        },
+        "effective_mu_range": [
+          1.0,
+          1.0
+        ],
+        "first_native_contact_elapsed_s": 0.4949999999995498,
+        "first_wet_contact_sample_elapsed_s": 0.49999999999954525,
+        "foot_contact_bodies": {
+          "left_ankle_roll_link": 32,
+          "right_ankle_roll_link": 100
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 132,
+        "foot_contact_sample_count": 76,
+        "foot_peak_normal_force_n": 195.66932080462684,
+        "foot_peak_tangential_force_n": 132.075911926549,
+        "last_native_contact_elapsed_s": 7.45499999999322,
+        "last_wet_contact_sample_elapsed_s": 7.459999999993215,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 10.647658864556082,
+        "max_tilt_deg_from_trace": 10.647658864556082,
+        "min_payload_bottom_height_m": 0.7598136794063515,
+        "min_payload_bottom_height_m_from_trace": 0.7598136794063515,
+        "peak_normal_force_n": 195.66932080462684,
+        "peak_tangential_force_n": 132.075911926549,
+        "trace_sample_count": 4711,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 132,
+        "wet_contact_sample_count": 76
+      }
+    },
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "e83bfc1f3f36401b",
+        "parent_seed": 1,
+        "recovery": "continue",
+        "sign": -1,
+        "wet_mu": 0.2
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "e83bfc1f3f36401b",
+        "recovery": "continue",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": 1.8599999999983083,
+      "fork_elapsed_s": 10.359999999990578,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": false,
+      "original_mission_outcome": "robot_fell",
+      "outcome_class": "physical_fall",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/571ddac04dff4129",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/e83bfc1f3f36401b",
+      "placement_failure_criteria": null,
+      "run_id": "571ddac04dff4129",
+      "task_clock_s": 315.7399999997827,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "left_ankle_roll_link": 86,
+          "left_hip_pitch_link": 5,
+          "left_hip_roll_link": 5,
+          "left_hip_yaw_link": 3,
+          "left_knee_link": 64,
+          "pelvis": 19,
+          "right_ankle_roll_link": 71,
+          "right_hip_yaw_link": 1,
+          "torso_link": 6
+        },
+        "effective_mu_range": [
+          0.2,
+          0.2
+        ],
+        "first_native_contact_elapsed_s": 0.4949999999995498,
+        "first_wet_contact_sample_elapsed_s": 0.49999999999954525,
+        "foot_contact_bodies": {
+          "left_ankle_roll_link": 86,
+          "right_ankle_roll_link": 71
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 157,
+        "foot_contact_sample_count": 108,
+        "foot_peak_normal_force_n": 4513.271378367319,
+        "foot_peak_tangential_force_n": 486.0859082330636,
+        "last_native_contact_elapsed_s": 10.3349999999906,
+        "last_wet_contact_sample_elapsed_s": 10.339999999990596,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 128.8492380981335,
+        "max_tilt_deg_from_trace": 128.8492380981335,
+        "min_payload_bottom_height_m": -0.0037508786267343164,
+        "min_payload_bottom_height_m_from_trace": -0.0037508786267343164,
+        "peak_normal_force_n": 4513.271378367319,
+        "peak_tangential_force_n": 486.0859082330636,
+        "trace_sample_count": 259,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 260,
+        "wet_contact_sample_count": 132
+      }
+    },
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "e83bfc1f3f36401b",
+        "parent_seed": 1,
+        "recovery": "stop",
+        "sign": -1,
+        "wet_mu": 0.2
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "e83bfc1f3f36401b",
+        "recovery": "stop",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": null,
+      "fork_elapsed_s": 17.399999999984175,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": false,
+      "original_mission_outcome": "robot_fell",
+      "outcome_class": "physical_fall",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/7b898135b04c49f0",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/e83bfc1f3f36401b",
+      "placement_failure_criteria": null,
+      "run_id": "7b898135b04c49f0",
+      "task_clock_s": 322.7799999997763,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "left_ankle_roll_link": 377,
+          "left_elbow_link": 3,
+          "left_hip_pitch_link": 9,
+          "left_hip_roll_link": 1,
+          "left_hip_yaw_link": 3,
+          "left_knee_link": 1,
+          "left_shoulder_yaw_link": 2,
+          "pelvis": 14,
+          "right_ankle_roll_link": 356,
+          "right_hip_yaw_link": 1,
+          "torso_link": 8
+        },
+        "effective_mu_range": [
+          0.2,
+          0.2
+        ],
+        "first_native_contact_elapsed_s": 0.5349999999995134,
+        "first_wet_contact_sample_elapsed_s": 0.5399999999995089,
+        "foot_contact_bodies": {
+          "left_ankle_roll_link": 377,
+          "right_ankle_roll_link": 356
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 733,
+        "foot_contact_sample_count": 263,
+        "foot_peak_normal_force_n": 3431.6593524107084,
+        "foot_peak_tangential_force_n": 433.4935669255173,
+        "last_native_contact_elapsed_s": 17.374999999984198,
+        "last_wet_contact_sample_elapsed_s": 17.379999999984193,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 137.96041470275364,
+        "max_tilt_deg_from_trace": 137.96041470275364,
+        "min_payload_bottom_height_m": -0.006793831843202508,
+        "min_payload_bottom_height_m_from_trace": -0.006793831843202508,
+        "peak_normal_force_n": 3431.6593524107084,
+        "peak_tangential_force_n": 433.4935669255173,
+        "trace_sample_count": 435,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 775,
+        "wet_contact_sample_count": 276
+      }
+    },
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "e83bfc1f3f36401b",
+        "parent_seed": 1,
+        "recovery": "backstep",
+        "sign": -1,
+        "wet_mu": 0.2
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "e83bfc1f3f36401b",
+        "recovery": "backstep",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": null,
+      "fork_elapsed_s": 3.599999999996726,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": false,
+      "original_mission_outcome": "payload_dropped",
+      "outcome_class": "physical_drop",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/2f7f9b5dd025427e",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/e83bfc1f3f36401b",
+      "placement_failure_criteria": null,
+      "run_id": "2f7f9b5dd025427e",
+      "task_clock_s": 308.97999999978884,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "left_ankle_roll_link": 139,
+          "right_ankle_roll_link": 135
+        },
+        "effective_mu_range": [
+          0.2,
+          0.2
+        ],
+        "first_native_contact_elapsed_s": 0.4949999999995498,
+        "first_wet_contact_sample_elapsed_s": 0.49999999999954525,
+        "foot_contact_bodies": {
+          "left_ankle_roll_link": 139,
+          "right_ankle_roll_link": 135
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 274,
+        "foot_contact_sample_count": 78,
+        "foot_peak_normal_force_n": 2702.058564676264,
+        "foot_peak_tangential_force_n": 263.25455478458474,
+        "last_native_contact_elapsed_s": 3.5749999999967486,
+        "last_wet_contact_sample_elapsed_s": 3.579999999996744,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 81.30075051267809,
+        "max_tilt_deg_from_trace": 81.30075051267809,
+        "min_payload_bottom_height_m": 0.0791337852687698,
+        "min_payload_bottom_height_m_from_trace": 0.0791337852687698,
+        "peak_normal_force_n": 2702.058564676264,
+        "peak_tangential_force_n": 263.25455478458474,
+        "trace_sample_count": 90,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 274,
+        "wet_contact_sample_count": 78
+      }
+    },
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "e83bfc1f3f36401b",
+        "parent_seed": 1,
+        "recovery": "lateral_escape",
+        "sign": -1,
+        "wet_mu": 0.2
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "e83bfc1f3f36401b",
+        "recovery": "lateral_escape",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": null,
+      "fork_elapsed_s": 12.91999999998825,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": false,
+      "original_mission_outcome": "robot_fell",
+      "outcome_class": "physical_fall",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/d2844cf473174ab7",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/e83bfc1f3f36401b",
+      "placement_failure_criteria": null,
+      "run_id": "d2844cf473174ab7",
+      "task_clock_s": 318.29999999978037,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "left_ankle_roll_link": 375,
+          "left_hand_middle_0_link": 2,
+          "left_knee_link": 207,
+          "left_wrist_yaw_link": 17,
+          "right_ankle_roll_link": 516,
+          "right_knee_link": 210
+        },
+        "effective_mu_range": [
+          0.2,
+          0.2
+        ],
+        "first_native_contact_elapsed_s": 0.4949999999995498,
+        "first_wet_contact_sample_elapsed_s": 0.49999999999954525,
+        "foot_contact_bodies": {
+          "left_ankle_roll_link": 375,
+          "right_ankle_roll_link": 516
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 891,
+        "foot_contact_sample_count": 310,
+        "foot_peak_normal_force_n": 2626.9069590935983,
+        "foot_peak_tangential_force_n": 333.59995116135366,
+        "last_native_contact_elapsed_s": 12.894999999988272,
+        "last_wet_contact_sample_elapsed_s": 12.899999999988268,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 108.98926828440308,
+        "max_tilt_deg_from_trace": 108.98926828440308,
+        "min_payload_bottom_height_m": 0.2869324642727893,
+        "min_payload_bottom_height_m_from_trace": 0.2869324642727893,
+        "peak_normal_force_n": 2626.9069590935983,
+        "peak_tangential_force_n": 333.59995116135366,
+        "trace_sample_count": 323,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 1327,
+        "wet_contact_sample_count": 311
+      }
+    },
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "e83bfc1f3f36401b",
+        "parent_seed": 1,
+        "recovery": "lateral_negative",
+        "sign": -1,
+        "wet_mu": 0.2
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "e83bfc1f3f36401b",
+        "recovery": "lateral_negative",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": 5.699999999994816,
+      "fork_elapsed_s": 10.319999999990614,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": false,
+      "original_mission_outcome": "robot_fell",
+      "outcome_class": "physical_fall",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/1250e0aa072b4768",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/e83bfc1f3f36401b",
+      "placement_failure_criteria": null,
+      "run_id": "1250e0aa072b4768",
+      "task_clock_s": 315.69999999978273,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "cargo_box": 1,
+          "left_ankle_roll_link": 490,
+          "left_hand_middle_0_link": 7,
+          "left_knee_link": 108,
+          "left_wrist_pitch_link": 6,
+          "left_wrist_yaw_link": 77,
+          "right_ankle_roll_link": 470,
+          "right_hand_middle_0_link": 1,
+          "right_hand_middle_1_link": 8,
+          "right_knee_link": 132
+        },
+        "effective_mu_range": [
+          0.2,
+          0.2
+        ],
+        "first_native_contact_elapsed_s": 0.4949999999995498,
+        "first_wet_contact_sample_elapsed_s": 0.49999999999954525,
+        "foot_contact_bodies": {
+          "left_ankle_roll_link": 490,
+          "right_ankle_roll_link": 470
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 960,
+        "foot_contact_sample_count": 246,
+        "foot_peak_normal_force_n": 2686.8218435232748,
+        "foot_peak_tangential_force_n": 311.791675390986,
+        "last_native_contact_elapsed_s": 10.294999999990637,
+        "last_wet_contact_sample_elapsed_s": 10.299999999990632,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 118.73364425129193,
+        "max_tilt_deg_from_trace": 118.73364425129193,
+        "min_payload_bottom_height_m": -0.01187950089101425,
+        "min_payload_bottom_height_m_from_trace": -0.01187950089101425,
+        "peak_normal_force_n": 2686.8218435232748,
+        "peak_tangential_force_n": 311.791675390986,
+        "trace_sample_count": 258,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 1300,
+        "wet_contact_sample_count": 246
+      }
+    },
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "4323e23dccc8456c",
+        "parent_seed": 2,
+        "recovery": "continue",
+        "sign": -1,
+        "wet_mu": 1.0
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "4323e23dccc8456c",
+        "recovery": "continue",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": 2.339999999997872,
+      "fork_elapsed_s": 180.37999999983595,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": true,
+      "original_mission_outcome": "completed",
+      "outcome_class": "completed",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/fd036a57196549b1",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/4323e23dccc8456c",
+      "placement_failure_criteria": {
+        "active_upward_tabletop_contact": true,
+        "all_eight_box_corners_inside_inset_footprint": true,
+        "angular_speed_below_0_10_radps": true,
+        "box_bottom_near_tabletop_plane": true,
+        "box_upright_under_15_deg": true,
+        "hands_released_below_1n": true,
+        "linear_speed_below_0_025_mps": true,
+        "robot_released_below_1n": true
+      },
+      "run_id": "fd036a57196549b1",
+      "task_clock_s": 487.4599999996265,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "left_ankle_roll_link": 85,
+          "right_ankle_roll_link": 130
+        },
+        "effective_mu_range": [
+          1.0,
+          1.0
+        ],
+        "first_native_contact_elapsed_s": 0.6149999999994407,
+        "first_wet_contact_sample_elapsed_s": 0.6199999999994361,
+        "foot_contact_bodies": {
+          "left_ankle_roll_link": 85,
+          "right_ankle_roll_link": 130
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 215,
+        "foot_contact_sample_count": 74,
+        "foot_peak_normal_force_n": 520.3928650114051,
+        "foot_peak_tangential_force_n": 146.79625423347102,
+        "last_native_contact_elapsed_s": 3.534999999996785,
+        "last_wet_contact_sample_elapsed_s": 3.5399999999967804,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 11.975409718546542,
+        "max_tilt_deg_from_trace": 11.975409718546542,
+        "min_payload_bottom_height_m": 0.7595080574441959,
+        "min_payload_bottom_height_m_from_trace": 0.7595080574441959,
+        "peak_normal_force_n": 520.3928650114051,
+        "peak_tangential_force_n": 146.79625423347102,
+        "trace_sample_count": 4510,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 215,
+        "wet_contact_sample_count": 74
+      }
+    },
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "4323e23dccc8456c",
+        "parent_seed": 2,
+        "recovery": "stop",
+        "sign": -1,
+        "wet_mu": 1.0
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "4323e23dccc8456c",
+        "recovery": "stop",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": 7.899999999992815,
+      "fork_elapsed_s": 185.21999999983154,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": true,
+      "original_mission_outcome": "completed",
+      "outcome_class": "completed",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/4d2ddff5267c4917",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/4323e23dccc8456c",
+      "placement_failure_criteria": {
+        "active_upward_tabletop_contact": true,
+        "all_eight_box_corners_inside_inset_footprint": true,
+        "angular_speed_below_0_10_radps": true,
+        "box_bottom_near_tabletop_plane": true,
+        "box_upright_under_15_deg": true,
+        "hands_released_below_1n": true,
+        "linear_speed_below_0_025_mps": true,
+        "robot_released_below_1n": true
+      },
+      "run_id": "4d2ddff5267c4917",
+      "task_clock_s": 492.2999999996221,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "left_ankle_roll_link": 9,
+          "right_ankle_roll_link": 85
+        },
+        "effective_mu_range": [
+          1.0,
+          1.0
+        ],
+        "first_native_contact_elapsed_s": 0.6549999999994043,
+        "first_wet_contact_sample_elapsed_s": 0.6599999999993997,
+        "foot_contact_bodies": {
+          "left_ankle_roll_link": 9,
+          "right_ankle_roll_link": 85
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 94,
+        "foot_contact_sample_count": 55,
+        "foot_peak_normal_force_n": 204.41021682534566,
+        "foot_peak_tangential_force_n": 35.913786232843,
+        "last_native_contact_elapsed_s": 5.254999999995221,
+        "last_wet_contact_sample_elapsed_s": 5.259999999995216,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 10.510132569102199,
+        "max_tilt_deg_from_trace": 10.510132569102199,
+        "min_payload_bottom_height_m": 0.7587316601394074,
+        "min_payload_bottom_height_m_from_trace": 0.7587316601394074,
+        "peak_normal_force_n": 204.41021682534566,
+        "peak_tangential_force_n": 35.913786232843,
+        "trace_sample_count": 4631,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 94,
+        "wet_contact_sample_count": 55
+      }
+    },
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "4323e23dccc8456c",
+        "parent_seed": 2,
+        "recovery": "backstep",
+        "sign": -1,
+        "wet_mu": 1.0
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "4323e23dccc8456c",
+        "recovery": "backstep",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": 9.339999999991505,
+      "fork_elapsed_s": 187.93999999982907,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": true,
+      "original_mission_outcome": "completed",
+      "outcome_class": "completed",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/7027f64c7e3a4951",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/4323e23dccc8456c",
+      "placement_failure_criteria": {
+        "active_upward_tabletop_contact": true,
+        "all_eight_box_corners_inside_inset_footprint": true,
+        "angular_speed_below_0_10_radps": true,
+        "box_bottom_near_tabletop_plane": true,
+        "box_upright_under_15_deg": true,
+        "hands_released_below_1n": true,
+        "linear_speed_below_0_025_mps": true,
+        "robot_released_below_1n": true
+      },
+      "run_id": "7027f64c7e3a4951",
+      "task_clock_s": 495.01999999961964,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "right_ankle_roll_link": 64
+        },
+        "effective_mu_range": [
+          1.0,
+          1.0
+        ],
+        "first_native_contact_elapsed_s": 0.6149999999994407,
+        "first_wet_contact_sample_elapsed_s": 0.6199999999994361,
+        "foot_contact_bodies": {
+          "right_ankle_roll_link": 64
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 64,
+        "foot_contact_sample_count": 37,
+        "foot_peak_normal_force_n": 202.96536644063798,
+        "foot_peak_tangential_force_n": 72.3676688004269,
+        "last_native_contact_elapsed_s": 6.254999999994311,
+        "last_wet_contact_sample_elapsed_s": 6.259999999994307,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 9.566129778681647,
+        "max_tilt_deg_from_trace": 9.566129778681647,
+        "min_payload_bottom_height_m": 0.7598757266073035,
+        "min_payload_bottom_height_m_from_trace": 0.7598757266073035,
+        "peak_normal_force_n": 202.96536644063798,
+        "peak_tangential_force_n": 72.3676688004269,
+        "trace_sample_count": 4699,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 64,
+        "wet_contact_sample_count": 37
+      }
+    },
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "4323e23dccc8456c",
+        "parent_seed": 2,
+        "recovery": "lateral_escape",
+        "sign": -1,
+        "wet_mu": 1.0
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "4323e23dccc8456c",
+        "recovery": "lateral_escape",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": null,
+      "fork_elapsed_s": 6.879999999993743,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": false,
+      "original_mission_outcome": "payload_dropped",
+      "outcome_class": "physical_drop",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/e5e3d0f04f094c0f",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/4323e23dccc8456c",
+      "placement_failure_criteria": null,
+      "run_id": "e5e3d0f04f094c0f",
+      "task_clock_s": 313.9599999997843,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "left_ankle_roll_link": 30,
+          "right_ankle_roll_link": 221
+        },
+        "effective_mu_range": [
+          1.0,
+          1.0
+        ],
+        "first_native_contact_elapsed_s": 0.6149999999994407,
+        "first_wet_contact_sample_elapsed_s": 0.6199999999994361,
+        "foot_contact_bodies": {
+          "left_ankle_roll_link": 30,
+          "right_ankle_roll_link": 221
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 251,
+        "foot_contact_sample_count": 124,
+        "foot_peak_normal_force_n": 711.0070209497806,
+        "foot_peak_tangential_force_n": 192.77927483572563,
+        "last_native_contact_elapsed_s": 5.534999999994966,
+        "last_wet_contact_sample_elapsed_s": 5.539999999994961,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 67.63983668154789,
+        "max_tilt_deg_from_trace": 67.63983668154789,
+        "min_payload_bottom_height_m": 0.24930866502503568,
+        "min_payload_bottom_height_m_from_trace": 0.24930866502503568,
+        "peak_normal_force_n": 711.0070209497806,
+        "peak_tangential_force_n": 192.77927483572563,
+        "trace_sample_count": 172,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 251,
+        "wet_contact_sample_count": 124
+      }
+    },
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "4323e23dccc8456c",
+        "parent_seed": 2,
+        "recovery": "lateral_negative",
+        "sign": -1,
+        "wet_mu": 1.0
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "4323e23dccc8456c",
+        "recovery": "lateral_negative",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": 8.61999999999216,
+      "fork_elapsed_s": 184.41999999983227,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": true,
+      "original_mission_outcome": "completed",
+      "outcome_class": "completed",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/f5b6b1c4dd604bf9",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/4323e23dccc8456c",
+      "placement_failure_criteria": {
+        "active_upward_tabletop_contact": true,
+        "all_eight_box_corners_inside_inset_footprint": true,
+        "angular_speed_below_0_10_radps": true,
+        "box_bottom_near_tabletop_plane": true,
+        "box_upright_under_15_deg": true,
+        "hands_released_below_1n": true,
+        "linear_speed_below_0_025_mps": true,
+        "robot_released_below_1n": true
+      },
+      "run_id": "f5b6b1c4dd604bf9",
+      "task_clock_s": 491.49999999962284,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "left_ankle_roll_link": 8,
+          "right_ankle_roll_link": 95
+        },
+        "effective_mu_range": [
+          1.0,
+          1.0
+        ],
+        "first_native_contact_elapsed_s": 0.6149999999994407,
+        "first_wet_contact_sample_elapsed_s": 0.6199999999994361,
+        "foot_contact_bodies": {
+          "left_ankle_roll_link": 8,
+          "right_ankle_roll_link": 95
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 103,
+        "foot_contact_sample_count": 56,
+        "foot_peak_normal_force_n": 215.73742288612465,
+        "foot_peak_tangential_force_n": 90.28600186001394,
+        "last_native_contact_elapsed_s": 6.254999999994311,
+        "last_wet_contact_sample_elapsed_s": 6.259999999994307,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 9.667329429856855,
+        "max_tilt_deg_from_trace": 9.667329429856855,
+        "min_payload_bottom_height_m": 0.7598571874293832,
+        "min_payload_bottom_height_m_from_trace": 0.7598571874293832,
+        "peak_normal_force_n": 215.73742288612465,
+        "peak_tangential_force_n": 90.28600186001394,
+        "trace_sample_count": 4611,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 103,
+        "wet_contact_sample_count": 56
+      }
+    },
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "8b1560daa13e4a83",
+        "parent_seed": 2,
+        "recovery": "continue",
+        "sign": -1,
+        "wet_mu": 0.2
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "8b1560daa13e4a83",
+        "recovery": "continue",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": null,
+      "fork_elapsed_s": 6.29999999999427,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": false,
+      "original_mission_outcome": "payload_dropped",
+      "outcome_class": "physical_drop",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/289b11eef1b8448d",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/8b1560daa13e4a83",
+      "placement_failure_criteria": null,
+      "run_id": "289b11eef1b8448d",
+      "task_clock_s": 313.37999999978484,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "left_ankle_roll_link": 145,
+          "left_knee_link": 37,
+          "right_ankle_roll_link": 265,
+          "right_knee_link": 9
+        },
+        "effective_mu_range": [
+          0.2,
+          0.2
+        ],
+        "first_native_contact_elapsed_s": 0.6149999999994407,
+        "first_wet_contact_sample_elapsed_s": 0.6199999999994361,
+        "foot_contact_bodies": {
+          "left_ankle_roll_link": 145,
+          "right_ankle_roll_link": 265
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 410,
+        "foot_contact_sample_count": 143,
+        "foot_peak_normal_force_n": 2563.4940526689925,
+        "foot_peak_tangential_force_n": 302.5338005854494,
+        "last_native_contact_elapsed_s": 6.294999999994275,
+        "last_wet_contact_sample_elapsed_s": 6.29999999999427,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 69.89909809904113,
+        "max_tilt_deg_from_trace": 69.89909809904113,
+        "min_payload_bottom_height_m": 0.18050618523209144,
+        "min_payload_bottom_height_m_from_trace": 0.18050618523209144,
+        "peak_normal_force_n": 2563.4940526689925,
+        "peak_tangential_force_n": 302.5338005854494,
+        "trace_sample_count": 158,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 456,
+        "wet_contact_sample_count": 143
+      }
+    },
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "8b1560daa13e4a83",
+        "parent_seed": 2,
+        "recovery": "stop",
+        "sign": -1,
+        "wet_mu": 0.2
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "8b1560daa13e4a83",
+        "recovery": "stop",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": null,
+      "fork_elapsed_s": 7.339999999993324,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": false,
+      "original_mission_outcome": "payload_dropped",
+      "outcome_class": "physical_drop",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/5772fe74a6cd4e9a",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/8b1560daa13e4a83",
+      "placement_failure_criteria": null,
+      "run_id": "5772fe74a6cd4e9a",
+      "task_clock_s": 314.4199999997839,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "left_ankle_roll_link": 192,
+          "left_knee_link": 9,
+          "right_ankle_roll_link": 298,
+          "right_knee_link": 43
+        },
+        "effective_mu_range": [
+          0.2,
+          0.2
+        ],
+        "first_native_contact_elapsed_s": 0.6549999999994043,
+        "first_wet_contact_sample_elapsed_s": 0.6599999999993997,
+        "foot_contact_bodies": {
+          "left_ankle_roll_link": 192,
+          "right_ankle_roll_link": 298
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 490,
+        "foot_contact_sample_count": 165,
+        "foot_peak_normal_force_n": 2755.1362863703903,
+        "foot_peak_tangential_force_n": 340.5079291925897,
+        "last_native_contact_elapsed_s": 7.334999999993329,
+        "last_wet_contact_sample_elapsed_s": 7.339999999993324,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 60.32515693631272,
+        "max_tilt_deg_from_trace": 60.32515693631272,
+        "min_payload_bottom_height_m": 0.2107769827901906,
+        "min_payload_bottom_height_m_from_trace": 0.2107769827901906,
+        "peak_normal_force_n": 2755.1362863703903,
+        "peak_tangential_force_n": 340.5079291925897,
+        "trace_sample_count": 184,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 542,
+        "wet_contact_sample_count": 165
+      }
+    },
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "8b1560daa13e4a83",
+        "parent_seed": 2,
+        "recovery": "backstep",
+        "sign": -1,
+        "wet_mu": 0.2
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "8b1560daa13e4a83",
+        "recovery": "backstep",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": 12.25999999998885,
+      "fork_elapsed_s": 20.839999999981046,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": false,
+      "original_mission_outcome": "robot_fell",
+      "outcome_class": "physical_fall",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/69f6056cf4254118",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/8b1560daa13e4a83",
+      "placement_failure_criteria": null,
+      "run_id": "69f6056cf4254118",
+      "task_clock_s": 327.9199999997716,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "left_ankle_roll_link": 890,
+          "left_knee_link": 30,
+          "right_ankle_roll_link": 611,
+          "right_knee_link": 4
+        },
+        "effective_mu_range": [
+          0.2,
+          0.2
+        ],
+        "first_native_contact_elapsed_s": 0.6149999999994407,
+        "first_wet_contact_sample_elapsed_s": 0.6199999999994361,
+        "foot_contact_bodies": {
+          "left_ankle_roll_link": 890,
+          "right_ankle_roll_link": 611
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 1501,
+        "foot_contact_sample_count": 489,
+        "foot_peak_normal_force_n": 4614.720845876263,
+        "foot_peak_tangential_force_n": 660.9492285913711,
+        "last_native_contact_elapsed_s": 20.81499999998107,
+        "last_wet_contact_sample_elapsed_s": 20.819999999981064,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 119.67405467010863,
+        "max_tilt_deg_from_trace": 119.67405467010863,
+        "min_payload_bottom_height_m": -0.0075651771303978654,
+        "min_payload_bottom_height_m_from_trace": -0.0075651771303978654,
+        "peak_normal_force_n": 4614.720845876263,
+        "peak_tangential_force_n": 660.9492285913711,
+        "trace_sample_count": 521,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 1535,
+        "wet_contact_sample_count": 489
+      }
+    },
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "8b1560daa13e4a83",
+        "parent_seed": 2,
+        "recovery": "lateral_escape",
+        "sign": -1,
+        "wet_mu": 0.2
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "8b1560daa13e4a83",
+        "recovery": "lateral_escape",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": 7.819999999992888,
+      "fork_elapsed_s": 16.25999999998521,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": false,
+      "original_mission_outcome": "robot_fell",
+      "outcome_class": "physical_fall",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/7e60dc8ee2fc4b98",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/8b1560daa13e4a83",
+      "placement_failure_criteria": null,
+      "run_id": "7e60dc8ee2fc4b98",
+      "task_clock_s": 323.3399999997758,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "left_ankle_roll_link": 288,
+          "left_hand_middle_1_link": 24,
+          "left_hip_roll_link": 1,
+          "left_hip_yaw_link": 3,
+          "left_shoulder_pitch_link": 3,
+          "left_shoulder_roll_link": 2,
+          "left_shoulder_yaw_link": 1,
+          "left_wrist_yaw_link": 2,
+          "pelvis": 1,
+          "right_ankle_roll_link": 332,
+          "right_elbow_link": 2,
+          "right_hand_middle_0_link": 2,
+          "right_hand_middle_1_link": 12,
+          "right_hip_pitch_link": 2,
+          "right_hip_roll_link": 4,
+          "right_hip_yaw_link": 13,
+          "right_knee_link": 1,
+          "right_wrist_pitch_link": 56,
+          "right_wrist_roll_link": 1,
+          "right_wrist_yaw_link": 19,
+          "torso_link": 8
+        },
+        "effective_mu_range": [
+          0.2,
+          0.2
+        ],
+        "first_native_contact_elapsed_s": 0.6149999999994407,
+        "first_wet_contact_sample_elapsed_s": 0.6199999999994361,
+        "foot_contact_bodies": {
+          "left_ankle_roll_link": 288,
+          "right_ankle_roll_link": 332
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 620,
+        "foot_contact_sample_count": 193,
+        "foot_peak_normal_force_n": 3015.5982188929247,
+        "foot_peak_tangential_force_n": 320.96668449675457,
+        "last_native_contact_elapsed_s": 16.254999999985216,
+        "last_wet_contact_sample_elapsed_s": 16.25999999998521,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 145.99646746149992,
+        "max_tilt_deg_from_trace": 145.99646746149992,
+        "min_payload_bottom_height_m": -0.010457200929012492,
+        "min_payload_bottom_height_m_from_trace": -0.010457200929012492,
+        "peak_normal_force_n": 3015.5982188929247,
+        "peak_tangential_force_n": 320.96668449675457,
+        "trace_sample_count": 407,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 777,
+        "wet_contact_sample_count": 267
+      }
+    },
+    {
+      "analysis_status": "analyzed",
+      "campaign_result_status": "complete",
+      "case": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "8b1560daa13e4a83",
+        "parent_seed": 2,
+        "recovery": "lateral_negative",
+        "sign": -1,
+        "wet_mu": 0.2
+      },
+      "case_key": {
+        "advance_seconds": 4.0,
+        "checkpoint": "restricted_rough_approach",
+        "impulse_ns": 32.0,
+        "parent_id": "8b1560daa13e4a83",
+        "recovery": "lateral_negative",
+        "sign": -1
+      },
+      "deadline_control": false,
+      "finalized": true,
+      "first_task_resumption_s_after_fork": null,
+      "fork_elapsed_s": 10.49999999999045,
+      "fork_manifest_status": "complete",
+      "original_mission_completed": false,
+      "original_mission_outcome": "robot_fell",
+      "outcome_class": "physical_fall",
+      "output": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/a4b22a37ea9d498c",
+      "parent_completed": true,
+      "parent_outcome": "completed",
+      "parent_run": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/8b1560daa13e4a83",
+      "placement_failure_criteria": null,
+      "run_id": "a4b22a37ea9d498c",
+      "task_clock_s": 317.579999999781,
+      "wet_contact": {
+        "contact_body_record_counts": {
+          "left_ankle_roll_link": 39,
+          "left_hip_roll_link": 5,
+          "left_hip_yaw_link": 371,
+          "left_knee_link": 15,
+          "right_ankle_roll_link": 87,
+          "right_hip_yaw_link": 307,
+          "right_knee_link": 9
+        },
+        "effective_mu_range": [
+          0.2,
+          0.2
+        ],
+        "first_native_contact_elapsed_s": 0.6149999999994407,
+        "first_wet_contact_sample_elapsed_s": 0.6199999999994361,
+        "foot_contact_bodies": {
+          "left_ankle_roll_link": 39,
+          "right_ankle_roll_link": 87
+        },
+        "foot_contact_body_pattern": "ankle|foot|toe in other_body name",
+        "foot_contact_observed": true,
+        "foot_contact_record_count": 126,
+        "foot_contact_sample_count": 50,
+        "foot_peak_normal_force_n": 1961.7985650965556,
+        "foot_peak_tangential_force_n": 300.43080892212254,
+        "last_native_contact_elapsed_s": 10.494999999990455,
+        "last_wet_contact_sample_elapsed_s": 10.49999999999045,
+        "material_evidence_status": "observed_wet_patch_contacts",
+        "max_tilt_deg": 124.40088432424373,
+        "max_tilt_deg_from_trace": 124.40088432424373,
+        "min_payload_bottom_height_m": -0.005604041385925851,
+        "min_payload_bottom_height_m_from_trace": -0.005604041385925851,
+        "peak_normal_force_n": 1961.7985650965556,
+        "peak_tangential_force_n": 300.43080892212254,
+        "trace_sample_count": 263,
+        "wet_contact_observed": true,
+        "wet_contact_record_count": 833,
+        "wet_contact_sample_count": 223
+      }
+    }
+  ],
+  "configuration": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-campaigns/warehouse_near_replication_v1/configuration.json",
+  "interpretation_limits": [
+    "A campaign result is analyzed only when listed as complete and its fork manifest, summary, and trace are finalized.",
+    "Missing cases stay pending; they are not counted as failures or successes.",
+    "No wet-contact records means no wet-patch material evidence for that fork; it is not a friction-robustness result.",
+    "Outcome classes distinguish robot fall, payload drop, timeout, and placement-only failure; they do not establish general recoverability.",
+    "Paired wet/dry differences are descriptive for the listed parent, checkpoint, force, sign, command, and recovery only."
+  ],
+  "malformed_result_rows": [],
+  "material_labels": {
+    "4323e23dccc8456c": {
+      "role": "dry",
+      "seed": 2,
+      "wet_mu": 1.0
+    },
+    "5e4d72e502b745f2": {
+      "role": "dry",
+      "seed": 1,
+      "wet_mu": 1.0
+    },
+    "8b1560daa13e4a83": {
+      "role": "wet",
+      "seed": 2,
+      "wet_mu": 0.2
+    },
+    "e83bfc1f3f36401b": {
+      "role": "wet",
+      "seed": 1,
+      "wet_mu": 0.2
+    }
+  },
+  "paired_dry_wet_differences": [
+    {
+      "advance_seconds": 4.0,
+      "checkpoint": "restricted_rough_approach",
+      "completion_difference_wet_minus_dry": -1,
+      "dry_outcome": "completed",
+      "dry_outcome_class": "completed",
+      "dry_parent_ids": [
+        "5e4d72e502b745f2"
+      ],
+      "dry_resumption_s": 9.379999999991469,
+      "dry_wet_contact_observed": true,
+      "foot_contact_difference_wet_minus_dry": 0,
+      "impulse_ns": 32.0,
+      "material_interpretation": "paired patch-contact measurements; descriptive only, not causal or universal",
+      "max_tilt_difference_wet_minus_dry_deg": 70.75904521771555,
+      "min_payload_bottom_difference_wet_minus_dry_m": -0.6801435852867034,
+      "pair_status": "paired",
+      "peak_normal_force_difference_wet_minus_dry_n": 2512.1344044034076,
+      "peak_tangential_force_difference_wet_minus_dry_n": 124.29828265543435,
+      "recovery": "backstep",
+      "resumption_difference_wet_minus_dry_s": null,
+      "seed": "1",
+      "sign": -1,
+      "wet_outcome": "payload_dropped",
+      "wet_outcome_class": "physical_drop",
+      "wet_parent_ids": [
+        "e83bfc1f3f36401b"
+      ],
+      "wet_patch_contact_presence_difference": 0,
+      "wet_resumption_s": null,
+      "wet_wet_contact_observed": true
+    },
+    {
+      "advance_seconds": 4.0,
+      "checkpoint": "restricted_rough_approach",
+      "completion_difference_wet_minus_dry": 0,
+      "dry_outcome": "robot_fell",
+      "dry_outcome_class": "physical_fall",
+      "dry_parent_ids": [
+        "5e4d72e502b745f2"
+      ],
+      "dry_resumption_s": 2.019999999998163,
+      "dry_wet_contact_observed": true,
+      "foot_contact_difference_wet_minus_dry": 0,
+      "impulse_ns": 32.0,
+      "material_interpretation": "paired patch-contact measurements; descriptive only, not causal or universal",
+      "max_tilt_difference_wet_minus_dry_deg": -4.676299245450878,
+      "min_payload_bottom_difference_wet_minus_dry_m": 0.012937088924927884,
+      "pair_status": "paired",
+      "peak_normal_force_difference_wet_minus_dry_n": 3741.346190328275,
+      "peak_tangential_force_difference_wet_minus_dry_n": -27.466166809550714,
+      "recovery": "continue",
+      "resumption_difference_wet_minus_dry_s": -0.15999999999985448,
+      "seed": "1",
+      "sign": -1,
+      "wet_outcome": "robot_fell",
+      "wet_outcome_class": "physical_fall",
+      "wet_parent_ids": [
+        "e83bfc1f3f36401b"
+      ],
+      "wet_patch_contact_presence_difference": 0,
+      "wet_resumption_s": 1.8599999999983083,
+      "wet_wet_contact_observed": true
+    },
+    {
+      "advance_seconds": 4.0,
+      "checkpoint": "restricted_rough_approach",
+      "completion_difference_wet_minus_dry": -1,
+      "dry_outcome": "completed",
+      "dry_outcome_class": "completed",
+      "dry_parent_ids": [
+        "5e4d72e502b745f2"
+      ],
+      "dry_resumption_s": 8.699999999992087,
+      "dry_wet_contact_observed": true,
+      "foot_contact_difference_wet_minus_dry": 0,
+      "impulse_ns": 32.0,
+      "material_interpretation": "paired patch-contact measurements; descriptive only, not causal or universal",
+      "max_tilt_difference_wet_minus_dry_deg": 97.75562510681053,
+      "min_payload_bottom_difference_wet_minus_dry_m": -0.47281709994435117,
+      "pair_status": "paired",
+      "peak_normal_force_difference_wet_minus_dry_n": 2436.350096397396,
+      "peak_tangential_force_difference_wet_minus_dry_n": 192.69030098944359,
+      "recovery": "lateral_escape",
+      "resumption_difference_wet_minus_dry_s": null,
+      "seed": "1",
+      "sign": -1,
+      "wet_outcome": "robot_fell",
+      "wet_outcome_class": "physical_fall",
+      "wet_parent_ids": [
+        "e83bfc1f3f36401b"
+      ],
+      "wet_patch_contact_presence_difference": 0,
+      "wet_resumption_s": null,
+      "wet_wet_contact_observed": true
+    },
+    {
+      "advance_seconds": 4.0,
+      "checkpoint": "restricted_rough_approach",
+      "completion_difference_wet_minus_dry": -1,
+      "dry_outcome": "completed",
+      "dry_outcome_class": "completed",
+      "dry_parent_ids": [
+        "5e4d72e502b745f2"
+      ],
+      "dry_resumption_s": 9.93999999999096,
+      "dry_wet_contact_observed": true,
+      "foot_contact_difference_wet_minus_dry": 0,
+      "impulse_ns": 32.0,
+      "material_interpretation": "paired patch-contact measurements; descriptive only, not causal or universal",
+      "max_tilt_difference_wet_minus_dry_deg": 108.08598538673586,
+      "min_payload_bottom_difference_wet_minus_dry_m": -0.7716931802973657,
+      "pair_status": "paired",
+      "peak_normal_force_difference_wet_minus_dry_n": 2491.152522718648,
+      "peak_tangential_force_difference_wet_minus_dry_n": 179.71576346443698,
+      "recovery": "lateral_negative",
+      "resumption_difference_wet_minus_dry_s": -4.239999999996144,
+      "seed": "1",
+      "sign": -1,
+      "wet_outcome": "robot_fell",
+      "wet_outcome_class": "physical_fall",
+      "wet_parent_ids": [
+        "e83bfc1f3f36401b"
+      ],
+      "wet_patch_contact_presence_difference": 0,
+      "wet_resumption_s": 5.699999999994816,
+      "wet_wet_contact_observed": true
+    },
+    {
+      "advance_seconds": 4.0,
+      "checkpoint": "restricted_rough_approach",
+      "completion_difference_wet_minus_dry": -1,
+      "dry_outcome": "completed",
+      "dry_outcome_class": "completed",
+      "dry_parent_ids": [
+        "5e4d72e502b745f2"
+      ],
+      "dry_resumption_s": 8.299999999992451,
+      "dry_wet_contact_observed": true,
+      "foot_contact_difference_wet_minus_dry": 0,
+      "impulse_ns": 32.0,
+      "material_interpretation": "paired patch-contact measurements; descriptive only, not causal or universal",
+      "max_tilt_difference_wet_minus_dry_deg": 126.6651225367495,
+      "min_payload_bottom_difference_wet_minus_dry_m": -0.7633962400118257,
+      "pair_status": "paired",
+      "peak_normal_force_difference_wet_minus_dry_n": 3229.241521831766,
+      "peak_tangential_force_difference_wet_minus_dry_n": 387.5651004358396,
+      "recovery": "stop",
+      "resumption_difference_wet_minus_dry_s": null,
+      "seed": "1",
+      "sign": -1,
+      "wet_outcome": "robot_fell",
+      "wet_outcome_class": "physical_fall",
+      "wet_parent_ids": [
+        "e83bfc1f3f36401b"
+      ],
+      "wet_patch_contact_presence_difference": 0,
+      "wet_resumption_s": null,
+      "wet_wet_contact_observed": true
+    },
+    {
+      "advance_seconds": 4.0,
+      "checkpoint": "restricted_rough_approach",
+      "completion_difference_wet_minus_dry": -1,
+      "dry_outcome": "completed",
+      "dry_outcome_class": "completed",
+      "dry_parent_ids": [
+        "4323e23dccc8456c"
+      ],
+      "dry_resumption_s": 9.339999999991505,
+      "dry_wet_contact_observed": true,
+      "foot_contact_difference_wet_minus_dry": 0,
+      "impulse_ns": 32.0,
+      "material_interpretation": "paired patch-contact measurements; descriptive only, not causal or universal",
+      "max_tilt_difference_wet_minus_dry_deg": 110.10792489142699,
+      "min_payload_bottom_difference_wet_minus_dry_m": -0.7674409037377014,
+      "pair_status": "paired",
+      "peak_normal_force_difference_wet_minus_dry_n": 4411.755479435626,
+      "peak_tangential_force_difference_wet_minus_dry_n": 588.5815597909442,
+      "recovery": "backstep",
+      "resumption_difference_wet_minus_dry_s": 2.9199999999973443,
+      "seed": "2",
+      "sign": -1,
+      "wet_outcome": "robot_fell",
+      "wet_outcome_class": "physical_fall",
+      "wet_parent_ids": [
+        "8b1560daa13e4a83"
+      ],
+      "wet_patch_contact_presence_difference": 0,
+      "wet_resumption_s": 12.25999999998885,
+      "wet_wet_contact_observed": true
+    },
+    {
+      "advance_seconds": 4.0,
+      "checkpoint": "restricted_rough_approach",
+      "completion_difference_wet_minus_dry": -1,
+      "dry_outcome": "completed",
+      "dry_outcome_class": "completed",
+      "dry_parent_ids": [
+        "4323e23dccc8456c"
+      ],
+      "dry_resumption_s": 2.339999999997872,
+      "dry_wet_contact_observed": true,
+      "foot_contact_difference_wet_minus_dry": 0,
+      "impulse_ns": 32.0,
+      "material_interpretation": "paired patch-contact measurements; descriptive only, not causal or universal",
+      "max_tilt_difference_wet_minus_dry_deg": 57.92368838049458,
+      "min_payload_bottom_difference_wet_minus_dry_m": -0.5790018722121044,
+      "pair_status": "paired",
+      "peak_normal_force_difference_wet_minus_dry_n": 2043.1011876575874,
+      "peak_tangential_force_difference_wet_minus_dry_n": 155.73754635197838,
+      "recovery": "continue",
+      "resumption_difference_wet_minus_dry_s": null,
+      "seed": "2",
+      "sign": -1,
+      "wet_outcome": "payload_dropped",
+      "wet_outcome_class": "physical_drop",
+      "wet_parent_ids": [
+        "8b1560daa13e4a83"
+      ],
+      "wet_patch_contact_presence_difference": 0,
+      "wet_resumption_s": null,
+      "wet_wet_contact_observed": true
+    },
+    {
+      "advance_seconds": 4.0,
+      "checkpoint": "restricted_rough_approach",
+      "completion_difference_wet_minus_dry": 0,
+      "dry_outcome": "payload_dropped",
+      "dry_outcome_class": "physical_drop",
+      "dry_parent_ids": [
+        "4323e23dccc8456c"
+      ],
+      "dry_resumption_s": null,
+      "dry_wet_contact_observed": true,
+      "foot_contact_difference_wet_minus_dry": 0,
+      "impulse_ns": 32.0,
+      "material_interpretation": "paired patch-contact measurements; descriptive only, not causal or universal",
+      "max_tilt_difference_wet_minus_dry_deg": 78.35663077995203,
+      "min_payload_bottom_difference_wet_minus_dry_m": -0.25976586595404816,
+      "pair_status": "paired",
+      "peak_normal_force_difference_wet_minus_dry_n": 2304.591197943144,
+      "peak_tangential_force_difference_wet_minus_dry_n": 128.18740966102894,
+      "recovery": "lateral_escape",
+      "resumption_difference_wet_minus_dry_s": null,
+      "seed": "2",
+      "sign": -1,
+      "wet_outcome": "robot_fell",
+      "wet_outcome_class": "physical_fall",
+      "wet_parent_ids": [
+        "8b1560daa13e4a83"
+      ],
+      "wet_patch_contact_presence_difference": 0,
+      "wet_resumption_s": 7.819999999992888,
+      "wet_wet_contact_observed": true
+    },
+    {
+      "advance_seconds": 4.0,
+      "checkpoint": "restricted_rough_approach",
+      "completion_difference_wet_minus_dry": -1,
+      "dry_outcome": "completed",
+      "dry_outcome_class": "completed",
+      "dry_parent_ids": [
+        "4323e23dccc8456c"
+      ],
+      "dry_resumption_s": 8.61999999999216,
+      "dry_wet_contact_observed": true,
+      "foot_contact_difference_wet_minus_dry": 0,
+      "impulse_ns": 32.0,
+      "material_interpretation": "paired patch-contact measurements; descriptive only, not causal or universal",
+      "max_tilt_difference_wet_minus_dry_deg": 114.73355489438688,
+      "min_payload_bottom_difference_wet_minus_dry_m": -0.7654612288153091,
+      "pair_status": "paired",
+      "peak_normal_force_difference_wet_minus_dry_n": 1746.061142210431,
+      "peak_tangential_force_difference_wet_minus_dry_n": 210.1448070621086,
+      "recovery": "lateral_negative",
+      "resumption_difference_wet_minus_dry_s": null,
+      "seed": "2",
+      "sign": -1,
+      "wet_outcome": "robot_fell",
+      "wet_outcome_class": "physical_fall",
+      "wet_parent_ids": [
+        "8b1560daa13e4a83"
+      ],
+      "wet_patch_contact_presence_difference": 0,
+      "wet_resumption_s": null,
+      "wet_wet_contact_observed": true
+    },
+    {
+      "advance_seconds": 4.0,
+      "checkpoint": "restricted_rough_approach",
+      "completion_difference_wet_minus_dry": -1,
+      "dry_outcome": "completed",
+      "dry_outcome_class": "completed",
+      "dry_parent_ids": [
+        "4323e23dccc8456c"
+      ],
+      "dry_resumption_s": 7.899999999992815,
+      "dry_wet_contact_observed": true,
+      "foot_contact_difference_wet_minus_dry": 0,
+      "impulse_ns": 32.0,
+      "material_interpretation": "paired patch-contact measurements; descriptive only, not causal or universal",
+      "max_tilt_difference_wet_minus_dry_deg": 49.815024367210526,
+      "min_payload_bottom_difference_wet_minus_dry_m": -0.5479546773492168,
+      "pair_status": "paired",
+      "peak_normal_force_difference_wet_minus_dry_n": 2550.7260695450445,
+      "peak_tangential_force_difference_wet_minus_dry_n": 304.5941429597467,
+      "recovery": "stop",
+      "resumption_difference_wet_minus_dry_s": null,
+      "seed": "2",
+      "sign": -1,
+      "wet_outcome": "payload_dropped",
+      "wet_outcome_class": "physical_drop",
+      "wet_parent_ids": [
+        "8b1560daa13e4a83"
+      ],
+      "wet_patch_contact_presence_difference": 0,
+      "wet_resumption_s": null,
+      "wet_wet_contact_observed": true
+    }
+  ],
+  "qualification_provenance": {
+    "all_six_gate_pass": null,
+    "audit_type": null,
+    "parents": {
+      "4323e23dccc8456c": {
+        "completed": null,
+        "handoff_gate_record": null,
+        "manifest_sha256": null,
+        "model_sha256": "26c31c0292e5f358e7c78866803b6b250d5c1e3233833ead4be3e476949f42d2",
+        "path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/4323e23dccc8456c",
+        "seed": 2,
+        "summary_sha256": null,
+        "wet_mu": 1.0
+      },
+      "5e4d72e502b745f2": {
+        "completed": null,
+        "handoff_gate_record": null,
+        "manifest_sha256": null,
+        "model_sha256": "26c31c0292e5f358e7c78866803b6b250d5c1e3233833ead4be3e476949f42d2",
+        "path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/5e4d72e502b745f2",
+        "seed": 1,
+        "summary_sha256": null,
+        "wet_mu": 1.0
+      },
+      "8b1560daa13e4a83": {
+        "completed": null,
+        "handoff_gate_record": null,
+        "manifest_sha256": null,
+        "model_sha256": "5ad1dd28fe26bab782a15d3228280fcb8c1a2ab309c36cc31d750253e1bb56c0",
+        "path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/8b1560daa13e4a83",
+        "seed": 2,
+        "summary_sha256": null,
+        "wet_mu": 0.2
+      },
+      "e83bfc1f3f36401b": {
+        "completed": null,
+        "handoff_gate_record": null,
+        "manifest_sha256": null,
+        "model_sha256": "5ad1dd28fe26bab782a15d3228280fcb8c1a2ab309c36cc31d750253e1bb56c0",
+        "path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/e83bfc1f3f36401b",
+        "seed": 1,
+        "summary_sha256": null,
+        "wet_mu": 0.2
+      }
+    },
+    "selected_parity_pair": null,
+    "source": "campaign configuration parity_audit; copied as provenance, not recomputed by this trace analyzer"
+  },
+  "results": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-campaigns/warehouse_near_replication_v1/results.json",
+  "scope": "Read-only summaries of finalized listed forks. No simulations or physics were run."
+}

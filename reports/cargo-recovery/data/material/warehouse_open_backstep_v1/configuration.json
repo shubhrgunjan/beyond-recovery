@@ -1,0 +1,102 @@
+{
+  "id": "warehouse_open_backstep_v1",
+  "family": "cargo-wet-recovery-campaigns",
+  "cases": [
+    {
+      "parent": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/266f750772b84161",
+      "zero_control": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-recovery-forks/526012dc3ed8411d",
+      "runner": "run_cargo_wet_recovery_fork.py",
+      "checkpoint": "open_loaded_carry",
+      "advance_seconds": 0,
+      "impulse_ns": 32,
+      "sign": -1,
+      "recovery": "backstep"
+    },
+    {
+      "parent": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/e83bfc1f3f36401b",
+      "zero_control": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-recovery-forks/42fee27204394b4c",
+      "runner": "run_cargo_wet_recovery_fork.py",
+      "checkpoint": "open_loaded_carry",
+      "advance_seconds": 0,
+      "impulse_ns": 32,
+      "sign": -1,
+      "recovery": "backstep"
+    },
+    {
+      "parent": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/8b1560daa13e4a83",
+      "zero_control": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-recovery-forks/93de254a10944727",
+      "runner": "run_cargo_wet_recovery_fork.py",
+      "checkpoint": "open_loaded_carry",
+      "advance_seconds": 0,
+      "impulse_ns": 32,
+      "sign": -1,
+      "recovery": "backstep"
+    }
+  ],
+  "advance_seconds": 0,
+  "checkpoints": [
+    "open_loaded_carry"
+  ],
+  "recoveries": [
+    "backstep"
+  ],
+  "impulses_ns": [
+    32
+  ],
+  "sign": -1,
+  "scope": "Matched earlier open-state backstep option control, not a complete recovery bank",
+  "parents": {
+    "266f750772b84161": {
+      "path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/266f750772b84161",
+      "wet_mu": 0.2,
+      "seed": 0,
+      "model_sha256": "5ad1dd28fe26bab782a15d3228280fcb8c1a2ab309c36cc31d750253e1bb56c0"
+    },
+    "e83bfc1f3f36401b": {
+      "path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/e83bfc1f3f36401b",
+      "wet_mu": 0.2,
+      "seed": 1,
+      "model_sha256": "5ad1dd28fe26bab782a15d3228280fcb8c1a2ab309c36cc31d750253e1bb56c0"
+    },
+    "8b1560daa13e4a83": {
+      "path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/8b1560daa13e4a83",
+      "wet_mu": 0.2,
+      "seed": 2,
+      "model_sha256": "5ad1dd28fe26bab782a15d3228280fcb8c1a2ab309c36cc31d750253e1bb56c0"
+    }
+  },
+  "zero_controls": [
+    {
+      "parent": "266f750772b84161",
+      "zero_control": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-recovery-forks/526012dc3ed8411d",
+      "checkpoint": "open_loaded_carry",
+      "advance_seconds": 0,
+      "native_arrays_equal": true,
+      "max_native_error": 0,
+      "zero_summary_sha256": "76941dff75b65f3ea1c1a2c7a5bf13b5cfe4b3d4d3572a31ce36d5242e51df2f"
+    },
+    {
+      "parent": "e83bfc1f3f36401b",
+      "zero_control": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-recovery-forks/42fee27204394b4c",
+      "checkpoint": "open_loaded_carry",
+      "advance_seconds": 0,
+      "native_arrays_equal": true,
+      "max_native_error": 0,
+      "zero_summary_sha256": "7632487528d7de3aff16a1f8a48ea4747fa952a12ef8ec4257f0568f344dd897"
+    },
+    {
+      "parent": "8b1560daa13e4a83",
+      "zero_control": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-recovery-forks/93de254a10944727",
+      "checkpoint": "open_loaded_carry",
+      "advance_seconds": 0,
+      "native_arrays_equal": true,
+      "max_native_error": 0,
+      "zero_summary_sha256": "30f7d23f69526e41264cfa55ab77cf6562c37aa0bee76f22a0154eeb62e14f81"
+    }
+  ],
+  "runner_hashes": {
+    "run_cargo_wet_recovery_fork.py": "ab5fb48744f14bdf5e85d2b97faaecc1e2f196960db819fef926fc6f0511a0a3"
+  },
+  "plan_sha256": "32f2f86509f1217df75aa9af26705a9f825caefdb3fd6d4455014c73ce461e1b",
+  "workers": 3
+}

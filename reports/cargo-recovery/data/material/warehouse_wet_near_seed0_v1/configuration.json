@@ -1,0 +1,1301 @@
+{
+  "advance_seconds": 4.0,
+  "checkpoints": [
+    "restricted_rough_approach"
+  ],
+  "fork_runner": "run_cargo_wet_near_hazard_fork.py",
+  "id": "warehouse_wet_near_seed0_v1",
+  "impulses_ns": [
+    16.0,
+    24.0,
+    32.0
+  ],
+  "near_parity_audit": {
+    "audit": {
+      "audit": "wet_near_zero_handoff_parity",
+      "exact_zero_force_advance_all_parents": true,
+      "expected_advance_seconds": 4.0,
+      "interpretation_limits": [
+        "The audit establishes exact saved-state equivalence for these two wet/dry seed-0 zero-force runs, not a general material effect.",
+        "Intervention checkpoint digest may differ because friction arrays are intentionally part of the saved checkpoint even when native state and control/task fingerprints match.",
+        "Task state retains the intended wet_mu and visual-tint treatment labels, so wet/dry task-state hashes differ for those material fields.",
+        "The 4 s pre-roll is an explicit zero-force advance from each parent's restricted_rough_approach checkpoint."
+      ],
+      "matched_intervention_native_state_parity": {
+        "dry_checkpoint_digest": "7a1b942d494a387ce9bb42f2c7a650c2b38a1ed002ca70d42a3b447c2477c45c",
+        "exact": true,
+        "fingerprints": {
+          "checkpoint_digest_equal": false,
+          "controller_state_equal": true,
+          "controller_state_sha256_equal": true,
+          "model_fingerprint_equal": true,
+          "model_fingerprint_sha256_equal": true,
+          "normalized_task_state_equal_ignoring_material_metadata": true,
+          "normalized_task_state_sha256_equal_ignoring_material_metadata": true,
+          "policy_identity_equal": true,
+          "policy_identity_sha256_equal": true,
+          "policy_state_equal": true,
+          "policy_state_sha256_equal": true,
+          "simulator_state_equal": true,
+          "simulator_state_sha256_equal": true,
+          "task_state_equal": false,
+          "task_state_sha256_equal": false
+        },
+        "geom_friction_comparison": {
+          "different_values_gt_1e-12": 8,
+          "max_abs_friction_difference": 0.8,
+          "same_shape": true,
+          "shape": [
+            561,
+            3
+          ]
+        },
+        "native_state_comparison": {
+          "different_elements_gt_tolerance": 0,
+          "element_count": 591,
+          "max_abs_error": 0.0,
+          "native_arrays_equal_exact": true,
+          "native_arrays_equal_tolerance": true,
+          "rms_error": 0.0,
+          "same_shape": true,
+          "shape": [
+            591
+          ],
+          "tolerance": 1e-10
+        },
+        "native_state_sha256_dry": "b9dbf81bc16e81180a9c8b7d5a2cc6fce1fc1745c83be740eb3daa4cfe2945f1",
+        "native_state_sha256_wet": "b9dbf81bc16e81180a9c8b7d5a2cc6fce1fc1745c83be740eb3daa4cfe2945f1",
+        "normalized_task_state_material_metadata_ignored": [
+          "/pick/parameters/wet_mu",
+          "/mission/parameters/wet_mu",
+          "/layout/wet_contact/sliding_mu",
+          "/layout/wet_contact/visual_rgba[0:3]"
+        ],
+        "task_state_differences": [
+          {
+            "dry": 1.0,
+            "path": "$/layout/wet_contact/sliding_mu",
+            "wet": 0.2
+          },
+          {
+            "dry": 0.47,
+            "path": "$/layout/wet_contact/visual_rgba/0",
+            "wet": 0.22
+          },
+          {
+            "dry": 0.49,
+            "path": "$/layout/wet_contact/visual_rgba/1",
+            "wet": 0.48
+          },
+          {
+            "dry": 0.45,
+            "path": "$/layout/wet_contact/visual_rgba/2",
+            "wet": 0.78
+          },
+          {
+            "dry": 1.0,
+            "path": "$/mission/parameters/wet_mu",
+            "wet": 0.2
+          },
+          {
+            "dry": 1.0,
+            "path": "$/pick/parameters/wet_mu",
+            "wet": 0.2
+          }
+        ],
+        "wet_checkpoint_digest": "8671e054c11a07c1933523cfdd60b4b10dd43776042135c8320a455c1228635d"
+      },
+      "matched_parent_checkpoint_native_state_parity": {
+        "dry_checkpoint_digest": "d7eb18c6f68d2fe2079e6437965c46e11959414ed596c28ce5c70c8e00484e5f",
+        "geom_friction_comparison": {
+          "different_values_gt_1e-12": 8,
+          "max_abs_friction_difference": 0.8,
+          "same_shape": true,
+          "shape": [
+            561,
+            3
+          ]
+        },
+        "native_state_comparison": {
+          "different_elements_gt_tolerance": 0,
+          "element_count": 591,
+          "max_abs_error": 0.0,
+          "native_arrays_equal_exact": true,
+          "native_arrays_equal_tolerance": true,
+          "rms_error": 0.0,
+          "same_shape": true,
+          "shape": [
+            591
+          ],
+          "tolerance": 1e-10
+        },
+        "wet_checkpoint_digest": "e0a38f5a8abac898c6a8847716fb076403089d007a540259f5b076efc23633fd"
+      },
+      "matched_pre_roll_trace_parity": {
+        "dry_sample_count": 99,
+        "max_abs_pre_roll_elapsed_difference_s": 0.0,
+        "max_abs_qpos_error": 0.0,
+        "max_abs_qvel_error": 0.0,
+        "pre_roll_end_elapsed_dry_s": 3.97999999999638,
+        "pre_roll_end_elapsed_wet_s": 3.97999999999638,
+        "qpos_exact": true,
+        "qvel_exact": true,
+        "row_count_equal": true,
+        "wet_sample_count": 99
+      },
+      "parent_ids": {
+        "dry": "8eb770c5111c4c8a",
+        "wet": "266f750772b84161"
+      },
+      "per_parent_zero_force_advance": [
+        {
+          "actual_native_advance_s": 3.999999999996362,
+          "advance_seconds_exact_4s": true,
+          "advance_seconds_requested": 4.0,
+          "impulse_ns": 0.0,
+          "intervention_checkpoint_digest": "8671e054c11a07c1933523cfdd60b4b10dd43776042135c8320a455c1228635d",
+          "intervention_checkpoint_digest_matches_saved": true,
+          "intervention_checkpoint_fingerprint": {
+            "checkpoint_digest": "8671e054c11a07c1933523cfdd60b4b10dd43776042135c8320a455c1228635d",
+            "checkpoint_json_sha256": "2710c76ac6d54def5146b6c6926f295b39826f0ad8f6aa1e026e433a3d7e65f0",
+            "checkpoint_npz_sha256": "469acedd7870aee4ff50d81321c780bf642f7589d4f6b3b82e08980dc79081a5",
+            "controller_sha256": "22fda97025d6b7627def0b6bfe2435ed741cefcf0facb1e2e4e51e24cbe92746",
+            "model_fingerprint_sha256": "ec50ce471f1d6b88a77099d6eec9f73adb27a9e4de655d9992bd597da15cec5c",
+            "policy_identity_sha256": "9ec35a5e9e8f3252838f2fa35939aff19654d3058694dd6af23e3339e9cceabb",
+            "policy_state_sha256": "2076b022b1179d62a05cb9c237d058435ff1316debb233f158659c8f335552db",
+            "simulator_state_sha256": "013c7ec6063d3c4def2ad4a0c2083d0d777c2652e779dc500f324b701eb931bb",
+            "task_state_sha256": "df468f4e52ef2f907bc9b7760dee94fb8cfc992091c732f89885b467a1d43d52"
+          },
+          "intervention_checkpoint_native_time_s": 305.139999999795,
+          "intervention_geom_friction_sha256": "f1c4b52195b2df64708d94d80881c540aafd483cb6650f1331f59211c0dfe7d6",
+          "intervention_geom_friction_shape": [
+            561,
+            3
+          ],
+          "intervention_native_state_sha256": "b9dbf81bc16e81180a9c8b7d5a2cc6fce1fc1745c83be740eb3daa4cfe2945f1",
+          "material": "wet",
+          "mission_update_hz": 50,
+          "outcome": "completed",
+          "parent_checkpoint": "restricted_rough_approach",
+          "parent_checkpoint_digest": "e0a38f5a8abac898c6a8847716fb076403089d007a540259f5b076efc23633fd",
+          "parent_checkpoint_digest_matches_parent": true,
+          "parent_checkpoint_files": {
+            "json_sha256": "1a6f0d5c780f103c23a230efb824a51cff938e301518f178bae0a39fd6e4565e",
+            "npz_sha256": "ba74e93b1fd08a4d319a872553c19d0c6e88ecc99f0be610c5a15ab814fa6f5f"
+          },
+          "parent_checkpoint_geom_friction_sha256": "f1c4b52195b2df64708d94d80881c540aafd483cb6650f1331f59211c0dfe7d6",
+          "parent_checkpoint_native_state_sha256": "4e89c34b50b70d248cd21f6b8aa456c11651c0a562fc68ef67f0d31975dd027b",
+          "parent_checkpoint_native_time_s": 301.13999999979865,
+          "parent_completed": true,
+          "parent_path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/266f750772b84161",
+          "parent_run_id": "266f750772b84161",
+          "parent_seed": 0,
+          "parent_terminal_checkpoint_digest": "f736b2d5795f3cfe9e560f084b6e9d7396ce2f7766bf5f5035baeb3e160913bc",
+          "parent_terminal_checkpoint_files": {
+            "json_sha256": "57ee87e612ce4116022b5fe959334d7949d54cbe42da950fe9424e253db89e46",
+            "npz_sha256": "a6d2e0179a605153af9c695a7dc11809b94db87ec54792d8a809233f297b63a0"
+          },
+          "parent_terminal_vs_fork_terminal_native_state": {
+            "different_elements_gt_tolerance": 0,
+            "element_count": 591,
+            "max_abs_error": 0.0,
+            "native_arrays_equal_exact": true,
+            "native_arrays_equal_tolerance": true,
+            "rms_error": 0.0,
+            "same_shape": true,
+            "shape": [
+              591
+            ],
+            "tolerance": 1e-10
+          },
+          "parent_wet_mu": 0.2,
+          "pre_roll_sample_count_manifest": 99,
+          "pre_roll_step_s": 0.02,
+          "pre_roll_trace_sample_count": 99,
+          "pre_roll_trace_sha256": "1c1e5f6d6fe076770933217054ba3f86fa31e9042c7a2daa10438de919aead28",
+          "recovery": "continue",
+          "run_id": "01a0501482694ab2",
+          "run_path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/01a0501482694ab2",
+          "run_status": "complete",
+          "terminal_checkpoint_digest": "f736b2d5795f3cfe9e560f084b6e9d7396ce2f7766bf5f5035baeb3e160913bc",
+          "terminal_checkpoint_files": {
+            "json_sha256": "57ee87e612ce4116022b5fe959334d7949d54cbe42da950fe9424e253db89e46",
+            "npz_sha256": "a6d2e0179a605153af9c695a7dc11809b94db87ec54792d8a809233f297b63a0"
+          },
+          "zero_force_parent_terminal_native_exact": true
+        },
+        {
+          "actual_native_advance_s": 3.999999999996362,
+          "advance_seconds_exact_4s": true,
+          "advance_seconds_requested": 4.0,
+          "impulse_ns": 0.0,
+          "intervention_checkpoint_digest": "7a1b942d494a387ce9bb42f2c7a650c2b38a1ed002ca70d42a3b447c2477c45c",
+          "intervention_checkpoint_digest_matches_saved": true,
+          "intervention_checkpoint_fingerprint": {
+            "checkpoint_digest": "7a1b942d494a387ce9bb42f2c7a650c2b38a1ed002ca70d42a3b447c2477c45c",
+            "checkpoint_json_sha256": "01a4bf00b0813b56d37d1d43fa378d78fdcafe7e6a0775129b0d44aad5fc931f",
+            "checkpoint_npz_sha256": "376bc0282556cc037d6d736d5da2741687d971c335b660bb8da4da3c6164c039",
+            "controller_sha256": "22fda97025d6b7627def0b6bfe2435ed741cefcf0facb1e2e4e51e24cbe92746",
+            "model_fingerprint_sha256": "ec50ce471f1d6b88a77099d6eec9f73adb27a9e4de655d9992bd597da15cec5c",
+            "policy_identity_sha256": "9ec35a5e9e8f3252838f2fa35939aff19654d3058694dd6af23e3339e9cceabb",
+            "policy_state_sha256": "2076b022b1179d62a05cb9c237d058435ff1316debb233f158659c8f335552db",
+            "simulator_state_sha256": "013c7ec6063d3c4def2ad4a0c2083d0d777c2652e779dc500f324b701eb931bb",
+            "task_state_sha256": "ddd99df566e06bf2f0d1ce1d347c622ac45c8f5aa4379fb88252aa5b0302af1b"
+          },
+          "intervention_checkpoint_native_time_s": 305.139999999795,
+          "intervention_geom_friction_sha256": "9459c6b9f5d0bfaadf1f7e03ae485ed5c57e9adca30d1f612973259ebd62d636",
+          "intervention_geom_friction_shape": [
+            561,
+            3
+          ],
+          "intervention_native_state_sha256": "b9dbf81bc16e81180a9c8b7d5a2cc6fce1fc1745c83be740eb3daa4cfe2945f1",
+          "material": "dry",
+          "mission_update_hz": 50,
+          "outcome": "completed",
+          "parent_checkpoint": "restricted_rough_approach",
+          "parent_checkpoint_digest": "d7eb18c6f68d2fe2079e6437965c46e11959414ed596c28ce5c70c8e00484e5f",
+          "parent_checkpoint_digest_matches_parent": true,
+          "parent_checkpoint_files": {
+            "json_sha256": "02e4a16deff41dcd33897ab0ddeaa87f4a52cd9ebb305046121184eebf6ae6a8",
+            "npz_sha256": "33a1b5dacec1c0cd013ff9eaebebad26d34b7f96f982cb2d021fe34ec68fd6ad"
+          },
+          "parent_checkpoint_geom_friction_sha256": "9459c6b9f5d0bfaadf1f7e03ae485ed5c57e9adca30d1f612973259ebd62d636",
+          "parent_checkpoint_native_state_sha256": "4e89c34b50b70d248cd21f6b8aa456c11651c0a562fc68ef67f0d31975dd027b",
+          "parent_checkpoint_native_time_s": 301.13999999979865,
+          "parent_completed": true,
+          "parent_path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/8eb770c5111c4c8a",
+          "parent_run_id": "8eb770c5111c4c8a",
+          "parent_seed": 0,
+          "parent_terminal_checkpoint_digest": "25af9b7ad3015421740bc775bcd670a542205726503aa89dc49d03d26f84bd49",
+          "parent_terminal_checkpoint_files": {
+            "json_sha256": "113fe0a3f5f47aee6521810f4f933adc16a02bd79bab68ff90286c78a18847e7",
+            "npz_sha256": "8178f6888dc3cb3fe0bde71aafe6837a2d2a30cde440a84c61b18579042f97aa"
+          },
+          "parent_terminal_vs_fork_terminal_native_state": {
+            "different_elements_gt_tolerance": 0,
+            "element_count": 591,
+            "max_abs_error": 0.0,
+            "native_arrays_equal_exact": true,
+            "native_arrays_equal_tolerance": true,
+            "rms_error": 0.0,
+            "same_shape": true,
+            "shape": [
+              591
+            ],
+            "tolerance": 1e-10
+          },
+          "parent_wet_mu": 1.0,
+          "pre_roll_sample_count_manifest": 99,
+          "pre_roll_step_s": 0.02,
+          "pre_roll_trace_sample_count": 99,
+          "pre_roll_trace_sha256": "1c1e5f6d6fe076770933217054ba3f86fa31e9042c7a2daa10438de919aead28",
+          "recovery": "continue",
+          "run_id": "9bd25e31cc20402d",
+          "run_path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/9bd25e31cc20402d",
+          "run_status": "complete",
+          "terminal_checkpoint_digest": "25af9b7ad3015421740bc775bcd670a542205726503aa89dc49d03d26f84bd49",
+          "terminal_checkpoint_files": {
+            "json_sha256": "113fe0a3f5f47aee6521810f4f933adc16a02bd79bab68ff90286c78a18847e7",
+            "npz_sha256": "8178f6888dc3cb3fe0bde71aafe6837a2d2a30cde440a84c61b18579042f97aa"
+          },
+          "zero_force_parent_terminal_native_exact": true
+        }
+      ],
+      "scope": "Read-only saved checkpoint and trace audit; no simulation or physics run.",
+      "source_provenance": {
+        "dry_runner_sha256": "0e1390db9966d966224a4aaac6377b5ec7364942a17fa600aa3f835f981e2273",
+        "runner_sha256_equal": true,
+        "source_hashes_equal": true,
+        "wet_runner_sha256": "0e1390db9966d966224a4aaac6377b5ec7364942a17fa600aa3f835f981e2273"
+      },
+      "zero_force_terminal_native_parity": [
+        {
+          "actual_native_advance_s": 3.999999999996362,
+          "advance_seconds_exact_4s": true,
+          "advance_seconds_requested": 4.0,
+          "impulse_ns": 0.0,
+          "intervention_checkpoint_digest": "8671e054c11a07c1933523cfdd60b4b10dd43776042135c8320a455c1228635d",
+          "intervention_checkpoint_digest_matches_saved": true,
+          "intervention_checkpoint_fingerprint": {
+            "checkpoint_digest": "8671e054c11a07c1933523cfdd60b4b10dd43776042135c8320a455c1228635d",
+            "checkpoint_json_sha256": "2710c76ac6d54def5146b6c6926f295b39826f0ad8f6aa1e026e433a3d7e65f0",
+            "checkpoint_npz_sha256": "469acedd7870aee4ff50d81321c780bf642f7589d4f6b3b82e08980dc79081a5",
+            "controller_sha256": "22fda97025d6b7627def0b6bfe2435ed741cefcf0facb1e2e4e51e24cbe92746",
+            "model_fingerprint_sha256": "ec50ce471f1d6b88a77099d6eec9f73adb27a9e4de655d9992bd597da15cec5c",
+            "policy_identity_sha256": "9ec35a5e9e8f3252838f2fa35939aff19654d3058694dd6af23e3339e9cceabb",
+            "policy_state_sha256": "2076b022b1179d62a05cb9c237d058435ff1316debb233f158659c8f335552db",
+            "simulator_state_sha256": "013c7ec6063d3c4def2ad4a0c2083d0d777c2652e779dc500f324b701eb931bb",
+            "task_state_sha256": "df468f4e52ef2f907bc9b7760dee94fb8cfc992091c732f89885b467a1d43d52"
+          },
+          "intervention_checkpoint_native_time_s": 305.139999999795,
+          "intervention_geom_friction_sha256": "f1c4b52195b2df64708d94d80881c540aafd483cb6650f1331f59211c0dfe7d6",
+          "intervention_geom_friction_shape": [
+            561,
+            3
+          ],
+          "intervention_native_state_sha256": "b9dbf81bc16e81180a9c8b7d5a2cc6fce1fc1745c83be740eb3daa4cfe2945f1",
+          "material": "wet",
+          "mission_update_hz": 50,
+          "outcome": "completed",
+          "parent_checkpoint": "restricted_rough_approach",
+          "parent_checkpoint_digest": "e0a38f5a8abac898c6a8847716fb076403089d007a540259f5b076efc23633fd",
+          "parent_checkpoint_digest_matches_parent": true,
+          "parent_checkpoint_files": {
+            "json_sha256": "1a6f0d5c780f103c23a230efb824a51cff938e301518f178bae0a39fd6e4565e",
+            "npz_sha256": "ba74e93b1fd08a4d319a872553c19d0c6e88ecc99f0be610c5a15ab814fa6f5f"
+          },
+          "parent_checkpoint_geom_friction_sha256": "f1c4b52195b2df64708d94d80881c540aafd483cb6650f1331f59211c0dfe7d6",
+          "parent_checkpoint_native_state_sha256": "4e89c34b50b70d248cd21f6b8aa456c11651c0a562fc68ef67f0d31975dd027b",
+          "parent_checkpoint_native_time_s": 301.13999999979865,
+          "parent_completed": true,
+          "parent_path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/266f750772b84161",
+          "parent_run_id": "266f750772b84161",
+          "parent_seed": 0,
+          "parent_terminal_checkpoint_digest": "f736b2d5795f3cfe9e560f084b6e9d7396ce2f7766bf5f5035baeb3e160913bc",
+          "parent_terminal_checkpoint_files": {
+            "json_sha256": "57ee87e612ce4116022b5fe959334d7949d54cbe42da950fe9424e253db89e46",
+            "npz_sha256": "a6d2e0179a605153af9c695a7dc11809b94db87ec54792d8a809233f297b63a0"
+          },
+          "parent_terminal_vs_fork_terminal_native_state": {
+            "different_elements_gt_tolerance": 0,
+            "element_count": 591,
+            "max_abs_error": 0.0,
+            "native_arrays_equal_exact": true,
+            "native_arrays_equal_tolerance": true,
+            "rms_error": 0.0,
+            "same_shape": true,
+            "shape": [
+              591
+            ],
+            "tolerance": 1e-10
+          },
+          "parent_wet_mu": 0.2,
+          "pre_roll_sample_count_manifest": 99,
+          "pre_roll_step_s": 0.02,
+          "pre_roll_trace_sample_count": 99,
+          "pre_roll_trace_sha256": "1c1e5f6d6fe076770933217054ba3f86fa31e9042c7a2daa10438de919aead28",
+          "recovery": "continue",
+          "run_id": "01a0501482694ab2",
+          "run_path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/01a0501482694ab2",
+          "run_status": "complete",
+          "terminal_checkpoint_digest": "f736b2d5795f3cfe9e560f084b6e9d7396ce2f7766bf5f5035baeb3e160913bc",
+          "terminal_checkpoint_files": {
+            "json_sha256": "57ee87e612ce4116022b5fe959334d7949d54cbe42da950fe9424e253db89e46",
+            "npz_sha256": "a6d2e0179a605153af9c695a7dc11809b94db87ec54792d8a809233f297b63a0"
+          },
+          "zero_force_parent_terminal_native_exact": true
+        },
+        {
+          "actual_native_advance_s": 3.999999999996362,
+          "advance_seconds_exact_4s": true,
+          "advance_seconds_requested": 4.0,
+          "impulse_ns": 0.0,
+          "intervention_checkpoint_digest": "7a1b942d494a387ce9bb42f2c7a650c2b38a1ed002ca70d42a3b447c2477c45c",
+          "intervention_checkpoint_digest_matches_saved": true,
+          "intervention_checkpoint_fingerprint": {
+            "checkpoint_digest": "7a1b942d494a387ce9bb42f2c7a650c2b38a1ed002ca70d42a3b447c2477c45c",
+            "checkpoint_json_sha256": "01a4bf00b0813b56d37d1d43fa378d78fdcafe7e6a0775129b0d44aad5fc931f",
+            "checkpoint_npz_sha256": "376bc0282556cc037d6d736d5da2741687d971c335b660bb8da4da3c6164c039",
+            "controller_sha256": "22fda97025d6b7627def0b6bfe2435ed741cefcf0facb1e2e4e51e24cbe92746",
+            "model_fingerprint_sha256": "ec50ce471f1d6b88a77099d6eec9f73adb27a9e4de655d9992bd597da15cec5c",
+            "policy_identity_sha256": "9ec35a5e9e8f3252838f2fa35939aff19654d3058694dd6af23e3339e9cceabb",
+            "policy_state_sha256": "2076b022b1179d62a05cb9c237d058435ff1316debb233f158659c8f335552db",
+            "simulator_state_sha256": "013c7ec6063d3c4def2ad4a0c2083d0d777c2652e779dc500f324b701eb931bb",
+            "task_state_sha256": "ddd99df566e06bf2f0d1ce1d347c622ac45c8f5aa4379fb88252aa5b0302af1b"
+          },
+          "intervention_checkpoint_native_time_s": 305.139999999795,
+          "intervention_geom_friction_sha256": "9459c6b9f5d0bfaadf1f7e03ae485ed5c57e9adca30d1f612973259ebd62d636",
+          "intervention_geom_friction_shape": [
+            561,
+            3
+          ],
+          "intervention_native_state_sha256": "b9dbf81bc16e81180a9c8b7d5a2cc6fce1fc1745c83be740eb3daa4cfe2945f1",
+          "material": "dry",
+          "mission_update_hz": 50,
+          "outcome": "completed",
+          "parent_checkpoint": "restricted_rough_approach",
+          "parent_checkpoint_digest": "d7eb18c6f68d2fe2079e6437965c46e11959414ed596c28ce5c70c8e00484e5f",
+          "parent_checkpoint_digest_matches_parent": true,
+          "parent_checkpoint_files": {
+            "json_sha256": "02e4a16deff41dcd33897ab0ddeaa87f4a52cd9ebb305046121184eebf6ae6a8",
+            "npz_sha256": "33a1b5dacec1c0cd013ff9eaebebad26d34b7f96f982cb2d021fe34ec68fd6ad"
+          },
+          "parent_checkpoint_geom_friction_sha256": "9459c6b9f5d0bfaadf1f7e03ae485ed5c57e9adca30d1f612973259ebd62d636",
+          "parent_checkpoint_native_state_sha256": "4e89c34b50b70d248cd21f6b8aa456c11651c0a562fc68ef67f0d31975dd027b",
+          "parent_checkpoint_native_time_s": 301.13999999979865,
+          "parent_completed": true,
+          "parent_path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/8eb770c5111c4c8a",
+          "parent_run_id": "8eb770c5111c4c8a",
+          "parent_seed": 0,
+          "parent_terminal_checkpoint_digest": "25af9b7ad3015421740bc775bcd670a542205726503aa89dc49d03d26f84bd49",
+          "parent_terminal_checkpoint_files": {
+            "json_sha256": "113fe0a3f5f47aee6521810f4f933adc16a02bd79bab68ff90286c78a18847e7",
+            "npz_sha256": "8178f6888dc3cb3fe0bde71aafe6837a2d2a30cde440a84c61b18579042f97aa"
+          },
+          "parent_terminal_vs_fork_terminal_native_state": {
+            "different_elements_gt_tolerance": 0,
+            "element_count": 591,
+            "max_abs_error": 0.0,
+            "native_arrays_equal_exact": true,
+            "native_arrays_equal_tolerance": true,
+            "rms_error": 0.0,
+            "same_shape": true,
+            "shape": [
+              591
+            ],
+            "tolerance": 1e-10
+          },
+          "parent_wet_mu": 1.0,
+          "pre_roll_sample_count_manifest": 99,
+          "pre_roll_step_s": 0.02,
+          "pre_roll_trace_sample_count": 99,
+          "pre_roll_trace_sha256": "1c1e5f6d6fe076770933217054ba3f86fa31e9042c7a2daa10438de919aead28",
+          "recovery": "continue",
+          "run_id": "9bd25e31cc20402d",
+          "run_path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/9bd25e31cc20402d",
+          "run_status": "complete",
+          "terminal_checkpoint_digest": "25af9b7ad3015421740bc775bcd670a542205726503aa89dc49d03d26f84bd49",
+          "terminal_checkpoint_files": {
+            "json_sha256": "113fe0a3f5f47aee6521810f4f933adc16a02bd79bab68ff90286c78a18847e7",
+            "npz_sha256": "8178f6888dc3cb3fe0bde71aafe6837a2d2a30cde440a84c61b18579042f97aa"
+          },
+          "zero_force_parent_terminal_native_exact": true
+        }
+      ],
+      "zero_force_terminal_parity_all_exact": true,
+      "zero_fork_ids": {
+        "dry": "9bd25e31cc20402d",
+        "wet": "01a0501482694ab2"
+      }
+    },
+    "matched_intervention_native_state_parity": {
+      "dry_checkpoint_digest": "7a1b942d494a387ce9bb42f2c7a650c2b38a1ed002ca70d42a3b447c2477c45c",
+      "exact": true,
+      "fingerprints": {
+        "checkpoint_digest_equal": false,
+        "controller_state_equal": true,
+        "controller_state_sha256_equal": true,
+        "model_fingerprint_equal": true,
+        "model_fingerprint_sha256_equal": true,
+        "normalized_task_state_equal_ignoring_material_metadata": true,
+        "normalized_task_state_sha256_equal_ignoring_material_metadata": true,
+        "policy_identity_equal": true,
+        "policy_identity_sha256_equal": true,
+        "policy_state_equal": true,
+        "policy_state_sha256_equal": true,
+        "simulator_state_equal": true,
+        "simulator_state_sha256_equal": true,
+        "task_state_equal": false,
+        "task_state_sha256_equal": false
+      },
+      "geom_friction_comparison": {
+        "different_values_gt_1e-12": 8,
+        "max_abs_friction_difference": 0.8,
+        "same_shape": true,
+        "shape": [
+          561,
+          3
+        ]
+      },
+      "native_state_comparison": {
+        "different_elements_gt_tolerance": 0,
+        "element_count": 591,
+        "max_abs_error": 0.0,
+        "native_arrays_equal_exact": true,
+        "native_arrays_equal_tolerance": true,
+        "rms_error": 0.0,
+        "same_shape": true,
+        "shape": [
+          591
+        ],
+        "tolerance": 1e-10
+      },
+      "native_state_sha256_dry": "b9dbf81bc16e81180a9c8b7d5a2cc6fce1fc1745c83be740eb3daa4cfe2945f1",
+      "native_state_sha256_wet": "b9dbf81bc16e81180a9c8b7d5a2cc6fce1fc1745c83be740eb3daa4cfe2945f1",
+      "normalized_task_state_material_metadata_ignored": [
+        "/pick/parameters/wet_mu",
+        "/mission/parameters/wet_mu",
+        "/layout/wet_contact/sliding_mu",
+        "/layout/wet_contact/visual_rgba[0:3]"
+      ],
+      "task_state_differences": [
+        {
+          "dry": 1.0,
+          "path": "$/layout/wet_contact/sliding_mu",
+          "wet": 0.2
+        },
+        {
+          "dry": 0.47,
+          "path": "$/layout/wet_contact/visual_rgba/0",
+          "wet": 0.22
+        },
+        {
+          "dry": 0.49,
+          "path": "$/layout/wet_contact/visual_rgba/1",
+          "wet": 0.48
+        },
+        {
+          "dry": 0.45,
+          "path": "$/layout/wet_contact/visual_rgba/2",
+          "wet": 0.78
+        },
+        {
+          "dry": 1.0,
+          "path": "$/mission/parameters/wet_mu",
+          "wet": 0.2
+        },
+        {
+          "dry": 1.0,
+          "path": "$/pick/parameters/wet_mu",
+          "wet": 0.2
+        }
+      ],
+      "wet_checkpoint_digest": "8671e054c11a07c1933523cfdd60b4b10dd43776042135c8320a455c1228635d"
+    },
+    "matched_pre_roll_trace_parity": {
+      "dry_sample_count": 99,
+      "max_abs_pre_roll_elapsed_difference_s": 0.0,
+      "max_abs_qpos_error": 0.0,
+      "max_abs_qvel_error": 0.0,
+      "pre_roll_end_elapsed_dry_s": 3.97999999999638,
+      "pre_roll_end_elapsed_wet_s": 3.97999999999638,
+      "qpos_exact": true,
+      "qvel_exact": true,
+      "row_count_equal": true,
+      "wet_sample_count": 99
+    },
+    "selected_advance_records": [
+      {
+        "actual_native_advance_s": 3.999999999996362,
+        "advance_seconds_exact_4s": true,
+        "advance_seconds_requested": 4.0,
+        "impulse_ns": 0.0,
+        "intervention_checkpoint_digest": "7a1b942d494a387ce9bb42f2c7a650c2b38a1ed002ca70d42a3b447c2477c45c",
+        "intervention_checkpoint_digest_matches_saved": true,
+        "intervention_checkpoint_fingerprint": {
+          "checkpoint_digest": "7a1b942d494a387ce9bb42f2c7a650c2b38a1ed002ca70d42a3b447c2477c45c",
+          "checkpoint_json_sha256": "01a4bf00b0813b56d37d1d43fa378d78fdcafe7e6a0775129b0d44aad5fc931f",
+          "checkpoint_npz_sha256": "376bc0282556cc037d6d736d5da2741687d971c335b660bb8da4da3c6164c039",
+          "controller_sha256": "22fda97025d6b7627def0b6bfe2435ed741cefcf0facb1e2e4e51e24cbe92746",
+          "model_fingerprint_sha256": "ec50ce471f1d6b88a77099d6eec9f73adb27a9e4de655d9992bd597da15cec5c",
+          "policy_identity_sha256": "9ec35a5e9e8f3252838f2fa35939aff19654d3058694dd6af23e3339e9cceabb",
+          "policy_state_sha256": "2076b022b1179d62a05cb9c237d058435ff1316debb233f158659c8f335552db",
+          "simulator_state_sha256": "013c7ec6063d3c4def2ad4a0c2083d0d777c2652e779dc500f324b701eb931bb",
+          "task_state_sha256": "ddd99df566e06bf2f0d1ce1d347c622ac45c8f5aa4379fb88252aa5b0302af1b"
+        },
+        "intervention_checkpoint_native_time_s": 305.139999999795,
+        "intervention_geom_friction_sha256": "9459c6b9f5d0bfaadf1f7e03ae485ed5c57e9adca30d1f612973259ebd62d636",
+        "intervention_geom_friction_shape": [
+          561,
+          3
+        ],
+        "intervention_native_state_sha256": "b9dbf81bc16e81180a9c8b7d5a2cc6fce1fc1745c83be740eb3daa4cfe2945f1",
+        "material": "dry",
+        "mission_update_hz": 50,
+        "outcome": "completed",
+        "parent_checkpoint": "restricted_rough_approach",
+        "parent_checkpoint_digest": "d7eb18c6f68d2fe2079e6437965c46e11959414ed596c28ce5c70c8e00484e5f",
+        "parent_checkpoint_digest_matches_parent": true,
+        "parent_checkpoint_files": {
+          "json_sha256": "02e4a16deff41dcd33897ab0ddeaa87f4a52cd9ebb305046121184eebf6ae6a8",
+          "npz_sha256": "33a1b5dacec1c0cd013ff9eaebebad26d34b7f96f982cb2d021fe34ec68fd6ad"
+        },
+        "parent_checkpoint_geom_friction_sha256": "9459c6b9f5d0bfaadf1f7e03ae485ed5c57e9adca30d1f612973259ebd62d636",
+        "parent_checkpoint_native_state_sha256": "4e89c34b50b70d248cd21f6b8aa456c11651c0a562fc68ef67f0d31975dd027b",
+        "parent_checkpoint_native_time_s": 301.13999999979865,
+        "parent_completed": true,
+        "parent_path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/8eb770c5111c4c8a",
+        "parent_run_id": "8eb770c5111c4c8a",
+        "parent_seed": 0,
+        "parent_terminal_checkpoint_digest": "25af9b7ad3015421740bc775bcd670a542205726503aa89dc49d03d26f84bd49",
+        "parent_terminal_checkpoint_files": {
+          "json_sha256": "113fe0a3f5f47aee6521810f4f933adc16a02bd79bab68ff90286c78a18847e7",
+          "npz_sha256": "8178f6888dc3cb3fe0bde71aafe6837a2d2a30cde440a84c61b18579042f97aa"
+        },
+        "parent_terminal_vs_fork_terminal_native_state": {
+          "different_elements_gt_tolerance": 0,
+          "element_count": 591,
+          "max_abs_error": 0.0,
+          "native_arrays_equal_exact": true,
+          "native_arrays_equal_tolerance": true,
+          "rms_error": 0.0,
+          "same_shape": true,
+          "shape": [
+            591
+          ],
+          "tolerance": 1e-10
+        },
+        "parent_wet_mu": 1.0,
+        "pre_roll_sample_count_manifest": 99,
+        "pre_roll_step_s": 0.02,
+        "pre_roll_trace_sample_count": 99,
+        "pre_roll_trace_sha256": "1c1e5f6d6fe076770933217054ba3f86fa31e9042c7a2daa10438de919aead28",
+        "recovery": "continue",
+        "run_id": "9bd25e31cc20402d",
+        "run_path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/9bd25e31cc20402d",
+        "run_status": "complete",
+        "terminal_checkpoint_digest": "25af9b7ad3015421740bc775bcd670a542205726503aa89dc49d03d26f84bd49",
+        "terminal_checkpoint_files": {
+          "json_sha256": "113fe0a3f5f47aee6521810f4f933adc16a02bd79bab68ff90286c78a18847e7",
+          "npz_sha256": "8178f6888dc3cb3fe0bde71aafe6837a2d2a30cde440a84c61b18579042f97aa"
+        },
+        "zero_force_parent_terminal_native_exact": true
+      },
+      {
+        "actual_native_advance_s": 3.999999999996362,
+        "advance_seconds_exact_4s": true,
+        "advance_seconds_requested": 4.0,
+        "impulse_ns": 0.0,
+        "intervention_checkpoint_digest": "8671e054c11a07c1933523cfdd60b4b10dd43776042135c8320a455c1228635d",
+        "intervention_checkpoint_digest_matches_saved": true,
+        "intervention_checkpoint_fingerprint": {
+          "checkpoint_digest": "8671e054c11a07c1933523cfdd60b4b10dd43776042135c8320a455c1228635d",
+          "checkpoint_json_sha256": "2710c76ac6d54def5146b6c6926f295b39826f0ad8f6aa1e026e433a3d7e65f0",
+          "checkpoint_npz_sha256": "469acedd7870aee4ff50d81321c780bf642f7589d4f6b3b82e08980dc79081a5",
+          "controller_sha256": "22fda97025d6b7627def0b6bfe2435ed741cefcf0facb1e2e4e51e24cbe92746",
+          "model_fingerprint_sha256": "ec50ce471f1d6b88a77099d6eec9f73adb27a9e4de655d9992bd597da15cec5c",
+          "policy_identity_sha256": "9ec35a5e9e8f3252838f2fa35939aff19654d3058694dd6af23e3339e9cceabb",
+          "policy_state_sha256": "2076b022b1179d62a05cb9c237d058435ff1316debb233f158659c8f335552db",
+          "simulator_state_sha256": "013c7ec6063d3c4def2ad4a0c2083d0d777c2652e779dc500f324b701eb931bb",
+          "task_state_sha256": "df468f4e52ef2f907bc9b7760dee94fb8cfc992091c732f89885b467a1d43d52"
+        },
+        "intervention_checkpoint_native_time_s": 305.139999999795,
+        "intervention_geom_friction_sha256": "f1c4b52195b2df64708d94d80881c540aafd483cb6650f1331f59211c0dfe7d6",
+        "intervention_geom_friction_shape": [
+          561,
+          3
+        ],
+        "intervention_native_state_sha256": "b9dbf81bc16e81180a9c8b7d5a2cc6fce1fc1745c83be740eb3daa4cfe2945f1",
+        "material": "wet",
+        "mission_update_hz": 50,
+        "outcome": "completed",
+        "parent_checkpoint": "restricted_rough_approach",
+        "parent_checkpoint_digest": "e0a38f5a8abac898c6a8847716fb076403089d007a540259f5b076efc23633fd",
+        "parent_checkpoint_digest_matches_parent": true,
+        "parent_checkpoint_files": {
+          "json_sha256": "1a6f0d5c780f103c23a230efb824a51cff938e301518f178bae0a39fd6e4565e",
+          "npz_sha256": "ba74e93b1fd08a4d319a872553c19d0c6e88ecc99f0be610c5a15ab814fa6f5f"
+        },
+        "parent_checkpoint_geom_friction_sha256": "f1c4b52195b2df64708d94d80881c540aafd483cb6650f1331f59211c0dfe7d6",
+        "parent_checkpoint_native_state_sha256": "4e89c34b50b70d248cd21f6b8aa456c11651c0a562fc68ef67f0d31975dd027b",
+        "parent_checkpoint_native_time_s": 301.13999999979865,
+        "parent_completed": true,
+        "parent_path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/266f750772b84161",
+        "parent_run_id": "266f750772b84161",
+        "parent_seed": 0,
+        "parent_terminal_checkpoint_digest": "f736b2d5795f3cfe9e560f084b6e9d7396ce2f7766bf5f5035baeb3e160913bc",
+        "parent_terminal_checkpoint_files": {
+          "json_sha256": "57ee87e612ce4116022b5fe959334d7949d54cbe42da950fe9424e253db89e46",
+          "npz_sha256": "a6d2e0179a605153af9c695a7dc11809b94db87ec54792d8a809233f297b63a0"
+        },
+        "parent_terminal_vs_fork_terminal_native_state": {
+          "different_elements_gt_tolerance": 0,
+          "element_count": 591,
+          "max_abs_error": 0.0,
+          "native_arrays_equal_exact": true,
+          "native_arrays_equal_tolerance": true,
+          "rms_error": 0.0,
+          "same_shape": true,
+          "shape": [
+            591
+          ],
+          "tolerance": 1e-10
+        },
+        "parent_wet_mu": 0.2,
+        "pre_roll_sample_count_manifest": 99,
+        "pre_roll_step_s": 0.02,
+        "pre_roll_trace_sample_count": 99,
+        "pre_roll_trace_sha256": "1c1e5f6d6fe076770933217054ba3f86fa31e9042c7a2daa10438de919aead28",
+        "recovery": "continue",
+        "run_id": "01a0501482694ab2",
+        "run_path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-near-recovery-forks/01a0501482694ab2",
+        "run_status": "complete",
+        "terminal_checkpoint_digest": "f736b2d5795f3cfe9e560f084b6e9d7396ce2f7766bf5f5035baeb3e160913bc",
+        "terminal_checkpoint_files": {
+          "json_sha256": "57ee87e612ce4116022b5fe959334d7949d54cbe42da950fe9424e253db89e46",
+          "npz_sha256": "a6d2e0179a605153af9c695a7dc11809b94db87ec54792d8a809233f297b63a0"
+        },
+        "zero_force_parent_terminal_native_exact": true
+      }
+    ]
+  },
+  "near_parity_file": "/home/saidevdhal/twinbench-research/engine/.cache/vla/wet-near-zero-parity.json",
+  "near_parity_file_sha256": "aa1d930c7a28e3b2f57a505585b2287a05633d360cac40f0fdae5f254e39c7fb",
+  "parents": {
+    "266f750772b84161": {
+      "completed": true,
+      "manifest_sha256": "8f3b5586c7c192a3838b828a038dc72203c516d35264261f5d3a8d0c5b71f48a",
+      "model_sha256": "5ad1dd28fe26bab782a15d3228280fcb8c1a2ab309c36cc31d750253e1bb56c0",
+      "path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/266f750772b84161",
+      "seed": 0,
+      "summary_sha256": "0690cff572d236cdeeb179da2c47c2e4ebaaabaebf63a3a6455d31768d93f336",
+      "wet_mu": 0.2
+    },
+    "8eb770c5111c4c8a": {
+      "completed": true,
+      "manifest_sha256": "99fd585267bce05dd8662f2e4efdfe168924004fb3cc53c76cd7ba4876b7356e",
+      "model_sha256": "26c31c0292e5f358e7c78866803b6b250d5c1e3233833ead4be3e476949f42d2",
+      "path": "/home/saidevdhal/twinbench-research/engine/.cache/cargo-wet-missions/8eb770c5111c4c8a",
+      "seed": 0,
+      "summary_sha256": "0413c2e99413c78347dcd63ca39548bd4fba1e25fb8eec237557124d33114576",
+      "wet_mu": 1.0
+    }
+  },
+  "parity_audit": {
+    "audit": "wet_dry_handoff_and_native_state_audit",
+    "corrected_handoff_gate": {
+      "all_six_gate_pass": true,
+      "criteria": "pickup-gate.json must be handoff_qualified=true, with sustained unsupported bilateral hold ending at the final sample; parent also complete and baseline_eligible.",
+      "parents": [
+        {
+          "baseline_eligible": true,
+          "completed": true,
+          "ending_unsupported_hold_s": 16.11999999999894,
+          "gate_pass": true,
+          "handoff_qualified": true,
+          "hold_requirement_s": 2.0,
+          "material": "wet",
+          "maximum_sample_gap_s": 0.2,
+          "outcome": "completed",
+          "qualification_status": "pass_lift_only",
+          "run_id": "266f750772b84161",
+          "seed": 0,
+          "status": "complete"
+        },
+        {
+          "baseline_eligible": true,
+          "completed": true,
+          "ending_unsupported_hold_s": 16.079999999998947,
+          "gate_pass": true,
+          "handoff_qualified": true,
+          "hold_requirement_s": 2.0,
+          "material": "wet",
+          "maximum_sample_gap_s": 0.2,
+          "outcome": "completed",
+          "qualification_status": "pass_lift_only",
+          "run_id": "e83bfc1f3f36401b",
+          "seed": 1,
+          "status": "complete"
+        },
+        {
+          "baseline_eligible": true,
+          "completed": true,
+          "ending_unsupported_hold_s": 16.079999999998947,
+          "gate_pass": true,
+          "handoff_qualified": true,
+          "hold_requirement_s": 2.0,
+          "material": "wet",
+          "maximum_sample_gap_s": 0.2,
+          "outcome": "completed",
+          "qualification_status": "pass_lift_only",
+          "run_id": "8b1560daa13e4a83",
+          "seed": 2,
+          "status": "complete"
+        },
+        {
+          "baseline_eligible": true,
+          "completed": true,
+          "ending_unsupported_hold_s": 16.11999999999894,
+          "gate_pass": true,
+          "handoff_qualified": true,
+          "hold_requirement_s": 2.0,
+          "material": "dry",
+          "maximum_sample_gap_s": 0.2,
+          "outcome": "completed",
+          "qualification_status": "pass_lift_only",
+          "run_id": "8eb770c5111c4c8a",
+          "seed": 0,
+          "status": "complete"
+        },
+        {
+          "baseline_eligible": true,
+          "completed": true,
+          "ending_unsupported_hold_s": 16.079999999998947,
+          "gate_pass": true,
+          "handoff_qualified": true,
+          "hold_requirement_s": 2.0,
+          "material": "dry",
+          "maximum_sample_gap_s": 0.2,
+          "outcome": "completed",
+          "qualification_status": "pass_lift_only",
+          "run_id": "5e4d72e502b745f2",
+          "seed": 1,
+          "status": "complete"
+        },
+        {
+          "baseline_eligible": true,
+          "completed": true,
+          "ending_unsupported_hold_s": 16.079999999998947,
+          "gate_pass": true,
+          "handoff_qualified": true,
+          "hold_requirement_s": 2.0,
+          "material": "dry",
+          "maximum_sample_gap_s": 0.2,
+          "outcome": "completed",
+          "qualification_status": "pass_lift_only",
+          "run_id": "4323e23dccc8456c",
+          "seed": 2,
+          "status": "complete"
+        }
+      ]
+    },
+    "matched_carry_checkpoint_count": 12,
+    "matched_checkpoint_names": [
+      "carry_initial",
+      "open_loaded_carry",
+      "restricted_rough_approach",
+      "late_open_loaded_carry"
+    ],
+    "matched_wet_dry_parent_carry_checkpoint_native_arrays": [
+      {
+        "checkpoint": "carry_initial",
+        "dry_digest": "1c57ba36f1fbd15050bcc6788c7c1ec735b2be82e0c9228e42b2e917cc9868b5",
+        "dry_run": "8eb770c5111c4c8a",
+        "native_state_comparison": {
+          "different_elements_gt_1e-10": 0,
+          "element_count": 591,
+          "max_abs_error": 0.0,
+          "native_arrays_equal_1e-10": true,
+          "native_arrays_equal_exact": true,
+          "rms_error": 0.0,
+          "same_shape": true
+        },
+        "seed": 0,
+        "wet_digest": "e55ea2fce3c49ae9e9555de5b33b855584013ff4d07275babac728f641eed7b9",
+        "wet_run": "266f750772b84161"
+      },
+      {
+        "checkpoint": "open_loaded_carry",
+        "dry_digest": "1b6c8e94c99ed8fbdd5807e2090bf1b9d454972ac8bed4676d25814d0b352f00",
+        "dry_run": "8eb770c5111c4c8a",
+        "native_state_comparison": {
+          "different_elements_gt_1e-10": 0,
+          "element_count": 591,
+          "max_abs_error": 0.0,
+          "native_arrays_equal_1e-10": true,
+          "native_arrays_equal_exact": true,
+          "rms_error": 0.0,
+          "same_shape": true
+        },
+        "seed": 0,
+        "wet_digest": "6e01ab0d4e34bc34a9b0bfa22f9311cc84f94c2b7b9255de10fc11e433e789ba",
+        "wet_run": "266f750772b84161"
+      },
+      {
+        "checkpoint": "restricted_rough_approach",
+        "dry_digest": "d7eb18c6f68d2fe2079e6437965c46e11959414ed596c28ce5c70c8e00484e5f",
+        "dry_run": "8eb770c5111c4c8a",
+        "native_state_comparison": {
+          "different_elements_gt_1e-10": 0,
+          "element_count": 591,
+          "max_abs_error": 0.0,
+          "native_arrays_equal_1e-10": true,
+          "native_arrays_equal_exact": true,
+          "rms_error": 0.0,
+          "same_shape": true
+        },
+        "seed": 0,
+        "wet_digest": "e0a38f5a8abac898c6a8847716fb076403089d007a540259f5b076efc23633fd",
+        "wet_run": "266f750772b84161"
+      },
+      {
+        "checkpoint": "late_open_loaded_carry",
+        "dry_digest": "cc8c7c4cf6a077a24f9d18fbc962202c7878c811ab7f3ea1609d73aa671cb473",
+        "dry_run": "8eb770c5111c4c8a",
+        "native_state_comparison": {
+          "different_elements_gt_1e-10": 0,
+          "element_count": 591,
+          "max_abs_error": 0.0,
+          "native_arrays_equal_1e-10": true,
+          "native_arrays_equal_exact": true,
+          "rms_error": 0.0,
+          "same_shape": true
+        },
+        "seed": 0,
+        "wet_digest": "775b4444cc00c071f6505e794e4bbe977cbfbd95d57de74a7a49352d97e068c3",
+        "wet_run": "266f750772b84161"
+      },
+      {
+        "checkpoint": "carry_initial",
+        "dry_digest": "3038a45c6b0fe2bb2a1f1b3ba463d5a2c1c7a6c1b5493fe5bc1d5fa3f0cf71f5",
+        "dry_run": "5e4d72e502b745f2",
+        "native_state_comparison": {
+          "different_elements_gt_1e-10": 0,
+          "element_count": 591,
+          "max_abs_error": 0.0,
+          "native_arrays_equal_1e-10": true,
+          "native_arrays_equal_exact": true,
+          "rms_error": 0.0,
+          "same_shape": true
+        },
+        "seed": 1,
+        "wet_digest": "7bc67e6b1ed1b7d08d07d28a1cf555bf60a75c1a12960d9c207589d8ecd8dbca",
+        "wet_run": "e83bfc1f3f36401b"
+      },
+      {
+        "checkpoint": "open_loaded_carry",
+        "dry_digest": "eed7792c355725e67207fc9409f7a2d9847e970d9e144717a1fbc1986d22b894",
+        "dry_run": "5e4d72e502b745f2",
+        "native_state_comparison": {
+          "different_elements_gt_1e-10": 0,
+          "element_count": 591,
+          "max_abs_error": 0.0,
+          "native_arrays_equal_1e-10": true,
+          "native_arrays_equal_exact": true,
+          "rms_error": 0.0,
+          "same_shape": true
+        },
+        "seed": 1,
+        "wet_digest": "1094764a8c98762d0f51ea2730f5d853fa4a1f26285f65d213fc97fb7843c192",
+        "wet_run": "e83bfc1f3f36401b"
+      },
+      {
+        "checkpoint": "restricted_rough_approach",
+        "dry_digest": "b58454fdfa41d43dc71430527b96c4d495c714e995cba9f9dbe04c85cac39fb8",
+        "dry_run": "5e4d72e502b745f2",
+        "native_state_comparison": {
+          "different_elements_gt_1e-10": 0,
+          "element_count": 591,
+          "max_abs_error": 0.0,
+          "native_arrays_equal_1e-10": true,
+          "native_arrays_equal_exact": true,
+          "rms_error": 0.0,
+          "same_shape": true
+        },
+        "seed": 1,
+        "wet_digest": "176bcfa4d9ec06295ace4a63a66042d6664173a87dc4a35bd8f30b338ed7a75d",
+        "wet_run": "e83bfc1f3f36401b"
+      },
+      {
+        "checkpoint": "late_open_loaded_carry",
+        "dry_digest": "e8b3d0864bbfcc1d45c72633d565ba4c65f1fa01a154b637d4c7d2e1b307bf9b",
+        "dry_run": "5e4d72e502b745f2",
+        "native_state_comparison": {
+          "different_elements_gt_1e-10": 0,
+          "element_count": 591,
+          "max_abs_error": 0.0,
+          "native_arrays_equal_1e-10": true,
+          "native_arrays_equal_exact": true,
+          "rms_error": 0.0,
+          "same_shape": true
+        },
+        "seed": 1,
+        "wet_digest": "ecc3c5bf7bf37cf5cae39890bd85c8fa64ec8e356ad8736019b9302db46409ec",
+        "wet_run": "e83bfc1f3f36401b"
+      },
+      {
+        "checkpoint": "carry_initial",
+        "dry_digest": "dc8aa7be5d68d4e7cedf2f7924be3908721cfc8894a94e520caf590ed1f98a6b",
+        "dry_run": "4323e23dccc8456c",
+        "native_state_comparison": {
+          "different_elements_gt_1e-10": 0,
+          "element_count": 591,
+          "max_abs_error": 0.0,
+          "native_arrays_equal_1e-10": true,
+          "native_arrays_equal_exact": true,
+          "rms_error": 0.0,
+          "same_shape": true
+        },
+        "seed": 2,
+        "wet_digest": "336d625375a2e8ef2d1a8e36b19978ba0f5c55d1a9b9ee765ce7f99f08fd209d",
+        "wet_run": "8b1560daa13e4a83"
+      },
+      {
+        "checkpoint": "open_loaded_carry",
+        "dry_digest": "46974ac1289c90419560a199ccd2d97daa6bf72a08cde0337ae4ee3adca5b53a",
+        "dry_run": "4323e23dccc8456c",
+        "native_state_comparison": {
+          "different_elements_gt_1e-10": 0,
+          "element_count": 591,
+          "max_abs_error": 0.0,
+          "native_arrays_equal_1e-10": true,
+          "native_arrays_equal_exact": true,
+          "rms_error": 0.0,
+          "same_shape": true
+        },
+        "seed": 2,
+        "wet_digest": "5ce4b1a6cdced4434d121066553c5f79f8a0996252a557a861c712ffad218c37",
+        "wet_run": "8b1560daa13e4a83"
+      },
+      {
+        "checkpoint": "restricted_rough_approach",
+        "dry_digest": "33d409dd4d56924221f8db126fc3045089ad6cb2706000a60c97e709954906b0",
+        "dry_run": "4323e23dccc8456c",
+        "native_state_comparison": {
+          "different_elements_gt_1e-10": 0,
+          "element_count": 591,
+          "max_abs_error": 0.0,
+          "native_arrays_equal_1e-10": true,
+          "native_arrays_equal_exact": true,
+          "rms_error": 0.0,
+          "same_shape": true
+        },
+        "seed": 2,
+        "wet_digest": "a28900a414153e40332f412d50a685aaae54035c0e728e2a64e52aec02b6ec12",
+        "wet_run": "8b1560daa13e4a83"
+      },
+      {
+        "checkpoint": "late_open_loaded_carry",
+        "dry_digest": "8273c2e16b123993676bf8592fc226af8072245231e858172552f7404e7a5591",
+        "dry_run": "4323e23dccc8456c",
+        "native_state_comparison": {
+          "different_elements_gt_1e-10": 0,
+          "element_count": 591,
+          "max_abs_error": 0.0,
+          "native_arrays_equal_1e-10": true,
+          "native_arrays_equal_exact": true,
+          "rms_error": 0.0,
+          "same_shape": true
+        },
+        "seed": 2,
+        "wet_digest": "20eea97caa77315ad715d986698b9e439f907d477238eb4aebaad233f49c1fc2",
+        "wet_run": "8b1560daa13e4a83"
+      }
+    ],
+    "matched_wet_dry_parent_checkpoint_geom_friction": {
+      "all_pairs_have_material_friction_difference": true,
+      "comparisons": [
+        {
+          "checkpoint": "carry_initial",
+          "different_values_gt_1e-12": 8,
+          "dry_mu": 1.0,
+          "max_abs_friction_difference": 0.8,
+          "seed": 0,
+          "shape": [
+            561,
+            3
+          ],
+          "wet_mu": 0.2
+        },
+        {
+          "checkpoint": "open_loaded_carry",
+          "different_values_gt_1e-12": 8,
+          "dry_mu": 1.0,
+          "max_abs_friction_difference": 0.8,
+          "seed": 0,
+          "shape": [
+            561,
+            3
+          ],
+          "wet_mu": 0.2
+        },
+        {
+          "checkpoint": "restricted_rough_approach",
+          "different_values_gt_1e-12": 8,
+          "dry_mu": 1.0,
+          "max_abs_friction_difference": 0.8,
+          "seed": 0,
+          "shape": [
+            561,
+            3
+          ],
+          "wet_mu": 0.2
+        },
+        {
+          "checkpoint": "late_open_loaded_carry",
+          "different_values_gt_1e-12": 8,
+          "dry_mu": 1.0,
+          "max_abs_friction_difference": 0.8,
+          "seed": 0,
+          "shape": [
+            561,
+            3
+          ],
+          "wet_mu": 0.2
+        },
+        {
+          "checkpoint": "carry_initial",
+          "different_values_gt_1e-12": 8,
+          "dry_mu": 1.0,
+          "max_abs_friction_difference": 0.8,
+          "seed": 1,
+          "shape": [
+            561,
+            3
+          ],
+          "wet_mu": 0.2
+        },
+        {
+          "checkpoint": "open_loaded_carry",
+          "different_values_gt_1e-12": 8,
+          "dry_mu": 1.0,
+          "max_abs_friction_difference": 0.8,
+          "seed": 1,
+          "shape": [
+            561,
+            3
+          ],
+          "wet_mu": 0.2
+        },
+        {
+          "checkpoint": "restricted_rough_approach",
+          "different_values_gt_1e-12": 8,
+          "dry_mu": 1.0,
+          "max_abs_friction_difference": 0.8,
+          "seed": 1,
+          "shape": [
+            561,
+            3
+          ],
+          "wet_mu": 0.2
+        },
+        {
+          "checkpoint": "late_open_loaded_carry",
+          "different_values_gt_1e-12": 8,
+          "dry_mu": 1.0,
+          "max_abs_friction_difference": 0.8,
+          "seed": 1,
+          "shape": [
+            561,
+            3
+          ],
+          "wet_mu": 0.2
+        },
+        {
+          "checkpoint": "carry_initial",
+          "different_values_gt_1e-12": 8,
+          "dry_mu": 1.0,
+          "max_abs_friction_difference": 0.8,
+          "seed": 2,
+          "shape": [
+            561,
+            3
+          ],
+          "wet_mu": 0.2
+        },
+        {
+          "checkpoint": "open_loaded_carry",
+          "different_values_gt_1e-12": 8,
+          "dry_mu": 1.0,
+          "max_abs_friction_difference": 0.8,
+          "seed": 2,
+          "shape": [
+            561,
+            3
+          ],
+          "wet_mu": 0.2
+        },
+        {
+          "checkpoint": "restricted_rough_approach",
+          "different_values_gt_1e-12": 8,
+          "dry_mu": 1.0,
+          "max_abs_friction_difference": 0.8,
+          "seed": 2,
+          "shape": [
+            561,
+            3
+          ],
+          "wet_mu": 0.2
+        },
+        {
+          "checkpoint": "late_open_loaded_carry",
+          "different_values_gt_1e-12": 8,
+          "dry_mu": 1.0,
+          "max_abs_friction_difference": 0.8,
+          "seed": 2,
+          "shape": [
+            561,
+            3
+          ],
+          "wet_mu": 0.2
+        }
+      ],
+      "note": "Friction is captured separately from native_state in RecoveryCheckpoint NPZ; this verifies wet/dry material distinction despite matching native integration arrays."
+    },
+    "native_state_comparison": "Raw saved RecoveryCheckpoint native_state float64 arrays; exact elementwise and max/RMS absolute differences reported.",
+    "parent_ids": {
+      "dry": {
+        "0": "8eb770c5111c4c8a",
+        "1": "5e4d72e502b745f2",
+        "2": "4323e23dccc8456c"
+      },
+      "wet": {
+        "0": "266f750772b84161",
+        "1": "e83bfc1f3f36401b",
+        "2": "8b1560daa13e4a83"
+      }
+    },
+    "scope": "Read-only artifact comparison; no simulation or physics rerun.",
+    "zero_fork_ids": {
+      "dry": "fbdb389df71e4613",
+      "wet": "f694f341f782444f"
+    },
+    "zero_fork_terminal_parity": [
+      {
+        "exact_zero_fork_terminal_parity": true,
+        "fork_completed": true,
+        "fork_id": "f694f341f782444f",
+        "fork_outcome": "completed",
+        "fork_status": "complete",
+        "fork_terminal_digest": "f736b2d5795f3cfe9e560f084b6e9d7396ce2f7766bf5f5035baeb3e160913bc",
+        "material": "wet",
+        "parent_checkpoint": "restricted_rough_approach",
+        "parent_checkpoint_digest_matches_parent": true,
+        "parent_run_id": "266f750772b84161",
+        "parent_terminal_digest": "f736b2d5795f3cfe9e560f084b6e9d7396ce2f7766bf5f5035baeb3e160913bc",
+        "parent_terminal_vs_fork_terminal_native_state": {
+          "different_elements_gt_1e-10": 0,
+          "element_count": 591,
+          "max_abs_error": 0.0,
+          "native_arrays_equal_1e-10": true,
+          "native_arrays_equal_exact": true,
+          "rms_error": 0.0,
+          "same_shape": true
+        }
+      },
+      {
+        "exact_zero_fork_terminal_parity": true,
+        "fork_completed": true,
+        "fork_id": "fbdb389df71e4613",
+        "fork_outcome": "completed",
+        "fork_status": "complete",
+        "fork_terminal_digest": "25af9b7ad3015421740bc775bcd670a542205726503aa89dc49d03d26f84bd49",
+        "material": "dry",
+        "parent_checkpoint": "restricted_rough_approach",
+        "parent_checkpoint_digest_matches_parent": true,
+        "parent_run_id": "8eb770c5111c4c8a",
+        "parent_terminal_digest": "25af9b7ad3015421740bc775bcd670a542205726503aa89dc49d03d26f84bd49",
+        "parent_terminal_vs_fork_terminal_native_state": {
+          "different_elements_gt_1e-10": 0,
+          "element_count": 591,
+          "max_abs_error": 0.0,
+          "native_arrays_equal_1e-10": true,
+          "native_arrays_equal_exact": true,
+          "rms_error": 0.0,
+          "same_shape": true
+        }
+      }
+    ],
+    "zero_fork_terminal_parity_all_exact": true
+  },
+  "parity_file": "/home/saidevdhal/twinbench-research/engine/.cache/vla/wet-dry-handoff-audit.json",
+  "parity_file_sha256": "026b4dd76347905b923023dc65a6457ae722d86f11cb79213f8248ac81095fd9",
+  "parity_pair": {
+    "checkpoint": "restricted_rough_approach",
+    "dry_digest": "d7eb18c6f68d2fe2079e6437965c46e11959414ed596c28ce5c70c8e00484e5f",
+    "dry_run": "8eb770c5111c4c8a",
+    "native_state_comparison": {
+      "different_elements_gt_1e-10": 0,
+      "element_count": 591,
+      "max_abs_error": 0.0,
+      "native_arrays_equal_1e-10": true,
+      "native_arrays_equal_exact": true,
+      "rms_error": 0.0,
+      "same_shape": true
+    },
+    "seed": 0,
+    "wet_digest": "e0a38f5a8abac898c6a8847716fb076403089d007a540259f5b076efc23633fd",
+    "wet_run": "266f750772b84161"
+  },
+  "recoveries": [
+    "continue",
+    "stop",
+    "backstep",
+    "lateral_escape",
+    "lateral_negative"
+  ],
+  "runner_sha256": "0e1390db9966d966224a4aaac6377b5ec7364942a17fa600aa3f835f981e2273",
+  "scope": "Finite paired dry/wet native engineering forks; no hardware or general recovery claim",
+  "sign": -1,
+  "workers": 6
+}
