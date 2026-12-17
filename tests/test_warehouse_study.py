@@ -436,3 +436,135 @@ def test_forecast_uses_initial_state_only_and_one_decision_per_whole_grid():
     next(r for r in bad if r["threshold"]==trigger(r["seed"]))["physics"]="unexpected"
     with pytest.raises(ValueError,match="forecast did not match"):
         evaluate(model,meta,bad,decisions,setups,scores)
+
+
+def test_primary_queue_covers_both_contact_models_once_without_reassigning_starts():
+    from decision_trials import schedule
+    from repeat_design import roster,SEEDS,threshold,SITES
+    jobs=[job for p in range(14) for job in schedule(p,14)]
+    assert len(jobs)==len(set(jobs))==len(roster())
+    assert sorted((s,h) for s,h,_ in jobs)==roster()
+    assert sorted((s,h) for s,h,running in jobs if running)==[(400,800),(400,1600)]
+    for site in ("first",*SITES):
+        offsets=sorted(threshold(s,site) for s in SEEDS[:6])
+        assert len(set(offsets))==6 and np.allclose(np.diff(offsets),.07/6)
+        for i in range(6,len(SEEDS),6):
+            assert sorted(threshold(s,site) for s in SEEDS[i:i+6])==offsets
+    with pytest.raises(ValueError):
+        schedule(0,13)
+
+
+def test_development_choice_and_commanded_timing_are_locked():
+    from evidence import read
+    from load_checks import load,targets,ORDINARY
+    from load_design import activation,wrench,choice
+    import load_results
+    original=read(DATA/"load-choice.json")
+    controls,rows=[load(DATA/f"load-development-{k}.csv") for k in ("controls","actions")]
+    assert load_results.setting(controls,rows)==original
+    assert original["load_n"]==120 and sum(x["success"] for x in rows)==69
+    assert wrench(100)==(0.,0.,-100.,0.,-13.,0.)
+    with pytest.raises(ValueError):
+        choice(rows[:-1]+rows[:1])
+    with pytest.raises(ValueError,match="ineligible"):
+        choice([dict(r,hand="immediate") for r in rows])
+    assert choice([dict(r,success=1) for r in rows])["load_n"] is None
+    for key,at in (("immediate",10),("delayed",60)):
+        assert activation(key)==at
+        profile=np.array([closure(k-at-1) for k in range(100)])
+        targets(profile[:,None]*ORDINARY/.65,.65,at)
+        with pytest.raises(ValueError):
+            targets(profile[:,None]*ORDINARY/.65,.65,at-1)
+
+
+def simulated_option_bank(s,h,first,hand,k,*,control=1,physical=1,patterns=None):
+    """An artificial command outcome vector for testing the analysis only."""
+    from repeat_results import RESPONSES
+    from repeat_design import responses
+    commands=[a+"_"+b for a,b in responses(hand)]
+    assert 0<=k<=len(commands)
+    n=patterns if patterns is not None else len(commands)
+    return dict(seed=s,hz=h,first_n=first,hand=hand,station="late",second_n=100,k=k,any=int(k>0),
+                physical_zero=int(k==0 and physical),baseline_success=control,reached=1,confirmed=1,
+                elapsed_before_s=20.,shift_m=.02,body_deg=4.,input_patterns=n,pose_patterns=n,
+                **{key:(int(commands.index(key)<k) if key in commands else None) for key in RESPONSES})
+
+
+def test_loss_is_conditional_on_a_deliverable_first_history_with_reversals_visible():
+    from repeat_results import contrast
+    base=simulated_option_bank(400,800,0,"ordinary",4)
+    hurt=simulated_option_bank(400,800,100,"ordinary",0)
+    early=simulated_option_bank(400,800,100,"early",2)
+    sham=simulated_option_bank(400,800,0,"early",2)
+    pair=contrast(base,hurt,early,sham)
+    assert pair["both_controls"]==pair["loss"]==pair["strict_loss"]==pair["rescue"]==1
+    assert pair["lost_k"]==4 and pair["continue_timing"]==1 and not pair["continue_sham_timing"]
+    unqualified=contrast(base,dict(hurt,baseline_success=0),early,sham)
+    assert unqualified["lost_k"]==4 and not (unqualified["both_controls"] or unqualified["loss"])
+    placement=contrast(base,dict(hurt,physical_zero=0),early,sham)
+    assert placement["loss"]==1 and placement["strict_loss"]==0
+    reverse=contrast(hurt,base,early,sham)
+    assert reverse["lost_k"]==-4 and reverse["reverse"]==1 and reverse["loss"]==0
+
+
+def test_decision_distinguishes_problem_fix_and_ceiling():
+    from repeat_results import contrast
+    from repeat_design import roster
+    from decision_results import evaluate, classify, analysis
+    def artificial(k,p):
+        return [contrast(simulated_option_bank(s,h,0,"ordinary",4),
+                         simulated_option_bank(s,h,100,"ordinary",k),
+                         simulated_option_bank(s,h,100,"early",p),
+                         simulated_option_bank(s,h,0,"early",2)) for s,h in roster()]
+    flat=evaluate(artificial(4,2),range(400,424))
+    drop=evaluate(artificial(0,2),range(400,424))
+    weak=evaluate(artificial(0,0),range(400,424))
+    assert flat["loss"]["overall"]["n"]==24 and flat["loss"]["overall"]["mean"]==0
+    assert flat["zero_losses_upper95_if_iid"]==pytest.approx(1-.05**(1/24))
+    assert flat["counts"]["table"][4][4]==48 and drop["counts"]["table"][4][0]==48
+    assert classify([flat,flat],24)==("below_project_threshold","hold")
+    assert classify([flat,drop],24)==("sensitive_to_contact_model","hold")
+    assert classify([drop,drop],17)==("insufficient_coverage","hold")
+    assert classify([drop,weak],24)==("supported","no_case_for_early_grip")
+    assert classify([drop,drop],24)==("supported","prototype")
+    data=artificial(0,2)
+    one_rate_only=[dict(r,both_controls=int(r["hz"]==800),loss=int(r["hz"]==800)) for r in data]
+    result,table=analysis(one_rate_only,data)
+    assert len(table)==24 and result["original"]["loss"]["overall"]["n"]==0
+    assert result["common_starts"]==[] and result["problem"]=="insufficient_coverage"
+    with pytest.raises(ValueError,match="coverage"):
+        analysis(data[1:]+data[-1:],data)
+    short,_=analysis(data[:12],data[:12],seeds=tuple(range(400,406)))
+    assert short["action"]=="hold" and short["problem"]=="interim"
+
+
+def test_pulse_validation_distinguishes_early_and_late_moments():
+    from repeat_results import validate_force
+    from repeat_design import wrench
+    src=dict(pulse_ticks=10,pulse_fz_ns=-20.,pulse_mx_nms=-2.6,pulse_my_nms=0.,success=1,
+             outcome="completed",elapsed_s=450.,clock_s=320.,duration_s=130.,id="synthetic")
+    assert wrench("late",100)[3:5]==(-13.,0.)
+    assert wrench("early",100)[3:5]==(0.,-13.)
+    validate_force(src,"late",100)
+    with pytest.raises(ValueError):
+        validate_force(src,"early",100)
+    with pytest.raises(ValueError):
+        validate_force(dict(src,pulse_ticks=9),"late",100)
+
+
+def test_early_orientation_signal_has_a_direction_and_excludes_the_early_drop():
+    from orientation import angles,flags,study
+    from verify_release import load_calibration
+    load_calibration()
+    c=math.cos(math.pi/8)
+    s=math.sin(math.pi/8)
+    forward=angles([c,0,s,0])
+    opposite=angles([c,0,-s,0])
+    assert forward==pytest.approx(angles([-c,0,-s,0]))
+    assert forward[1:]==pytest.approx([-45,45]) and opposite[1:]==pytest.approx([45,45])
+    assert flags(forward[0],forward[2],.04)==dict(slope=1,unsigned=1,displacement=0,never=0)
+    assert flags(-.5,30,.04)["slope"]==0
+    output=study("calibration")
+    assert len(output["early_failures"])==1 and output["counts"]["n"]==11
+    assert output["counts"]["slope"]["warned_failure"]==2
+    assert [output["counts"][k]["false_alarm"] for k in ("slope","unsigned","displacement")]==[0,4,5]

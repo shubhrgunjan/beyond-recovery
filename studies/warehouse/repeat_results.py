@@ -1,6 +1,7 @@
 """Analyze temporal response loss across matched first-load histories. No simulation imports."""
 from __future__ import annotations
 
+import argparse
 from collections import Counter
 import numpy as np
 
@@ -27,18 +28,20 @@ def validate_force(r,site,level):
           and (not r["success"] or r["elapsed_s"]<=900),(r["id"],"wrench or outcome"))
 
 
-def matrices(starts,histories,stations,trials,*,sensitivity=False):
+def matrices(starts,histories,stations,trials,*,sensitivity=False,primary_only=False,blocks=None):
     """Bind every second pulse to its own ordinary-suffix reference and original pickup."""
+    planned=roster() if blocks is None else blocks
+    check(set(planned)<=set(roster()) and len(set(planned))==len(planned),"unplanned start")
     begin={r["id"]:r for r in starts}
     past={r["history"]:r for r in histories}
     split={(r["history"],r["station"]):r for r in stations}
     opts={r["id"]:r for r in trials}
-    check(len(begin)==len(starts)==len(roster()) and len(past)==len(histories)
+    check(len(begin)==len(starts)==len(planned) and len(past)==len(histories)
           and len(split)==len(stations) and len(opts)==len(trials),"duplicate records")
     expected_past=set()
     expected_trials=set()
     expected_stations=set()
-    for s,h in roster():
+    for s,h in planned:
         z=begin[start_name(s,h)]
         check(z["seed"]==s and z["hz"]==h and z["qualified"]==int(z["outcome"]=="completed") and
               z["threshold"]==threshold(s,"first"),"start")
@@ -72,10 +75,10 @@ def matrices(starts,histories,stations,trials,*,sensitivity=False):
                           and x["gate_sha256"]==p["summary_sha256"] and x["clock_s"]<p["elapsed_s"]
                           and abs(x["clock_s"]-p["clock_s"]-x["delay_s"])<1.e-7 and
                           (site=="early" or split[key,"early"]["clock_s"]<x["clock_s"]),"second exposure")
-                    if sensitivity and site=="early":
+                    if (sensitivity or primary_only) and site=="early":
                         continue
                     for force in LOADS:
-                        if sensitivity and force!=100:
+                        if (sensitivity or primary_only) and force!=100:
                             continue
                         pulse=set()
                         for move,grip in responses(hand):
@@ -95,13 +98,15 @@ def matrices(starts,histories,stations,trials,*,sensitivity=False):
     return begin,past,split,opts
 
 
-def score(starts,histories,stations,trials,*,sensitivity=False):
-    _,past,split,opts=matrices(starts,histories,stations,trials,sensitivity=sensitivity)
+def score(starts,histories,stations,trials,*,sensitivity=False,primary_only=False,blocks=None):
+    planned=roster() if blocks is None else blocks
+    _,past,split,opts=matrices(starts,histories,stations,trials,sensitivity=sensitivity,
+                               primary_only=primary_only,blocks=planned)
     rows=[]
-    for s,h in roster():
+    for s,h in planned:
         for site in SITES:
             for force in LOADS:
-                if sensitivity and (site,force)!=("late",100):
+                if (sensitivity or primary_only) and (site,force)!=("late",100):
                     continue
                 for f in INITIAL:
                     for hand in HANDS:
@@ -120,6 +125,8 @@ def score(starts,histories,stations,trials,*,sensitivity=False):
                         rows.append(dict(seed=s,hz=h,history=key,first_n=f,hand=hand,station=site,
                             second_n=force,baseline_success=p["success"] if p else 0,
                             reached=int(bool(x)),n=len(runs),k=k,any=int(k>0),
+                            input_patterns=len({r["input_sha256"] for r in runs if r["response_samples"]}),
+                            pose_patterns=len({r["pose_sha256"] for r in runs if r["response_samples"]}),
                             physical_zero=int(bool(runs) and all(r["outcome"] in ("payload_dropped","robot_fell")
                                               for r in runs)),
                             confirmed=int(bool(x) and p["sustained_s"] is not None and p["sustained_s"]<=x["delay_s"]),
@@ -137,6 +144,8 @@ def contrast(base,loaded,prepared,clean):
     ready=int(bool(loaded["confirmed"] and eligible))
     row=dict(seed=base["seed"],hz=base["hz"],station=base["station"],second_n=base["second_n"],
              both_controls=eligible,confirmed=ready,loss=loss,reverse=reverse,
+             all_commands=int(all(x["input_patterns"]==x["pose_patterns"]==4 for x in (base,loaded))),
+             clean_control=base["baseline_success"],
              strict_loss=loss*loaded["physical_zero"],strict_reverse=reverse*base["physical_zero"],
              confirmed_loss=loss*ready,untouched=base["k"],after_first=loaded["k"],
              lost_k=base["k"]-loaded["k"],lost_any=base["any"]-loaded["any"],
@@ -163,13 +172,14 @@ def contrast(base,loaded,prepared,clean):
     return row
 
 
-def contrasts(scores,*,sensitivity=False):
+def contrasts(scores,*,sensitivity=False,primary_only=False,blocks=None):
+    planned=roster() if blocks is None else blocks
     ix={(r["seed"],r["hz"],r["station"],r["second_n"],r["first_n"],r["hand"]):r for r in scores}
-    cells=[("late",100)] if sensitivity else [(k,f) for k in SITES for f in LOADS]
-    check(len(ix)==len(scores)==len(roster())*len(cells)*4,"score matrix")
+    cells=[("late",100)] if (sensitivity or primary_only) else [(k,f) for k in SITES for f in LOADS]
+    check(len(ix)==len(scores)==len(planned)*len(cells)*4,"score matrix")
     return [contrast(*(ix[s,h,site,force,f,hand] for f,hand in
                          ((0,"ordinary"),(100,"ordinary"),(100,"early"),(0,"early"))))
-            for s,h in roster() for site,force in cells]
+            for s,h in planned for site,force in cells]
 
 
 def paired_reports(rows,field,bound=1,predicate=lambda r:True):
@@ -178,7 +188,7 @@ def paired_reports(rows,field,bound=1,predicate=lambda r:True):
 
 def event_counts(v):
     g=grouped(v,"seed")
-    out={k:sum(r[k] for r in v) for k in ("both_controls","confirmed","first_control","early_control",
+    out={k:sum(r[k] for r in v) for k in ("both_controls","confirmed","all_commands","clean_control","first_control","early_control",
           "sham_control","rescue","newly_lost","extra_control_loss","prepared_any")}
     for name in ("loss","reverse","strict_loss","strict_reverse","confirmed_loss"):
         out[name]=sum(r[name] for r in v)
@@ -216,9 +226,9 @@ def evaluation(v):
     return result
 
 
-def results(starts,histories,stations,trials,*,sensitivity=False):
-    scores=score(starts,histories,stations,trials,sensitivity=sensitivity)
-    pairs=contrasts(scores,sensitivity=sensitivity)
+def results(starts,histories,stations,trials,*,sensitivity=False,primary_only=False):
+    scores=score(starts,histories,stations,trials,sensitivity=sensitivity,primary_only=primary_only)
+    pairs=contrasts(scores,sensitivity=sensitivity,primary_only=primary_only)
     out=dict(protocol_sha256=script_hash("protocol-15.md" if sensitivity else PLAN),
              n_starts=len(starts),n_histories=len(histories),
              n_stations=len(stations),n_trials=len(trials),pickup=dict(Counter(r["outcome"] for r in starts)),
@@ -237,7 +247,7 @@ def results(starts,histories,stations,trials,*,sensitivity=False):
     for (site,force),v in grouped(pairs,"station","second_n").items():
         out["exposures"][f"{site}-{force}"]=evaluation(v)
     ix={(r["seed"],r["hz"],r["station"],r["second_n"]):r for r in pairs}
-    for f in (() if sensitivity else LOADS):
+    for f in (() if (sensitivity or primary_only) else LOADS):
         out["position_effect"][str(f)]={k:compare(
           {(s,h):ix[s,h,"late",f][k]-ix[s,h,"early",f][k] for s,h in roster()},SEEDS,bound)
           for k,bound in (("lost_k",8),("continue_timing",2),("lost_any",2))}
@@ -256,20 +266,24 @@ def results(starts,histories,stations,trials,*,sensitivity=False):
     return out,scores,pairs
 
 
-def build():
+def build(scope="full"):
     from repeat_evidence import assemble
-    inputs=assemble()
+    which={"sensitivity":scope=="handles","primary_only":scope=="primary"}
+    prefix={"handles":"grip-repeat","primary":"repeat-primary","full":"repeat"}[scope]
+    inputs=assemble(**which)
+    out,scores,pairs=results(*inputs,**which)
     for label,rows in zip(FILES,inputs,strict=True):
-        file=DATA/f"repeat-{label}.csv"
+        file=DATA/f"{prefix}-{label}.csv"
         export_csv(file,rows)
         check(load(file)==rows,("round trip",label))
-    out,scores,pairs=results(*inputs)
-    export_csv(DATA/"repeat-scores.csv",scores)
-    export_csv(DATA/"repeat-contrasts.csv",pairs)
-    export(DATA/"repeat-summary.json",out)
+    export_csv(DATA/f"{prefix}-scores.csv",scores)
+    export_csv(DATA/f"{prefix}-contrasts.csv",pairs)
+    export(DATA/f"{prefix}-summary.json",out)
     v=out["exposures"]["late-100"]
     print(v["lost_k"]["overall"],v["continue_timing"]["overall"],v["counts"])
 
 
 if __name__=="__main__":
-    build()
+    cli=argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("scope",choices=("full","primary","handles"),default="full",nargs="?")
+    build(**vars(cli.parse_args()))

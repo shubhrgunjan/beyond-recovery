@@ -323,6 +323,34 @@ def verify_predictions():
           and len(states)==576 and len(choices)==48,"prediction order and integrity")
 
 
+def load_calibration():
+    from load_checks import load
+    import load_results
+    from orientation import study
+    controls,actions=[load(DATA/f"load-development-{x}.csv") for x in ("controls","actions")]
+    locked=load_results.setting(controls,actions)
+    check(locked==read(DATA/"load-choice.json") and
+          as_json(load_results.summary("development",controls,actions,locked)[0])==
+          read(DATA/"load-development-summary.json"),"development selection")
+    a={x["id"]:x for x in actions if x["load_n"] in (100,120)}
+    v=load(DATA/"load-overlap.csv",fields=("cargo","partner"))
+    check(len(a)==len(v)==24 and a.keys()=={x["id"] for x in v},"overlap selection")
+    for r in v:
+        src=a[r["id"]]
+        check(all(src[k]==r[k] for k in ("seed","hz","load_n","outcome","summary_sha256")) and
+              1000*src["depth_m"]==r["depth_mm"] and 0<=r["peak_s"]<min(12,src["duration_s"]),
+              "peak contact")
+    m=read(WEB/"media"/"crate-slope.json")
+    check(m["sha256"]==sha(WEB/"media"/m["file"]) and m["script_sha256"]==script_hash("orientation_view.py")
+          and m["camera_script_sha256"]==script_hash("replay.py") and m["frames"]==[600,-1],
+          "camera provenance")
+    for name,ex in m["examples"].items():
+        r=a[name]
+        check(ex["outcome"]==r["outcome"] and ex["trace_sha256"]==r["trace_sha256"]
+              and ex["terminal_s"]==r["duration_s"],"render source")
+    study("calibration")
+
+
 def verify(end):
     pilot=verify_sources()
     dev=replay_data("timing")
@@ -345,6 +373,14 @@ def verify(end):
     verify_predictions()
     print("Repaired support and prospective forecasts verified.")
     if end=="firm":return
+    load_calibration()
+    print("Single-jolt calibration, selection and orientation checked.")
+    if end=="calibration":return
+    if end in ("decision","all"):
+        import decision_results
+        decision_results.build(False)
+        print("Primary two-jolt comparison and handle sensitivity verified.")
+        if end=="decision":return
     reserve_check("test")
     print("Preventive choice and paired test verified.")
     if end=="test":return
@@ -360,6 +396,6 @@ def verify(end):
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--through",choices=("timing","delayed","replication","development","firm","test","all"),
-                   default="firm")
+    p.add_argument("--through",choices=("timing","delayed","replication","development","firm","calibration","decision","test","all"),
+                   default="calibration")
     verify(p.parse_args().through)

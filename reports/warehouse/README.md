@@ -12,7 +12,7 @@ We use a simulated humanoid carrying a 2 kg crate. We can save the whole robot a
 
 - **The floor fooled us.** Near a rough patch the robot finished 223 of 400 attempts. Its simulated toes could get caught *under* the floor tiles. After changing the support underneath those tiles and making the contacts firmer, the same pushes and responses produced 400 of 400 deliveries. That experiment no longer supports a claim that low traction took away the robot's options.
 - **Timing is worth testing.** In one incident caused by the original setup, tightening the grip as walking resumed worked with all five movement choices. Waiting a second left just one. [Watch the same walk side by side](media/one-second.mp4). This is one unusual example. It gives no general one-second rule.
-- **The problem can show up much later.** We briefly pulled down on one side of the crate after the robot passed the tiles. In a small first test, two attempts looked fine while walking but failed at the table more than two minutes later. All three failures, including one quick drop, occurred at the finer simulation step. That makes the way the simulator models contact a live concern.
+- **The problem can show up much later.** We briefly pulled down on one side of the crate after the robot passed the tiles. In a small first test, two attempts looked fine while walking but failed at the table more than two minutes later. All three failures, including one quick drop, occurred at the finer simulation step. That makes the way the simulator models contact a live concern. [Compare the two directions of crate tilt](CALIBRATION.md).
 
 ## The test that matters most
 

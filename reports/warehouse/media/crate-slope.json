@@ -1,0 +1,35 @@
+{
+  "camera_script_sha256": "78243bcf8cbfe4586efa68bc03bffc7fbed47c6da84c51cc685d468e74573e77",
+  "examples": {
+    "s201-1600-ordinary-120n-continue": {
+      "outcome": "completed",
+      "terminal_s": 157.06000000342829,
+      "trace_sha256": "331f6d4c308731d663b1b89d5c72677baab8fdb717bbbb287653cac1baa4eef0"
+    },
+    "s203-1600-ordinary-120n-continue": {
+      "outcome": "placement_failed",
+      "terminal_s": 156.70000000342043,
+      "trace_sha256": "c78e9b23c7c8e95550c0ad84fc0e8b4e2f2d8f980ddc62a6e90de739d340893b"
+    }
+  },
+  "file": "crate-slope.jpg",
+  "frames": [
+    600,
+    -1
+  ],
+  "notes": "Recorded poses. The outer walls are hidden for the camera. Dot shows positive crate X.",
+  "script_sha256": "7a0294e9d1e022412f453856e2b2c7762b90e6b2ee30c11b8eb112aec764ecb6",
+  "sha256": "978d1cf0dc025679f127ea2f71371daa98a9a616e144b65652ee181bcecdc5b1",
+  "views": [
+    [
+      110,
+      -9,
+      1.04
+    ],
+    [
+      130,
+      -7,
+      1.02
+    ]
+  ]
+}

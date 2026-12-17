@@ -16,10 +16,10 @@ from preparation import closure
 
 FIELDS={"id","parent","hand","move","setting","case","outcome","model","physics","origin","original",
         "checkpoint","terminal","reference","preparation","exposure","after_load","gate","history","grip",
-        "station","post","stage","pre_response","action","gate_id","primary","condition","finger_names",
+        "station","post","stage","pre_response","action","gate_id","primary","condition","finger_names","original_model",
         "rate","command","contrast","scope","measure","line","first_post","contact","first_state",
         "surface","early","late","start_state","start_physics","start_target","arm_names","rest_names"}
-INTS={"hz","seed","success","qualified","load_n","first_n","sensor_steps","approach_steps","tile_steps",
+INTS={"hz","response_samples","source_hz","seed","success","qualified","load_n","first_n","sensor_steps","approach_steps","tile_steps",
       "external_steps","shelf_steps","ramp_tick","fingers_steps","arms_steps","rest_steps","branch",
       "pulse_ticks","failed_before_ramp","second_n","before_steps","n","k","ordinary","stop","any",
       "preserved","start_tick","end_tick","pulse_end_tick"}

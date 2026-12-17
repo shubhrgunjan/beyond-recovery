@@ -15,7 +15,7 @@ python studies/warehouse/verify_release.py
 PYTHONPATH=src python -m pytest -q
 ```
 
-The current default verifies the completed work through the firm floor repair and prediction lock. Policy paths in the two portable parity records are relative to the engine directory. The first command reads the portable CSVs, checks case identities, recomputes the outcome tables, differences, bootstrap intervals, choice and success counts, and checks the replay files. It runs without the multi-gigabyte simulation archive. The second runs the full repository suite with the project's test dependencies. The GPU-specific scene test requires Thor. Use `--through timing`, `--through delayed` or `--through replication` for earlier complete checkpoints.
+The current default verifies the completed work through the firm floor repair, prediction lock and first load calibration. Policy paths in the two portable parity records are relative to the engine directory. The first command reads the portable CSVs, checks case identities, recomputes the outcome tables, differences, bootstrap intervals, choice and success counts, and checks the replay files. It runs without the multi-gigabyte simulation archive. The second runs the full repository suite with the project's test dependencies. The GPU-specific scene test requires Thor. Use `--through timing`, `--through delayed` or `--through replication` for earlier complete checkpoints.
 
 ## Design and dependencies
 

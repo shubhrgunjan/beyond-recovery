@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from functools import lru_cache
+from hashlib import sha256
 import numpy as np
 
 from controls import PUSH_TICKS,RATE
@@ -106,31 +107,58 @@ def saved_efforts(root,r):
         check(abs(ratio-record["peak_fraction"])<1.e-6 and low<=record["steps"]<=high,"named efforts")
 
 
-def measure(s,h,first,hand,site="first",force=None,action="continue",grip="hold"):
+def behavior(folder):
+    """Count distinct realized inputs and poses, catching indistinguishable responses."""
+    with np.load(folder/"trace.npz") as z:
+        sl=slice(PUSH_TICKS+1,12*RATE+1)
+        made=z["command"][sl]
+        target=z["target"][sl,29:]
+        pose=z["qpos"][sl]
+    return dict(response_samples=len(made),
+                input_sha256=sha256(made.tobytes()+target.tobytes()).hexdigest(),
+                pose_sha256=sha256(pose.tobytes()).hexdigest())
+
+
+def initial_state(s,h,sensitivity):
+    if sensitivity:
+        from grip_evidence import repeat_start
+        return repeat_start(s,h)
+    return start(s,h)
+
+
+def measure(s,h,first,hand,site="first",force=None,action="continue",grip="hold",*,sensitivity=False):
     history=history_name(s,h,first,hand)
     initial=site=="first"
-    src,start_row=start(s,h)
+    src,start_row=initial_state(s,h,sensitivity)
+    root=RAW/"grip"/"repeat" if sensitivity else ROOT
+    config="config" if sensitivity else "support"
     if initial:
         g=src
-        gf=ROOT/"starts"/start_row["id"]/"gate.json"
+        gf=root/"starts"/src["id"]/"gate.json"
         force=first
         grip="tighten" if hand=="early" else "hold"
         ident=history
-        folder=ROOT/"histories"/history
+        folder=root/"histories"/history
     else:
-        gf=ROOT/"histories"/history/"summary.json"
+        gf=root/"histories"/history/"summary.json"
         g=read(gf)
         check(g["suffix_checked"] and (action,grip) in responses(hand),"history")
         ident=trial_name(s,h,first,hand,site,force,action,grip)
-        folder=ROOT/"trials"/ident
+        folder=root/"trials"/ident
     path=folder/"summary.json"
     r=read(path)
-    header(r,s,h,ident)
+    if sensitivity:
+        import grip_evidence
+        grip_evidence.header(r,s,h,ident,"repeat","handles")
+        check(r["source"]==gf.parent.name and r["ramp_tick"]==(PUSH_TICKS if grip=="tighten" else None),
+              "adjusted source")
+    else:
+        header(r,s,h,ident)
     marker=g["checkpoints"][site]
     check(r["history"]==history and r["first_n"]==first and r["hand"]==hand and
           r["station"]==site and r["load_n"]==force and r["move"]==action and r["grip"]==grip
-          and r["goal_wrench"]==list(wrench(site,force)) and r["model"]==r["support"]["model"]
-          and r["support"]==g["support"]==src["support"] and r["gate_sha256"]==sha(gf)
+          and r["goal_wrench"]==list(wrench(site,force)) and r["model"]==r[config]["model"]
+          and r[config]==g[config]==src[config] and r["gate_sha256"]==sha(gf)
           and r["clock_s"]==marker["task_s"] and r["exposure"]==marker["digest"]
           and r["physics"]==marker["physical_digest"] and
           r["terminal"]["tick"]==marker["tick"]+round(h*r["duration_s"]),"branch check")
@@ -142,10 +170,10 @@ def measure(s,h,first,hand,site="first",force=None,action="continue",grip="hold"
               "grip","model","clock_s","physics","exposure","after_load","outcome","elapsed_s","duration_s",
               "progress_s","pulse_ticks","gate_sha256","sensor_sha256","trace_sha256","actuator_sha256")},
              terminal=r["terminal"]["physical_digest"],success=int(r["outcome"]=="completed"),
-             **tr,**info,summary_sha256=sha(path))
+             **tr,**info,**behavior(folder),summary_sha256=sha(path))
     stations=[]
     if initial:
-        if first==0 and hand=="ordinary":
+        if not sensitivity and first==0 and hand=="ordinary":
             check(row["success"] and row["terminal"]==start_row["reference"],"zero replay")
         check(set(r["stations"])==set(r["checkpoints"]) and bool(r["stations"])==r["suffix_checked"]
               and (not row["success"] or set(r["checkpoints"])==set(SITES)),"saved histories")
@@ -175,25 +203,27 @@ def measure(s,h,first,hand,site="first",force=None,action="continue",grip="hold"
     return row,stations
 
 
-def assemble():
+def assemble(*,sensitivity=False,primary_only=False,starts_and_rates=None):
     starts=[]
     histories=[]
     stations=[]
     trials=[]
-    for s,h in roster():
-        g,row=start(s,h)
+    for s,h in (roster() if starts_and_rates is None else starts_and_rates):
+        g,row=initial_state(s,h,sensitivity)
         starts.append(row)
         if not g["eligible"]:
             continue
         for first in INITIAL:
             for hand in HANDS:
-                control,events=measure(s,h,first,hand)
+                control,events=measure(s,h,first,hand,sensitivity=sensitivity)
                 histories.append(control)
                 stations.extend(events)
                 for place in events:
                     for force in LOADS:
+                        if (sensitivity or primary_only) and (place["station"],force)!=("late",100):
+                            continue
                         for a,k in responses(hand):
-                            trial,_=measure(s,h,first,hand,place["station"],force,a,k)
+                            trial,_=measure(s,h,first,hand,place["station"],force,a,k,sensitivity=sensitivity)
                             trials.append(trial)
         print(s,h,len(histories),len(trials),flush=True)
     return starts,histories,stations,trials
