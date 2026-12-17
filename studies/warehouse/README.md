@@ -37,7 +37,7 @@ The current default verifies the completed work through the firm floor repair an
 | [14](protocol-14.md) | New starts 400–423 | Test which commands still deliver after a second jolt |
 | [15](protocol-15.md) | The same load states from 13 and 14 | Check sensitivity to handle stiffness and integration rate |
 
-[Build criteria](decision.md) record the practical thresholds chosen during collection, before inspecting second-load outcomes. These criteria are separate from the original test plans. The primary comparison is being run first. The complete tests use the same simulation code and reuse the primary files.
+[Build criteria](decision.md) record the practical thresholds chosen during collection, before inspecting second-load outcomes. These criteria are separate from the original test plans. The primary comparison is being run first. The complete tests use the same simulation code and reuse the primary files. The [signed tilt follow-up](orientation-plan.md) tests a clue from calibration on the still unseen starts separately.
 
 [Response selection and monitoring](analysis-addendum.md) were defined before inspecting pushed outcomes from 04. The separate [40 mm handle warning](handle-plan.md) was developed later. Its evaluation excludes starts 100–102. The additional breakdowns in `replication_details.py` were specified during collection. The intervention and numerical follow-ups use their own designs. Avoid adding shared states, reruns or control checks to the sample size.
 
