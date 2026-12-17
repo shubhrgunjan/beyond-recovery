@@ -1,0 +1,66 @@
+--- diagnostic_v2.py
++++ diagnostic_v1.py
+@@ -53,22 +53,16 @@
+     return None
+ 
+ 
+-def cargo(summary, trace, route, terminal_qpos):
++def cargo(summary, trace, route):
+     t=trace["time"][:,0].astype(float)
+     ticks=np.rint((t-t[0])*RATE).astype(int)
+     time=ticks/RATE
+-    gap=summary["elapsed_s"]-summary["clock_s"]-time[-1]
+-    # Deadline is detected at the next loop head. After 12 s the trace samples
+-    # every other policy tick, so a timeout may end 20 ms after the last sample.
+-    exact=abs(gap)<1e-4
+-    check(exact or (summary["outcome"]=="task_timeout" and abs(gap-1/RATE)<1e-4
+-                    and time[-1]>=12),"wrong endpoint")
++    check(abs(time[-1]-(summary["elapsed_s"]-summary["clock_s"]))<1e-4,"wrong endpoint")
+     check(np.all((np.diff(ticks)>0)&(np.diff(ticks)<=2)) and
+           np.all(np.diff(ticks[ticks<=12*RATE])==1),"irregular trace")
+     check(np.max(abs((t-t[0])-time))<1e-4,"misaligned clock")
+     q=trace["qpos"].astype(float)
+-    check(q.shape[1]==57 and np.array_equal(terminal_qpos[:3],summary["terminal"]["xyz"])
+-          and (not exact or np.array_equal(q[-1],terminal_qpos.astype(np.float32))),
++    check(q.shape[1]==57 and abs(q[-1,:3]-summary["terminal"]["xyz"]).max()<2e-5,
+           "unexpected pelvis or crate indices")
+     hands=trace["load"][:,:2]
+     bottom,supported,tilt,_=trace["load"][:,2:].T
+@@ -83,12 +77,10 @@
+     lost=(sep>.55)&(hands.max(axis=1)<=1)&carrying
+     last=np.flatnonzero(hands.max(axis=1)>1)
+     empty=(summary["outcome"]=="placement_failed" and
+-           np.linalg.norm(terminal_qpos[:2]-route[-1])<=.40 and sep[-1]>1.)
++           np.linalg.norm(q[-1,:2]-route[-1])<=.40 and sep[-1]>1.)
+     return dict(progress_s=progress, sustained_s=first(time,eligible&carrying,1.),
+                 separated_s=first(time,lost,.5), empty_arrival=bool(empty),
+-                trace_end_gap_s=0. if exact else 1/RATE,
+-                final_separation_m=float(np.linalg.norm(terminal_qpos[:2]-terminal_qpos[50:52])),
+-                max_carry_separation_m=float(max(sep[carrying])),
++                final_separation_m=float(sep[-1]),max_carry_separation_m=float(max(sep[carrying])),
+                 last_hand_s=None if not len(last) else float(time[last[-1]]),
+                 end_hand_max_n=float(max(hands[-1])),last_carry_s=float(time[carrying][-1]))
+ 
+@@ -208,12 +200,7 @@
+         trace={k:f[k] for k in ("qpos","qvel","time","phase","phases","load","target","ctrl","command")}
+     with np.load(folder/"contacts.npz") as f:
+         rows=f["rows"]
+-    # Confirm terminal position from the exact native checkpoint even for a
+-    # half-sample timeout. Do not fabricate an extra row in the recorded trace.
+-    from verify_parents import NATIVE_STATE, mujoco
+-    terminal_data=mujoco.MjData(sim.model)
+-    mujoco.mj_setState(sim.model,terminal_data,cp.native_state,NATIVE_STATE)
+-    d=cargo(s,trace,route,terminal_data.qpos)
++    d=cargo(s,trace,route)
+     d.update(contact(s,trace,rows,sim))
+     d.update(id=s["id"], summary_sha256=sha(sf), script_sha256=SCRIPT_SHA,
+              pre_tile_trace=prefix(trace,d))
+@@ -230,7 +217,7 @@
+     ap=argparse.ArgumentParser(description=__doc__)
+     ap.add_argument("out",type=Path)
+     ap.add_argument("--pattern",default="*")
+-    ap.add_argument("--dest",default="diagnostics-v2")
++    ap.add_argument("--dest",default="diagnostics")
+     args=ap.parse_args()
+     target=args.out/args.dest
+     target.mkdir(exist_ok=True)

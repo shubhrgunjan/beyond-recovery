@@ -1,0 +1,127 @@
+{
+  "elapsed_s": 476.5200000075656,
+  "floor_diagnosis": {
+    "changed_geom_ids": [
+      216
+    ],
+    "checkpoint_digest_matches": true,
+    "original": {
+      "floor": {
+        "contacts": 8,
+        "mask": [
+          1,
+          1
+        ],
+        "normal_n": 233.96712114969435
+      },
+      "floor_tilt_plane": {
+        "contacts": 8,
+        "mask": [
+          1,
+          1
+        ],
+        "normal_n": 233.96712114970086
+      }
+    },
+    "restored": {
+      "floor": {
+        "contacts": 8,
+        "mask": [
+          1,
+          1
+        ],
+        "normal_n": 458.4903267376201
+      },
+      "floor_tilt_plane": {
+        "contacts": 0,
+        "mask": [
+          0,
+          0
+        ],
+        "normal_n": 0
+      }
+    },
+    "restored_mjb_sha256": "ca580408110f48d432fac40d52916eaa9beecd37c2e7b4fcf42ba80cfb37d4e7"
+  },
+  "hz": 1600,
+  "identity": {
+    "checkpoints": {
+      "balance": {
+        "declared_sha256": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18",
+        "path": "policies/g1_wbc/balance.onnx",
+        "sha256": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18"
+      },
+      "primary": {
+        "declared_sha256": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407",
+        "path": "policies/g1_wbc/policy.onnx",
+        "sha256": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407"
+      }
+    },
+    "class": "G1WBCPolicy",
+    "name": "g1_wbc",
+    "onnx_path": "policies/g1_wbc/policy.onnx",
+    "onnx_sha256": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407",
+    "spec_path": "policies/g1_wbc/policy_spec.json",
+    "spec_sha256": "1c343f066d5d3015628bf5bac0279bf8cf3207f0b699a1c68682dd65509cbb0a"
+  },
+  "outcome": "completed",
+  "parent_id": "125487c47b83450e",
+  "parity": {
+    "late_open_loaded_carry": {
+      "actual": "f96e5055f6f7f78d55f6c5bc6dbcab1c6a1c630e4139781e2846bf03a1c623ad",
+      "expected": "f96e5055f6f7f78d55f6c5bc6dbcab1c6a1c630e4139781e2846bf03a1c623ad",
+      "matches": true,
+      "max_native_error": 0.0,
+      "tick": 521568
+    },
+    "near_hazard": {
+      "actual": "15efa877fa1472bb822c82a093228b59bf20e4e7ee9ee69f8cfa6dbd96a55a5c",
+      "expected": "15efa877fa1472bb822c82a093228b59bf20e4e7ee9ee69f8cfa6dbd96a55a5c",
+      "matches": true,
+      "max_native_error": 0.0,
+      "tick": 483328
+    },
+    "restricted_rough_exit": {
+      "actual": "c027e826467f0fcb1c25b1f5d06065054ba7e56ce274aeb95743e39d87013998",
+      "expected": "c027e826467f0fcb1c25b1f5d06065054ba7e56ce274aeb95743e39d87013998",
+      "matches": true,
+      "max_native_error": 0.0,
+      "tick": 508608
+    },
+    "terminal": {
+      "actual": "55bf21fd1bae05bb9bda7d6e15301ad6a067f38447d0c382dae85834397e7c30",
+      "expected": "55bf21fd1bae05bb9bda7d6e15301ad6a067f38447d0c382dae85834397e7c30",
+      "matches": true,
+      "max_native_error": 0.0,
+      "tick": 767232
+    }
+  },
+  "seed": 1,
+  "sha256_mjb": "c302c213c35c0083eb1214b6c7ffaafaa924b6adeeab4785be848c397a935083",
+  "sources": {
+    "tools/run_cargo_refined_mission.py": "e66c98aa46b393f692402c58f13b578ca670b3708646e77ecceea3bd38d30cb3",
+    "twinbench_engine/cargo.py": "c2c5dd2e4de695bfc63c964081137a0a29767aef8083ea1e6a742a537db3812e",
+    "twinbench_engine/cargo_foothold_control.py": "c0e2f051258f7601dd64459aa0da2061158780ee48ad4fb3618c6c7c60511860",
+    "twinbench_engine/cargo_metrics.py": "8c6cb8b787c1d4ad78bb4066d911f3a60392bd026a81a84043034de8af34b2f5",
+    "twinbench_engine/cargo_mission.py": "11326508019f6a935ef7d0164d3f063d9b5e58c9deabfc7aa3ed4f0042c825df",
+    "twinbench_engine/cargo_placement.py": "33d14ed45e14e67708d3fcb3b50761cab921ddefcb15e317d51cd4c0ac589e14",
+    "twinbench_engine/cargo_refined_benchmark.py": "f43bc009e8a49eef6588457c5e994142e768b180e336b42c0a6416ca81e45a30",
+    "twinbench_engine/cargo_wet_mission.py": "311039a5e057b407b698bcd386c0f6e8e4abe7a125c8068799cc5c004ebe81f7",
+    "twinbench_engine/control.py": "227d047e4173aca8feca496f9d5e503b0976f67d61fbf938d176bf90851f635a",
+    "twinbench_engine/g1_wbc.py": "b5f48722b8e31cc5bb41c4834378551412c4195e8b33cc38c6cb8f1340269fe2",
+    "twinbench_engine/recovery_checkpoint.py": "479694f1be2a6a26b35146bcd5c205b843b731d698111b087b47d513e119237e",
+    "twinbench_engine/sim.py": "56cbf67080db85170e7e59d7a33c75ddc0ecfcd3c550d6b32d307f2c690e88cc",
+    "twinbench_engine/task_assets.py": "d59e7f163ce19330c87e220b906bc5610e7dfcda684630c0a064008c73e2ea9a"
+  },
+  "start": "near_hazard",
+  "start_digest": "15efa877fa1472bb822c82a093228b59bf20e4e7ee9ee69f8cfa6dbd96a55a5c",
+  "verified": true,
+  "verifier_sha256": "ac203ababec3290d9f194363e9e243707968ed309ba18f5a857f82e9fdfa97e8",
+  "versions": {
+    "mujoco": "4.0.1",
+    "numpy": "2.5.3",
+    "onnxruntime": "1.30.0",
+    "python": "3.14.4"
+  },
+  "wall_time_s": 126.704
+}

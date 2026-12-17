@@ -1,0 +1,316 @@
+{
+  "actions": {
+    "dry": {
+      "commands": {
+        "backstep": {
+          "delivered": 21,
+          "forfeited": 18,
+          "rescued": 9
+        },
+        "continue": {
+          "delivered": 30,
+          "forfeited": 0,
+          "rescued": 0
+        },
+        "lateral_escape": {
+          "delivered": 33,
+          "forfeited": 5,
+          "rescued": 8
+        },
+        "lateral_negative": {
+          "delivered": 20,
+          "forfeited": 17,
+          "rescued": 7
+        },
+        "stop": {
+          "delivered": 37,
+          "forfeited": 1,
+          "rescued": 8
+        }
+      },
+      "fixed": {
+        "delivered": 33,
+        "forfeited": 5,
+        "rescued": 8
+      },
+      "fixed_action": "lateral_escape",
+      "histogram": [
+        0,
+        0,
+        1,
+        21,
+        14,
+        4
+      ],
+      "n": 40,
+      "no_options": 0,
+      "ordinary": 30,
+      "rescue_possible": 10,
+      "same_outcome": {
+        "backstep & lateral_escape": 18,
+        "backstep & lateral_negative": 23,
+        "continue & backstep": 13,
+        "continue & lateral_escape": 27,
+        "continue & lateral_negative": 16,
+        "continue & stop": 31,
+        "lateral_escape & lateral_negative": 17,
+        "stop & backstep": 18,
+        "stop & lateral_escape": 30,
+        "stop & lateral_negative": 19
+      },
+      "sole_success": {
+        "backstep": 0,
+        "continue": 0,
+        "lateral_escape": 0,
+        "lateral_negative": 0,
+        "stop": 0
+      }
+    },
+    "low": {
+      "commands": {
+        "backstep": {
+          "delivered": 19,
+          "forfeited": 10,
+          "rescued": 14
+        },
+        "continue": {
+          "delivered": 15,
+          "forfeited": 0,
+          "rescued": 0
+        },
+        "lateral_escape": {
+          "delivered": 14,
+          "forfeited": 8,
+          "rescued": 7
+        },
+        "lateral_negative": {
+          "delivered": 7,
+          "forfeited": 12,
+          "rescued": 4
+        },
+        "stop": {
+          "delivered": 27,
+          "forfeited": 2,
+          "rescued": 14
+        }
+      },
+      "fixed": {
+        "delivered": 27,
+        "forfeited": 2,
+        "rescued": 14
+      },
+      "fixed_action": "stop",
+      "histogram": [
+        3,
+        11,
+        12,
+        10,
+        3,
+        1
+      ],
+      "n": 40,
+      "no_options": 3,
+      "ordinary": 15,
+      "rescue_possible": 22,
+      "same_outcome": {
+        "backstep & lateral_escape": 25,
+        "backstep & lateral_negative": 20,
+        "continue & backstep": 16,
+        "continue & lateral_escape": 25,
+        "continue & lateral_negative": 24,
+        "continue & stop": 24,
+        "lateral_escape & lateral_negative": 27,
+        "stop & backstep": 18,
+        "stop & lateral_escape": 21,
+        "stop & lateral_negative": 12
+      },
+      "sole_success": {
+        "backstep": 4,
+        "continue": 0,
+        "lateral_escape": 1,
+        "lateral_negative": 1,
+        "stop": 5
+      }
+    }
+  },
+  "by_rate": {
+    "1600": {
+      "dry_only": 33,
+      "equal": 62,
+      "low_only": 5,
+      "n": 100
+    },
+    "800": {
+      "dry_only": 37,
+      "equal": 57,
+      "low_only": 6,
+      "n": 100
+    }
+  },
+  "direction_by_seed": {
+    "both_negative": 0,
+    "both_positive": 13,
+    "opposite": 1,
+    "tied_either": 6
+  },
+  "groups": {
+    "dry_near": {
+      "contact_12s": {
+        "shelf": 118,
+        "tile": 200,
+        "wall": 38
+      },
+      "n": 200,
+      "outcomes": {
+        "completed": 141,
+        "payload_dropped": 11,
+        "placement_failed": 2,
+        "robot_fell": 45,
+        "task_timeout": 1
+      },
+      "physical_failures": 56,
+      "states": 40,
+      "successes_after_fall": 0,
+      "sustained_then_failed": 14
+    },
+    "low_approach": {
+      "contact_12s": {
+        "shelf": 0,
+        "tile": 160,
+        "wall": 0
+      },
+      "n": 200,
+      "outcomes": {
+        "completed": 200,
+        "payload_dropped": 0,
+        "placement_failed": 0,
+        "robot_fell": 0,
+        "task_timeout": 0
+      },
+      "physical_failures": 0,
+      "states": 40,
+      "successes_after_fall": 0,
+      "sustained_then_failed": 0
+    },
+    "low_near": {
+      "contact_12s": {
+        "shelf": 92,
+        "tile": 200,
+        "wall": 50
+      },
+      "n": 200,
+      "outcomes": {
+        "completed": 82,
+        "payload_dropped": 43,
+        "placement_failed": 0,
+        "robot_fell": 72,
+        "task_timeout": 3
+      },
+      "physical_failures": 115,
+      "states": 40,
+      "successes_after_fall": 0,
+      "sustained_then_failed": 12
+    },
+    "low_past": {
+      "contact_12s": {
+        "shelf": 0,
+        "tile": 0,
+        "wall": 0
+      },
+      "n": 200,
+      "outcomes": {
+        "completed": 200,
+        "payload_dropped": 0,
+        "placement_failed": 0,
+        "robot_fell": 0,
+        "task_timeout": 0
+      },
+      "physical_failures": 0,
+      "states": 40,
+      "successes_after_fall": 0,
+      "sustained_then_failed": 0
+    }
+  },
+  "pair_outcomes": {
+    "completed": {
+      "completed": 71,
+      "payload_dropped": 21,
+      "robot_fell": 47,
+      "task_timeout": 2
+    },
+    "payload_dropped": {
+      "completed": 2,
+      "payload_dropped": 4,
+      "robot_fell": 5
+    },
+    "placement_failed": {
+      "payload_dropped": 1,
+      "robot_fell": 1
+    },
+    "robot_fell": {
+      "completed": 9,
+      "payload_dropped": 16,
+      "robot_fell": 19,
+      "task_timeout": 1
+    },
+    "task_timeout": {
+      "payload_dropped": 1
+    }
+  },
+  "sensitivity": {
+    "both_relaxed": {
+      "ci95": [
+        1.0,
+        1.95
+      ],
+      "identification_bounds": [
+        1.475,
+        1.475
+      ],
+      "mean": 1.475,
+      "missing": 0,
+      "n": 20,
+      "negative": 1,
+      "planned": 20,
+      "positive": 18,
+      "sign_p": 7.62939453125e-05,
+      "tied": 1
+    },
+    "lower_delivery_diff": {
+      "ci95": [
+        0.95,
+        1.875
+      ],
+      "identification_bounds": [
+        1.4,
+        1.4
+      ],
+      "mean": 1.4,
+      "missing": 0,
+      "n": 20,
+      "negative": 1,
+      "planned": 20,
+      "positive": 18,
+      "sign_p": 7.62939453125e-05,
+      "tied": 1
+    },
+    "upper_delivery_diff": {
+      "ci95": [
+        1.075,
+        2.025
+      ],
+      "identification_bounds": [
+        1.55,
+        1.55
+      ],
+      "mean": 1.55,
+      "missing": 0,
+      "n": 20,
+      "negative": 1,
+      "planned": 20,
+      "positive": 18,
+      "sign_p": 7.62939453125e-05,
+      "tied": 1
+    }
+  }
+}

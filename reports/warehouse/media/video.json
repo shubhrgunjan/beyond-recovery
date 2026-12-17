@@ -1,0 +1,15 @@
+{
+  "file": "stopped-and-continued.mp4",
+  "notes": "Nearest saved qpos at 25 fps. West, north and east walls hidden for display only. Horizontal pelvis-to-crate distance.",
+  "original_runs": [
+    "s001-1600-dry-avoid-near-+36-stop",
+    "s001-1600-dry-avoid-near-+36-continue"
+  ],
+  "sha256": "8b1c99967372cea773975804bc3ef965b78e1ec4f05d9db71a36404a7ab39f58",
+  "source": "78243bcf8cbfe4586efa68bc03bffc7fbed47c6da84c51cc685d468e74573e77",
+  "times": "0\u20136 s 1x, 52\u201370 s 2x, 162\u2013176 s 2x, final states held 3 s",
+  "trace_hashes": [
+    "6d95e21da4a1120a377f2b8c4fe1ad5f7eb41223dbe95966de1762ae5c0fdd09",
+    "90d383bd402966f172ce3cb59217a9e348c7e3b93e556ff3279719af0cf468b9"
+  ]
+}

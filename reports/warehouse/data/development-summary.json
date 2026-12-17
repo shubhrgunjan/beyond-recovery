@@ -1,0 +1,1965 @@
+{
+  "attempted_setups": 48,
+  "contrasts": {
+    "clearance_minus_ordinary_36": {
+      "1600": {
+        "absolute_y_mismatch_m": {
+          "max": 0.0014610219460422513,
+          "mean": 0.0010006367844586823,
+          "median": 0.0010578714266857858,
+          "min": 0.0005115057763891429,
+          "n": 6
+        },
+        "any": {
+          "ci95": [
+            -0.5,
+            0.0
+          ],
+          "identification_bounds": [
+            -0.16666666666666666,
+            -0.16666666666666666
+          ],
+          "mean": -0.16666666666666666,
+          "missing": 0,
+          "n": 6,
+          "negative": 1,
+          "planned": 6,
+          "positive": 0,
+          "sign_p": 1.0,
+          "tied": 5
+        },
+        "conditional_pair_k": {
+          "max": 3.0,
+          "mean": -0.16666666666666666,
+          "median": -0.5,
+          "min": -3.0,
+          "n": 6
+        },
+        "continue": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "missing": 0,
+          "n": 6,
+          "negative": 0,
+          "planned": 6,
+          "positive": 0,
+          "sign_p": 1.0,
+          "tied": 6
+        },
+        "k": {
+          "ci95": [
+            -1.6666666666666667,
+            1.3333333333333333
+          ],
+          "identification_bounds": [
+            -0.16666666666666666,
+            -0.16666666666666666
+          ],
+          "mean": -0.16666666666666666,
+          "missing": 0,
+          "n": 6,
+          "negative": 3,
+          "planned": 6,
+          "positive": 2,
+          "sign_p": 1.0,
+          "tied": 1
+        },
+        "movement": {
+          "clock_s": {
+            "max": 0.020000000000436557,
+            "mean": 0.003333333333406093,
+            "median": 0.010000000000218279,
+            "min": -0.020000000000436557,
+            "n": 6
+          },
+          "time_s": {
+            "max": 2.3400000000510772,
+            "mean": 0.3333333333406093,
+            "median": 0.06000000000130967,
+            "min": -0.7200000000157161,
+            "n": 6
+          },
+          "vx": {
+            "max": 0.08813095234640592,
+            "mean": 0.015634167295821892,
+            "median": 0.010593527300020639,
+            "min": -0.05269123681685177,
+            "n": 6
+          },
+          "vy": {
+            "max": 0.02288014653926404,
+            "mean": 0.005494026501955319,
+            "median": 0.004076121079591835,
+            "min": -0.006965416809824071,
+            "n": 6
+          },
+          "x_m": {
+            "max": -0.07112952596222066,
+            "mean": -0.0799328393797228,
+            "median": -0.07918532421108593,
+            "min": -0.09194302506767515,
+            "n": 6
+          },
+          "y_m": {
+            "max": 0.0011318075218280654,
+            "mean": 0.00011708294688084209,
+            "median": 0.0006187081703235009,
+            "min": -0.0014610219460422513,
+            "n": 6
+          }
+        },
+        "qualified_only": {
+          "ci95": [
+            -1.6666666666666667,
+            1.3333333333333333
+          ],
+          "mean": -0.16666666666666666,
+          "n": 6,
+          "negative": 3,
+          "positive": 2,
+          "sign_p": 1.0,
+          "tied": 1
+        },
+        "qualified_rate_pairs": 6,
+        "rate_reversal": 0,
+        "stop": {
+          "ci95": [
+            -0.5,
+            0.5
+          ],
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "missing": 0,
+          "n": 6,
+          "negative": 1,
+          "planned": 6,
+          "positive": 1,
+          "sign_p": 1.0,
+          "tied": 4
+        },
+        "strict_gain_both": 0,
+        "strict_gain_either": 0,
+        "strict_loss_both": 1,
+        "strict_loss_either": 1
+      },
+      "800": {
+        "absolute_y_mismatch_m": {
+          "max": 0.0018771127009049593,
+          "mean": 0.0009212478038712982,
+          "median": 0.0010628109859815993,
+          "min": 9.191837944833026e-05,
+          "n": 6
+        },
+        "any": {
+          "ci95": [
+            -0.5,
+            0.0
+          ],
+          "identification_bounds": [
+            -0.16666666666666666,
+            -0.16666666666666666
+          ],
+          "mean": -0.16666666666666666,
+          "missing": 0,
+          "n": 6,
+          "negative": 1,
+          "planned": 6,
+          "positive": 0,
+          "sign_p": 1.0,
+          "tied": 5
+        },
+        "conditional_pair_k": {
+          "max": 2.0,
+          "mean": -0.16666666666666666,
+          "median": -0.5,
+          "min": -3.0,
+          "n": 6
+        },
+        "continue": {
+          "ci95": [
+            -0.6666666666666666,
+            0.0
+          ],
+          "identification_bounds": [
+            -0.3333333333333333,
+            -0.3333333333333333
+          ],
+          "mean": -0.3333333333333333,
+          "missing": 0,
+          "n": 6,
+          "negative": 2,
+          "planned": 6,
+          "positive": 0,
+          "sign_p": 0.5,
+          "tied": 4
+        },
+        "k": {
+          "ci95": [
+            -1.5,
+            1.1666666666666667
+          ],
+          "identification_bounds": [
+            -0.16666666666666666,
+            -0.16666666666666666
+          ],
+          "mean": -0.16666666666666666,
+          "missing": 0,
+          "n": 6,
+          "negative": 3,
+          "planned": 6,
+          "positive": 2,
+          "sign_p": 1.0,
+          "tied": 1
+        },
+        "movement": {
+          "clock_s": {
+            "max": 0.020000000000436557,
+            "mean": -0.013333333333624372,
+            "median": -0.010000000000218279,
+            "min": -0.06000000000130967,
+            "n": 6
+          },
+          "time_s": {
+            "max": 2.5200000000550062,
+            "mean": 0.06333333333471576,
+            "median": 0.030000000000654836,
+            "min": -1.580000000034488,
+            "n": 6
+          },
+          "vx": {
+            "max": 0.1798073102622974,
+            "mean": 0.05859323110402785,
+            "median": 0.0637153858935844,
+            "min": -0.09456812240755466,
+            "n": 6
+          },
+          "vy": {
+            "max": 0.02733894842424299,
+            "mean": 0.006429844347110432,
+            "median": 0.0033280414422719867,
+            "min": -0.01765156750246534,
+            "n": 6
+          },
+          "x_m": {
+            "max": -0.06940237760044954,
+            "mean": -0.07812997842936593,
+            "median": -0.07620490781260714,
+            "min": -0.08789835073483965,
+            "n": 6
+          },
+          "y_m": {
+            "max": 0.0010006890338569718,
+            "mean": -0.0005570453327695309,
+            "median": -0.0006931973218753384,
+            "min": -0.0018771127009049593,
+            "n": 6
+          }
+        },
+        "qualified_only": {
+          "ci95": [
+            -1.5,
+            1.1666666666666667
+          ],
+          "mean": -0.16666666666666666,
+          "n": 6,
+          "negative": 3,
+          "positive": 2,
+          "sign_p": 1.0,
+          "tied": 1
+        },
+        "qualified_rate_pairs": 6,
+        "rate_reversal": 0,
+        "stop": {
+          "ci95": [
+            -0.3333333333333333,
+            0.6666666666666666
+          ],
+          "identification_bounds": [
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "mean": 0.16666666666666666,
+          "missing": 0,
+          "n": 6,
+          "negative": 1,
+          "planned": 6,
+          "positive": 2,
+          "sign_p": 1.0,
+          "tied": 3
+        },
+        "strict_gain_both": 0,
+        "strict_gain_either": 0,
+        "strict_loss_both": 1,
+        "strict_loss_either": 1
+      },
+      "balanced": {
+        "absolute_y_mismatch_m": {
+          "max": 0.0018771127009049593,
+          "mean": 0.0009609422941649903,
+          "median": 0.0010628109859815993,
+          "min": 9.191837944833026e-05,
+          "n": 12
+        },
+        "any": {
+          "ci95": [
+            -0.3333333333333333,
+            0.0
+          ],
+          "identification_bounds": [
+            -0.16666666666666666,
+            -0.16666666666666666
+          ],
+          "mean": -0.16666666666666666,
+          "missing": 0,
+          "n": 6,
+          "negative": 2,
+          "planned": 6,
+          "positive": 0,
+          "sign_p": 0.5,
+          "tied": 4
+        },
+        "conditional_pair_k": {
+          "max": 3.0,
+          "mean": -0.16666666666666666,
+          "median": -0.5,
+          "min": -3.0,
+          "n": 12
+        },
+        "continue": {
+          "ci95": [
+            -0.3333333333333333,
+            0.0
+          ],
+          "identification_bounds": [
+            -0.16666666666666666,
+            -0.16666666666666666
+          ],
+          "mean": -0.16666666666666666,
+          "missing": 0,
+          "n": 6,
+          "negative": 2,
+          "planned": 6,
+          "positive": 0,
+          "sign_p": 0.5,
+          "tied": 4
+        },
+        "k": {
+          "ci95": [
+            -1.3333333333333333,
+            0.9166666666666666
+          ],
+          "identification_bounds": [
+            -0.16666666666666666,
+            -0.16666666666666666
+          ],
+          "mean": -0.16666666666666666,
+          "missing": 0,
+          "n": 6,
+          "negative": 2,
+          "planned": 6,
+          "positive": 3,
+          "sign_p": 1.0,
+          "tied": 1
+        },
+        "movement": {
+          "clock_s": {
+            "max": 0.020000000000436557,
+            "mean": -0.005000000000109139,
+            "median": 0.0,
+            "min": -0.06000000000130967,
+            "n": 12
+          },
+          "time_s": {
+            "max": 2.5200000000550062,
+            "mean": 0.19833333333766254,
+            "median": 0.030000000000654836,
+            "min": -1.580000000034488,
+            "n": 12
+          },
+          "vx": {
+            "max": 0.1798073102622974,
+            "mean": 0.03711369919992487,
+            "median": 0.024544606765358717,
+            "min": -0.09456812240755466,
+            "n": 12
+          },
+          "vy": {
+            "max": 0.02733894842424299,
+            "mean": 0.005961935424532876,
+            "median": 0.0033280414422719867,
+            "min": -0.01765156750246534,
+            "n": 12
+          },
+          "x_m": {
+            "max": -0.06940237760044954,
+            "mean": -0.07903140890454437,
+            "median": -0.07712315225848265,
+            "min": -0.09194302506767515,
+            "n": 12
+          },
+          "y_m": {
+            "max": 0.0011318075218280654,
+            "mean": -0.0002199811929443444,
+            "median": -8.477166309805995e-05,
+            "min": -0.0018771127009049593,
+            "n": 12
+          }
+        },
+        "qualified_only": {
+          "ci95": [
+            -1.3333333333333333,
+            0.9166666666666666
+          ],
+          "mean": -0.16666666666666666,
+          "n": 6,
+          "negative": 2,
+          "positive": 3,
+          "sign_p": 1.0,
+          "tied": 1
+        },
+        "qualified_rate_pairs": 12,
+        "rate_reversal": 2,
+        "stop": {
+          "ci95": [
+            -0.4166666666666667,
+            0.4166666666666667
+          ],
+          "identification_bounds": [
+            0.08333333333333333,
+            0.08333333333333333
+          ],
+          "mean": 0.08333333333333333,
+          "missing": 0,
+          "n": 6,
+          "negative": 1,
+          "planned": 6,
+          "positive": 3,
+          "sign_p": 0.625,
+          "tied": 2
+        },
+        "strict_gain_both": 0,
+        "strict_gain_either": 0,
+        "strict_loss_both": 0,
+        "strict_loss_either": 2
+      }
+    },
+    "grip_minus_ordinary_36": {
+      "1600": {
+        "absolute_y_mismatch_m": {
+          "max": 0.00197349886067677,
+          "mean": 0.0009356812162926905,
+          "median": 0.0010817027585963146,
+          "min": 0.0001149775289519539,
+          "n": 6
+        },
+        "any": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "missing": 0,
+          "n": 6,
+          "negative": 0,
+          "planned": 6,
+          "positive": 0,
+          "sign_p": 1.0,
+          "tied": 6
+        },
+        "conditional_pair_k": {
+          "max": 1.0,
+          "mean": -0.3333333333333333,
+          "median": -0.5,
+          "min": -1.0,
+          "n": 6
+        },
+        "continue": {
+          "ci95": [
+            0.0,
+            0.5
+          ],
+          "identification_bounds": [
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "mean": 0.16666666666666666,
+          "missing": 0,
+          "n": 6,
+          "negative": 0,
+          "planned": 6,
+          "positive": 1,
+          "sign_p": 1.0,
+          "tied": 5
+        },
+        "k": {
+          "ci95": [
+            -0.8333333333333334,
+            0.3333333333333333
+          ],
+          "identification_bounds": [
+            -0.3333333333333333,
+            -0.3333333333333333
+          ],
+          "mean": -0.3333333333333333,
+          "missing": 0,
+          "n": 6,
+          "negative": 3,
+          "planned": 6,
+          "positive": 1,
+          "sign_p": 0.625,
+          "tied": 2
+        },
+        "movement": {
+          "clock_s": {
+            "max": 0.0,
+            "mean": -0.003333333333406093,
+            "median": 0.0,
+            "min": -0.020000000000436557,
+            "n": 6
+          },
+          "time_s": {
+            "max": 0.26000000000567525,
+            "mean": -1.7533333333716048,
+            "median": -2.4900000000543514,
+            "min": -3.1000000000676664,
+            "n": 6
+          },
+          "vx": {
+            "max": 4.6526680573838464e-05,
+            "mean": -0.004610255076926349,
+            "median": -0.00066975162080175,
+            "min": -0.021458535310223903,
+            "n": 6
+          },
+          "vy": {
+            "max": 0.0012476968095711527,
+            "mean": -0.0005415803493923366,
+            "median": 0.0008437094756416075,
+            "min": -0.0070865393316507375,
+            "n": 6
+          },
+          "x_m": {
+            "max": 7.792849706400595e-05,
+            "mean": -0.0006622356417735157,
+            "median": -7.455809504275379e-05,
+            "min": -0.003780652382085581,
+            "n": 6
+          },
+          "y_m": {
+            "max": 0.00197349886067677,
+            "mean": 0.00048161275264776055,
+            "median": 0.0005821483703956076,
+            "min": -0.0012301982981188786,
+            "n": 6
+          }
+        },
+        "qualified_only": {
+          "ci95": [
+            -0.8333333333333334,
+            0.3333333333333333
+          ],
+          "mean": -0.3333333333333333,
+          "n": 6,
+          "negative": 3,
+          "positive": 1,
+          "sign_p": 0.625,
+          "tied": 2
+        },
+        "qualified_rate_pairs": 6,
+        "rate_reversal": 0,
+        "stop": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "missing": 0,
+          "n": 6,
+          "negative": 0,
+          "planned": 6,
+          "positive": 0,
+          "sign_p": 1.0,
+          "tied": 6
+        },
+        "strict_gain_both": 0,
+        "strict_gain_either": 0,
+        "strict_loss_both": 0,
+        "strict_loss_either": 0
+      },
+      "800": {
+        "absolute_y_mismatch_m": {
+          "max": 0.00108208978897828,
+          "mean": 0.0006052021402288924,
+          "median": 0.0004996904544221081,
+          "min": 0.00017439716145695172,
+          "n": 6
+        },
+        "any": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "missing": 0,
+          "n": 6,
+          "negative": 0,
+          "planned": 6,
+          "positive": 0,
+          "sign_p": 1.0,
+          "tied": 6
+        },
+        "conditional_pair_k": {
+          "max": 2.0,
+          "mean": -0.3333333333333333,
+          "median": 0.0,
+          "min": -3.0,
+          "n": 6
+        },
+        "continue": {
+          "ci95": [
+            -0.5,
+            0.0
+          ],
+          "identification_bounds": [
+            -0.16666666666666666,
+            -0.16666666666666666
+          ],
+          "mean": -0.16666666666666666,
+          "missing": 0,
+          "n": 6,
+          "negative": 1,
+          "planned": 6,
+          "positive": 0,
+          "sign_p": 1.0,
+          "tied": 5
+        },
+        "k": {
+          "ci95": [
+            -1.5,
+            0.8333333333333334
+          ],
+          "identification_bounds": [
+            -0.3333333333333333,
+            -0.3333333333333333
+          ],
+          "mean": -0.3333333333333333,
+          "missing": 0,
+          "n": 6,
+          "negative": 2,
+          "planned": 6,
+          "positive": 1,
+          "sign_p": 1.0,
+          "tied": 3
+        },
+        "movement": {
+          "clock_s": {
+            "max": 0.0,
+            "mean": -0.013333333333624372,
+            "median": -0.010000000000218279,
+            "min": -0.040000000000873115,
+            "n": 6
+          },
+          "time_s": {
+            "max": 1.1000000000240107,
+            "mean": -1.9766666667098132,
+            "median": -2.7900000000608998,
+            "min": -3.4200000000746513,
+            "n": 6
+          },
+          "vx": {
+            "max": 0.03152440306728661,
+            "mean": 0.0010936965974846415,
+            "median": 0.0008889409923007324,
+            "min": -0.04347236833757015,
+            "n": 6
+          },
+          "vy": {
+            "max": 0.0028141222129109134,
+            "mean": -0.0026572275452719646,
+            "median": -0.0020912193742726945,
+            "min": -0.007928703392335895,
+            "n": 6
+          },
+          "x_m": {
+            "max": 0.0019809894503575176,
+            "mean": -0.0004345510990672781,
+            "median": 9.052571940759702e-05,
+            "min": -0.004920566482462974,
+            "n": 6
+          },
+          "y_m": {
+            "max": 0.00108208978897828,
+            "mean": 3.877163005938655e-05,
+            "median": 0.0002445770308927564,
+            "min": -0.0010605880817653457,
+            "n": 6
+          }
+        },
+        "qualified_only": {
+          "ci95": [
+            -1.5,
+            0.8333333333333334
+          ],
+          "mean": -0.3333333333333333,
+          "n": 6,
+          "negative": 2,
+          "positive": 1,
+          "sign_p": 1.0,
+          "tied": 3
+        },
+        "qualified_rate_pairs": 6,
+        "rate_reversal": 0,
+        "stop": {
+          "ci95": [
+            0.0,
+            0.5
+          ],
+          "identification_bounds": [
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "mean": 0.16666666666666666,
+          "missing": 0,
+          "n": 6,
+          "negative": 0,
+          "planned": 6,
+          "positive": 1,
+          "sign_p": 1.0,
+          "tied": 5
+        },
+        "strict_gain_both": 0,
+        "strict_gain_either": 0,
+        "strict_loss_both": 0,
+        "strict_loss_either": 0
+      },
+      "balanced": {
+        "absolute_y_mismatch_m": {
+          "max": 0.00197349886067677,
+          "mean": 0.0007704416782607915,
+          "median": 0.0008440113302912167,
+          "min": 0.0001149775289519539,
+          "n": 12
+        },
+        "any": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "missing": 0,
+          "n": 6,
+          "negative": 0,
+          "planned": 6,
+          "positive": 0,
+          "sign_p": 1.0,
+          "tied": 6
+        },
+        "conditional_pair_k": {
+          "max": 2.0,
+          "mean": -0.3333333333333333,
+          "median": 0.0,
+          "min": -3.0,
+          "n": 12
+        },
+        "continue": {
+          "ci95": [
+            -0.25,
+            0.25
+          ],
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "missing": 0,
+          "n": 6,
+          "negative": 1,
+          "planned": 6,
+          "positive": 1,
+          "sign_p": 1.0,
+          "tied": 4
+        },
+        "k": {
+          "ci95": [
+            -0.75,
+            0.08333333333333333
+          ],
+          "identification_bounds": [
+            -0.3333333333333333,
+            -0.3333333333333333
+          ],
+          "mean": -0.3333333333333333,
+          "missing": 0,
+          "n": 6,
+          "negative": 3,
+          "planned": 6,
+          "positive": 1,
+          "sign_p": 0.625,
+          "tied": 2
+        },
+        "movement": {
+          "clock_s": {
+            "max": 0.0,
+            "mean": -0.008333333333515233,
+            "median": 0.0,
+            "min": -0.040000000000873115,
+            "n": 12
+          },
+          "time_s": {
+            "max": 1.1000000000240107,
+            "mean": -1.865000000040709,
+            "median": -2.720000000059372,
+            "min": -3.4200000000746513,
+            "n": 12
+          },
+          "vx": {
+            "max": 0.03152440306728661,
+            "mean": -0.0017582792397208538,
+            "median": -0.0005283666532484993,
+            "min": -0.04347236833757015,
+            "n": 12
+          },
+          "vy": {
+            "max": 0.0028141222129109134,
+            "mean": -0.0015994039473321506,
+            "median": 0.00011702463476957747,
+            "min": -0.007928703392335895,
+            "n": 12
+          },
+          "x_m": {
+            "max": 0.0019809894503575176,
+            "mean": -0.0005483933704203969,
+            "median": -3.733455497123561e-05,
+            "min": -0.004920566482462974,
+            "n": 12
+          },
+          "y_m": {
+            "max": 0.00197349886067677,
+            "mean": 0.0002601921913535736,
+            "median": 0.0002445770308927564,
+            "min": -0.0012301982981188786,
+            "n": 12
+          }
+        },
+        "qualified_only": {
+          "ci95": [
+            -0.75,
+            0.08333333333333333
+          ],
+          "mean": -0.3333333333333333,
+          "n": 6,
+          "negative": 3,
+          "positive": 1,
+          "sign_p": 0.625,
+          "tied": 2
+        },
+        "qualified_rate_pairs": 12,
+        "rate_reversal": 2,
+        "stop": {
+          "ci95": [
+            0.0,
+            0.25
+          ],
+          "identification_bounds": [
+            0.08333333333333333,
+            0.08333333333333333
+          ],
+          "mean": 0.08333333333333333,
+          "missing": 0,
+          "n": 6,
+          "negative": 0,
+          "planned": 6,
+          "positive": 1,
+          "sign_p": 1.0,
+          "tied": 5
+        },
+        "strict_gain_both": 0,
+        "strict_gain_either": 0,
+        "strict_loss_both": 0,
+        "strict_loss_either": 0
+      }
+    },
+    "pace_minus_ordinary_36": {
+      "1600": {
+        "absolute_y_mismatch_m": {
+          "max": 0.0008232101558096616,
+          "mean": 0.00044722466693010904,
+          "median": 0.00043286254914232103,
+          "min": 1.2381558624596778e-05,
+          "n": 6
+        },
+        "any": {
+          "ci95": [
+            -0.6666666666666666,
+            0.3333333333333333
+          ],
+          "identification_bounds": [
+            -0.16666666666666666,
+            -0.16666666666666666
+          ],
+          "mean": -0.16666666666666666,
+          "missing": 0,
+          "n": 6,
+          "negative": 2,
+          "planned": 6,
+          "positive": 1,
+          "sign_p": 1.0,
+          "tied": 3
+        },
+        "conditional_pair_k": {
+          "max": 4.0,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": -2.0,
+          "n": 6
+        },
+        "continue": {
+          "ci95": [
+            -0.5,
+            0.0
+          ],
+          "identification_bounds": [
+            -0.16666666666666666,
+            -0.16666666666666666
+          ],
+          "mean": -0.16666666666666666,
+          "missing": 0,
+          "n": 6,
+          "negative": 1,
+          "planned": 6,
+          "positive": 0,
+          "sign_p": 1.0,
+          "tied": 5
+        },
+        "k": {
+          "ci95": [
+            -1.3333333333333333,
+            1.6666666666666667
+          ],
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "missing": 0,
+          "n": 6,
+          "negative": 2,
+          "planned": 6,
+          "positive": 1,
+          "sign_p": 1.0,
+          "tied": 3
+        },
+        "movement": {
+          "clock_s": {
+            "max": 5.100000000111322,
+            "mean": 5.0333333334432,
+            "median": 5.030000000109794,
+            "min": 5.000000000109139,
+            "n": 6
+          },
+          "time_s": {
+            "max": 7.180000000156724,
+            "mean": 5.156666666779226,
+            "median": 4.740000000103464,
+            "min": 4.320000000094296,
+            "n": 6
+          },
+          "vx": {
+            "max": 0.3775809388815554,
+            "mean": -0.07202539337840275,
+            "median": -0.13166008807811272,
+            "min": -0.3707870698275211,
+            "n": 6
+          },
+          "vy": {
+            "max": 0.027411125160994004,
+            "mean": -0.014921688454069203,
+            "median": -0.023579927530495093,
+            "min": -0.03078068971851297,
+            "n": 6
+          },
+          "x_m": {
+            "max": 0.030433096217636235,
+            "mean": 0.014338880264554174,
+            "median": 0.01958769479052247,
+            "min": -0.010321377941032273,
+            "n": 6
+          },
+          "y_m": {
+            "max": 0.0007206097265317624,
+            "mean": 5.741587883859959e-05,
+            "median": 0.00013690151047729415,
+            "min": -0.0008232101558096616,
+            "n": 6
+          }
+        },
+        "qualified_only": {
+          "ci95": [
+            -1.3333333333333333,
+            1.6666666666666667
+          ],
+          "mean": 0.0,
+          "n": 6,
+          "negative": 2,
+          "positive": 1,
+          "sign_p": 1.0,
+          "tied": 3
+        },
+        "qualified_rate_pairs": 6,
+        "rate_reversal": 0,
+        "stop": {
+          "ci95": [
+            -0.6666666666666666,
+            0.6666666666666666
+          ],
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "missing": 0,
+          "n": 6,
+          "negative": 2,
+          "planned": 6,
+          "positive": 2,
+          "sign_p": 1.0,
+          "tied": 2
+        },
+        "strict_gain_both": 1,
+        "strict_gain_either": 1,
+        "strict_loss_both": 2,
+        "strict_loss_either": 2
+      },
+      "800": {
+        "absolute_y_mismatch_m": {
+          "max": 0.0013614798144416795,
+          "mean": 0.0007477175151369883,
+          "median": 0.0005655178902008728,
+          "min": 0.00040126385495753425,
+          "n": 6
+        },
+        "any": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "identification_bounds": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "missing": 0,
+          "n": 6,
+          "negative": 0,
+          "planned": 6,
+          "positive": 0,
+          "sign_p": 1.0,
+          "tied": 6
+        },
+        "conditional_pair_k": {
+          "max": 3.0,
+          "mean": 0.5,
+          "median": 0.5,
+          "min": -3.0,
+          "n": 6
+        },
+        "continue": {
+          "ci95": [
+            -0.6666666666666666,
+            0.3333333333333333
+          ],
+          "identification_bounds": [
+            -0.16666666666666666,
+            -0.16666666666666666
+          ],
+          "mean": -0.16666666666666666,
+          "missing": 0,
+          "n": 6,
+          "negative": 2,
+          "planned": 6,
+          "positive": 1,
+          "sign_p": 1.0,
+          "tied": 3
+        },
+        "k": {
+          "ci95": [
+            -1.1666666666666667,
+            2.1666666666666665
+          ],
+          "identification_bounds": [
+            0.5,
+            0.5
+          ],
+          "mean": 0.5,
+          "missing": 0,
+          "n": 6,
+          "negative": 2,
+          "planned": 6,
+          "positive": 3,
+          "sign_p": 1.0,
+          "tied": 1
+        },
+        "movement": {
+          "clock_s": {
+            "max": 5.080000000110886,
+            "mean": 5.043333333443418,
+            "median": 5.050000000110231,
+            "min": 5.000000000109139,
+            "n": 6
+          },
+          "time_s": {
+            "max": 7.980000000174186,
+            "mean": 5.820000000127038,
+            "median": 5.710000000124637,
+            "min": 4.100000000089494,
+            "n": 6
+          },
+          "vx": {
+            "max": 0.3069132745077514,
+            "mean": 0.06097668122821153,
+            "median": 0.14637010246760623,
+            "min": -0.3227225439477035,
+            "n": 6
+          },
+          "vy": {
+            "max": 0.02366528685042775,
+            "mean": -0.00501404548627499,
+            "median": -0.008502858382360999,
+            "min": -0.03416221606516018,
+            "n": 6
+          },
+          "x_m": {
+            "max": 0.01260243406852557,
+            "mean": -0.0018718054039414584,
+            "median": -0.00176969660212134,
+            "min": -0.016819702333847886,
+            "n": 6
+          },
+          "y_m": {
+            "max": 0.0004208825691645046,
+            "mean": -0.0006074233254154867,
+            "median": -0.0005655178902008728,
+            "min": -0.0013614798144416795,
+            "n": 6
+          }
+        },
+        "qualified_only": {
+          "ci95": [
+            -1.1666666666666667,
+            2.1666666666666665
+          ],
+          "mean": 0.5,
+          "n": 6,
+          "negative": 2,
+          "positive": 3,
+          "sign_p": 1.0,
+          "tied": 1
+        },
+        "qualified_rate_pairs": 6,
+        "rate_reversal": 0,
+        "stop": {
+          "ci95": [
+            -0.3333333333333333,
+            0.6666666666666666
+          ],
+          "identification_bounds": [
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "mean": 0.16666666666666666,
+          "missing": 0,
+          "n": 6,
+          "negative": 1,
+          "planned": 6,
+          "positive": 2,
+          "sign_p": 1.0,
+          "tied": 3
+        },
+        "strict_gain_both": 0,
+        "strict_gain_either": 0,
+        "strict_loss_both": 0,
+        "strict_loss_either": 0
+      },
+      "balanced": {
+        "absolute_y_mismatch_m": {
+          "max": 0.0013614798144416795,
+          "mean": 0.0005974710910335487,
+          "median": 0.0004925662387114116,
+          "min": 1.2381558624596778e-05,
+          "n": 12
+        },
+        "any": {
+          "ci95": [
+            -0.3333333333333333,
+            0.16666666666666666
+          ],
+          "identification_bounds": [
+            -0.08333333333333333,
+            -0.08333333333333333
+          ],
+          "mean": -0.08333333333333333,
+          "missing": 0,
+          "n": 6,
+          "negative": 2,
+          "planned": 6,
+          "positive": 1,
+          "sign_p": 1.0,
+          "tied": 3
+        },
+        "conditional_pair_k": {
+          "max": 4.0,
+          "mean": 0.25,
+          "median": 0.0,
+          "min": -3.0,
+          "n": 12
+        },
+        "continue": {
+          "ci95": [
+            -0.4166666666666667,
+            0.16666666666666666
+          ],
+          "identification_bounds": [
+            -0.16666666666666666,
+            -0.16666666666666666
+          ],
+          "mean": -0.16666666666666666,
+          "missing": 0,
+          "n": 6,
+          "negative": 3,
+          "planned": 6,
+          "positive": 1,
+          "sign_p": 0.625,
+          "tied": 2
+        },
+        "k": {
+          "ci95": [
+            -0.6666666666666666,
+            1.1666666666666667
+          ],
+          "identification_bounds": [
+            0.25,
+            0.25
+          ],
+          "mean": 0.25,
+          "missing": 0,
+          "n": 6,
+          "negative": 2,
+          "planned": 6,
+          "positive": 4,
+          "sign_p": 0.6875,
+          "tied": 0
+        },
+        "movement": {
+          "clock_s": {
+            "max": 5.100000000111322,
+            "mean": 5.038333333443309,
+            "median": 5.0400000001100125,
+            "min": 5.000000000109139,
+            "n": 12
+          },
+          "time_s": {
+            "max": 7.980000000174186,
+            "mean": 5.488333333453132,
+            "median": 5.340000000116561,
+            "min": 4.100000000089494,
+            "n": 12
+          },
+          "vx": {
+            "max": 0.3775809388815554,
+            "mean": -0.0055243560750956105,
+            "median": -0.021086003432587562,
+            "min": -0.3707870698275211,
+            "n": 12
+          },
+          "vy": {
+            "max": 0.027411125160994004,
+            "mean": -0.009967866970172096,
+            "median": -0.022546706742373697,
+            "min": -0.03416221606516018,
+            "n": 12
+          },
+          "x_m": {
+            "max": 0.030433096217636235,
+            "mean": 0.006233537430306357,
+            "median": 0.0042587432513739865,
+            "min": -0.016819702333847886,
+            "n": 12
+          },
+          "y_m": {
+            "max": 0.0007206097265317624,
+            "mean": -0.0002750037232884435,
+            "median": -0.0003737400317112005,
+            "min": -0.0013614798144416795,
+            "n": 12
+          }
+        },
+        "qualified_only": {
+          "ci95": [
+            -0.6666666666666666,
+            1.1666666666666667
+          ],
+          "mean": 0.25,
+          "n": 6,
+          "negative": 2,
+          "positive": 4,
+          "sign_p": 0.6875,
+          "tied": 0
+        },
+        "qualified_rate_pairs": 12,
+        "rate_reversal": 2,
+        "stop": {
+          "ci95": [
+            -0.4166666666666667,
+            0.5833333333333334
+          ],
+          "identification_bounds": [
+            0.08333333333333333,
+            0.08333333333333333
+          ],
+          "mean": 0.08333333333333333,
+          "missing": 0,
+          "n": 6,
+          "negative": 1,
+          "planned": 6,
+          "positive": 2,
+          "sign_p": 1.0,
+          "tied": 3
+        },
+        "strict_gain_both": 0,
+        "strict_gain_either": 1,
+        "strict_loss_both": 0,
+        "strict_loss_either": 2
+      }
+    }
+  },
+  "evidence": {
+    "development-actions.csv": "fda26c57ead71e0c3dc4f3d6301bc7afbe8ab5cf68a4f3555a56653dbab8b36a",
+    "development-contrasts.csv": "a4efe5d8c8c382744da259cd1ea7f451eba6dbcef106e8f9348526790cf13fc9",
+    "development-scores.csv": "a93d5aa01fc4ed314a372f8d23902be875b55e1c527c1f34d6ae6980043ee569",
+    "development-setups.csv": "531865ead0c8efad7719f5b1759d2bc8b729190da983370035cd26e53f01e832"
+  },
+  "exact": 48,
+  "gate_outcomes": {
+    "completed": 48
+  },
+  "parent_outcomes": {
+    "completed": 12
+  },
+  "plan_sha256": "00868fd999cca85805f69af0dc299fb9dc22e2bc9d465df5ab36218e9fec74a0",
+  "profiles": {
+    "clearance_36": {
+      "1600": {
+        "across_rates": {
+          "any_both": 4,
+          "any_either": 4,
+          "common_command": 4,
+          "physical_zero_both": 2,
+          "physical_zero_either": 2
+        },
+        "any": 4,
+        "commands": {
+          "backstep": 2,
+          "continue": 1,
+          "lateral_escape": 2,
+          "lateral_negative": 2,
+          "stop": 3
+        },
+        "k": {
+          "max": 4.0,
+          "mean": 1.6666666666666667,
+          "median": 1.5,
+          "min": 0.0,
+          "n": 6
+        },
+        "k_histogram": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "n_actions": 30,
+        "outcomes": {
+          "completed": 10,
+          "payload_dropped": 3,
+          "placement_failed": 0,
+          "robot_fell": 17,
+          "task_timeout": 0
+        },
+        "physical_zero": 2,
+        "qualified": 6,
+        "seeds": 6,
+        "states": 6
+      },
+      "800": {
+        "across_rates": {
+          "any_both": 5,
+          "any_either": 5,
+          "common_command": 5,
+          "physical_zero_both": 1,
+          "physical_zero_either": 1
+        },
+        "any": 5,
+        "commands": {
+          "backstep": 3,
+          "continue": 1,
+          "lateral_escape": 3,
+          "lateral_negative": 3,
+          "stop": 5
+        },
+        "k": {
+          "max": 4.0,
+          "mean": 2.5,
+          "median": 3.0,
+          "min": 0.0,
+          "n": 6
+        },
+        "k_histogram": [
+          1,
+          1,
+          0,
+          2,
+          2,
+          0
+        ],
+        "n_actions": 30,
+        "outcomes": {
+          "completed": 15,
+          "payload_dropped": 5,
+          "placement_failed": 0,
+          "robot_fell": 10,
+          "task_timeout": 0
+        },
+        "physical_zero": 1,
+        "qualified": 6,
+        "seeds": 6,
+        "states": 6
+      },
+      "pooled": {
+        "across_rates": {
+          "any_both": 3,
+          "any_either": 6,
+          "common_command": 3,
+          "physical_zero_both": 0,
+          "physical_zero_either": 3
+        },
+        "any": 9,
+        "commands": {
+          "backstep": 5,
+          "continue": 2,
+          "lateral_escape": 5,
+          "lateral_negative": 5,
+          "stop": 8
+        },
+        "k": {
+          "max": 4.0,
+          "mean": 2.0833333333333335,
+          "median": 2.25,
+          "min": 0.5,
+          "n": 6
+        },
+        "k_histogram": [
+          3,
+          2,
+          1,
+          3,
+          3,
+          0
+        ],
+        "n_actions": 60,
+        "outcomes": {
+          "completed": 25,
+          "payload_dropped": 8,
+          "placement_failed": 0,
+          "robot_fell": 27,
+          "task_timeout": 0
+        },
+        "physical_zero": 3,
+        "qualified": 12,
+        "seeds": 6,
+        "states": 12
+      }
+    },
+    "grip_36": {
+      "1600": {
+        "across_rates": {
+          "any_both": 5,
+          "any_either": 5,
+          "common_command": 5,
+          "physical_zero_both": 1,
+          "physical_zero_either": 1
+        },
+        "any": 5,
+        "commands": {
+          "backstep": 2,
+          "continue": 2,
+          "lateral_escape": 1,
+          "lateral_negative": 1,
+          "stop": 3
+        },
+        "k": {
+          "max": 2.0,
+          "mean": 1.5,
+          "median": 2.0,
+          "min": 0.0,
+          "n": 6
+        },
+        "k_histogram": [
+          1,
+          1,
+          4,
+          0,
+          0,
+          0
+        ],
+        "n_actions": 30,
+        "outcomes": {
+          "completed": 9,
+          "payload_dropped": 9,
+          "placement_failed": 0,
+          "robot_fell": 11,
+          "task_timeout": 1
+        },
+        "physical_zero": 1,
+        "qualified": 6,
+        "seeds": 6,
+        "states": 6
+      },
+      "800": {
+        "across_rates": {
+          "any_both": 6,
+          "any_either": 6,
+          "common_command": 6,
+          "physical_zero_both": 0,
+          "physical_zero_either": 0
+        },
+        "any": 6,
+        "commands": {
+          "backstep": 2,
+          "continue": 2,
+          "lateral_escape": 1,
+          "lateral_negative": 4,
+          "stop": 5
+        },
+        "k": {
+          "max": 4.0,
+          "mean": 2.3333333333333335,
+          "median": 2.5,
+          "min": 1.0,
+          "n": 6
+        },
+        "k_histogram": [
+          0,
+          2,
+          1,
+          2,
+          1,
+          0
+        ],
+        "n_actions": 30,
+        "outcomes": {
+          "completed": 14,
+          "payload_dropped": 6,
+          "placement_failed": 0,
+          "robot_fell": 10,
+          "task_timeout": 0
+        },
+        "physical_zero": 0,
+        "qualified": 6,
+        "seeds": 6,
+        "states": 6
+      },
+      "pooled": {
+        "across_rates": {
+          "any_both": 5,
+          "any_either": 6,
+          "common_command": 4,
+          "physical_zero_both": 0,
+          "physical_zero_either": 1
+        },
+        "any": 11,
+        "commands": {
+          "backstep": 4,
+          "continue": 4,
+          "lateral_escape": 2,
+          "lateral_negative": 5,
+          "stop": 8
+        },
+        "k": {
+          "max": 3.0,
+          "mean": 1.9166666666666667,
+          "median": 1.75,
+          "min": 1.5,
+          "n": 6
+        },
+        "k_histogram": [
+          1,
+          3,
+          5,
+          2,
+          1,
+          0
+        ],
+        "n_actions": 60,
+        "outcomes": {
+          "completed": 23,
+          "payload_dropped": 15,
+          "placement_failed": 0,
+          "robot_fell": 21,
+          "task_timeout": 1
+        },
+        "physical_zero": 1,
+        "qualified": 12,
+        "seeds": 6,
+        "states": 12
+      }
+    },
+    "ordinary_36": {
+      "1600": {
+        "across_rates": {
+          "any_both": 5,
+          "any_either": 5,
+          "common_command": 5,
+          "physical_zero_both": 1,
+          "physical_zero_either": 1
+        },
+        "any": 5,
+        "commands": {
+          "backstep": 3,
+          "continue": 1,
+          "lateral_escape": 2,
+          "lateral_negative": 2,
+          "stop": 3
+        },
+        "k": {
+          "max": 3.0,
+          "mean": 1.8333333333333333,
+          "median": 2.0,
+          "min": 0.0,
+          "n": 6
+        },
+        "k_histogram": [
+          1,
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "n_actions": 30,
+        "outcomes": {
+          "completed": 11,
+          "payload_dropped": 7,
+          "placement_failed": 0,
+          "robot_fell": 12,
+          "task_timeout": 0
+        },
+        "physical_zero": 1,
+        "qualified": 6,
+        "seeds": 6,
+        "states": 6
+      },
+      "800": {
+        "across_rates": {
+          "any_both": 6,
+          "any_either": 6,
+          "common_command": 6,
+          "physical_zero_both": 0,
+          "physical_zero_either": 0
+        },
+        "any": 6,
+        "commands": {
+          "backstep": 3,
+          "continue": 3,
+          "lateral_escape": 3,
+          "lateral_negative": 3,
+          "stop": 4
+        },
+        "k": {
+          "max": 5.0,
+          "mean": 2.6666666666666665,
+          "median": 2.5,
+          "min": 1.0,
+          "n": 6
+        },
+        "k_histogram": [
+          0,
+          1,
+          2,
+          2,
+          0,
+          1
+        ],
+        "n_actions": 30,
+        "outcomes": {
+          "completed": 16,
+          "payload_dropped": 5,
+          "placement_failed": 0,
+          "robot_fell": 9,
+          "task_timeout": 0
+        },
+        "physical_zero": 0,
+        "qualified": 6,
+        "seeds": 6,
+        "states": 6
+      },
+      "pooled": {
+        "across_rates": {
+          "any_both": 5,
+          "any_either": 6,
+          "common_command": 4,
+          "physical_zero_both": 0,
+          "physical_zero_either": 1
+        },
+        "any": 11,
+        "commands": {
+          "backstep": 6,
+          "continue": 4,
+          "lateral_escape": 5,
+          "lateral_negative": 5,
+          "stop": 7
+        },
+        "k": {
+          "max": 3.0,
+          "mean": 2.25,
+          "median": 2.5,
+          "min": 1.5,
+          "n": 6
+        },
+        "k_histogram": [
+          1,
+          2,
+          4,
+          4,
+          0,
+          1
+        ],
+        "n_actions": 60,
+        "outcomes": {
+          "completed": 27,
+          "payload_dropped": 12,
+          "placement_failed": 0,
+          "robot_fell": 21,
+          "task_timeout": 0
+        },
+        "physical_zero": 1,
+        "qualified": 12,
+        "seeds": 6,
+        "states": 12
+      }
+    },
+    "pace_36": {
+      "1600": {
+        "across_rates": {
+          "any_both": 4,
+          "any_either": 4,
+          "common_command": 4,
+          "physical_zero_both": 2,
+          "physical_zero_either": 2
+        },
+        "any": 4,
+        "commands": {
+          "backstep": 4,
+          "continue": 0,
+          "lateral_escape": 3,
+          "lateral_negative": 1,
+          "stop": 3
+        },
+        "k": {
+          "max": 4.0,
+          "mean": 1.8333333333333333,
+          "median": 2.0,
+          "min": 0.0,
+          "n": 6
+        },
+        "k_histogram": [
+          2,
+          1,
+          0,
+          2,
+          1,
+          0
+        ],
+        "n_actions": 30,
+        "outcomes": {
+          "completed": 11,
+          "payload_dropped": 6,
+          "placement_failed": 0,
+          "robot_fell": 13,
+          "task_timeout": 0
+        },
+        "physical_zero": 2,
+        "qualified": 6,
+        "seeds": 6,
+        "states": 6
+      },
+      "800": {
+        "across_rates": {
+          "any_both": 6,
+          "any_either": 6,
+          "common_command": 6,
+          "physical_zero_both": 0,
+          "physical_zero_either": 0
+        },
+        "any": 6,
+        "commands": {
+          "backstep": 3,
+          "continue": 2,
+          "lateral_escape": 6,
+          "lateral_negative": 3,
+          "stop": 5
+        },
+        "k": {
+          "max": 5.0,
+          "mean": 3.1666666666666665,
+          "median": 3.0,
+          "min": 2.0,
+          "n": 6
+        },
+        "k_histogram": [
+          0,
+          0,
+          2,
+          2,
+          1,
+          1
+        ],
+        "n_actions": 30,
+        "outcomes": {
+          "completed": 19,
+          "payload_dropped": 4,
+          "placement_failed": 0,
+          "robot_fell": 7,
+          "task_timeout": 0
+        },
+        "physical_zero": 0,
+        "qualified": 6,
+        "seeds": 6,
+        "states": 6
+      },
+      "pooled": {
+        "across_rates": {
+          "any_both": 4,
+          "any_either": 6,
+          "common_command": 3,
+          "physical_zero_both": 0,
+          "physical_zero_either": 2
+        },
+        "any": 10,
+        "commands": {
+          "backstep": 7,
+          "continue": 2,
+          "lateral_escape": 9,
+          "lateral_negative": 4,
+          "stop": 8
+        },
+        "k": {
+          "max": 4.0,
+          "mean": 2.5,
+          "median": 2.5,
+          "min": 1.5,
+          "n": 6
+        },
+        "k_histogram": [
+          2,
+          1,
+          2,
+          4,
+          2,
+          1
+        ],
+        "n_actions": 60,
+        "outcomes": {
+          "completed": 30,
+          "payload_dropped": 10,
+          "placement_failed": 0,
+          "robot_fell": 20,
+          "task_timeout": 0
+        },
+        "physical_zero": 2,
+        "qualified": 12,
+        "seeds": 6,
+        "states": 12
+      }
+    }
+  },
+  "protocol_sha256": "397f3dc2c5bbff6b305661f88f5838abf667ed8c0a44e84e44ef789a40dba67c",
+  "selection": null,
+  "selection_rule": {
+    "selection": "pace",
+    "table": {
+      "clearance": {
+        "eligible": true,
+        "mean_k": 2.0833333333333335,
+        "mean_s": 470.6500000059868,
+        "min_rate": 1.6666666666666667,
+        "rate_means": [
+          2.5,
+          1.6666666666666667
+        ],
+        "stop": 8
+      },
+      "grip": {
+        "eligible": true,
+        "mean_k": 1.9166666666666667,
+        "mean_s": 468.5866666726084,
+        "min_rate": 1.5,
+        "rate_means": [
+          2.3333333333333335,
+          1.5
+        ],
+        "stop": 8
+      },
+      "ordinary": {
+        "eligible": true,
+        "mean_k": 2.25,
+        "mean_s": 470.4516666726491,
+        "min_rate": 1.8333333333333333,
+        "rate_means": [
+          2.6666666666666665,
+          1.8333333333333333
+        ],
+        "stop": 7
+      },
+      "pace": {
+        "eligible": true,
+        "mean_k": 2.5,
+        "mean_s": 475.94000000610225,
+        "min_rate": 1.8333333333333333,
+        "rate_means": [
+          3.1666666666666665,
+          1.8333333333333333
+        ],
+        "stop": 8
+      }
+    }
+  },
+  "starts": 6
+}

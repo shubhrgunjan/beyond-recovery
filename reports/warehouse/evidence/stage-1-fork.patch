@@ -1,0 +1,23 @@
+--- studies/warehouse/fork.py	2026-12-17 03:08:10.976892421 +0530
++++ artifacts/warehouse/stage-1-code/fork.py	2026-12-17 03:07:37.428594482 +0530
+@@ -49,9 +49,9 @@
+     return h.hexdigest()
+ 
+ 
+-def run(out, ident, line, mark, impulse, action, protocol, *, prepared=None, design=None):
++def run(out, ident, line, mark, impulse, action, protocol):
+     t0 = time.monotonic()
+-    info, sim, cp, state, mission, proof = prepared or source(out, ident, line, mark)
++    info, sim, cp, state, mission, proof = source(out, ident, line, mark)
+     hz = info["hz"]
+     origin = sim._tick
+     first = sim.data.qpos[:3].copy()
+@@ -69,8 +69,6 @@
+                   runner={p: sha(BASE/p) for p in ("fork.py", "contact.py", "controls.py")},
+                   xyz=first.tolist(), velocity=sim.data.qvel[:3].tolist(), initial_arc=arc,
+                   clock_s=sim.data.time-state["pick"]["start"])
+-    if design is not None:
+-        result["design"] = design
+     write(folder/"summary.json", result)
+     trace = Trace(sim)
+     obs = Contacts(sim, origin, trace, info["mu"])

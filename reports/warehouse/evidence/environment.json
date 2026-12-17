@@ -1,0 +1,178 @@
+{
+  "models": {
+    "1600_dry": {
+      "floor": {
+        "inactive_tilt": 216,
+        "plane": 0
+      },
+      "model": "3807ea0ee96de390d06d5b0a28f002566c24f74b0e54e0f9cebdb64d9bca0a3a",
+      "parameters": {
+        "arm_gravity_comp": true,
+        "attempt_lift_after": 20.0,
+        "box_x": 0.34,
+        "broad_grip": true,
+        "curl": 0.65,
+        "force_control": true,
+        "grip_force": 7.0,
+        "handled_crate": true,
+        "hazard_shift_x": -0.15,
+        "lift_height": 0.16,
+        "lift_seconds": 8.0,
+        "mass": 2.0,
+        "min_span": 0.2,
+        "palm_x_offset": -0.065,
+        "physics_dt": 0.000625,
+        "seconds": 32.0,
+        "squeeze": 0.17,
+        "thumb_curl": null,
+        "wet_mu": 1.0,
+        "wide_span": 0.3
+      }
+    },
+    "1600_low": {
+      "floor": {
+        "inactive_tilt": 216,
+        "plane": 0
+      },
+      "model": "ca580408110f48d432fac40d52916eaa9beecd37c2e7b4fcf42ba80cfb37d4e7",
+      "parameters": {
+        "arm_gravity_comp": true,
+        "attempt_lift_after": 20.0,
+        "box_x": 0.34,
+        "broad_grip": true,
+        "curl": 0.65,
+        "force_control": true,
+        "grip_force": 7.0,
+        "handled_crate": true,
+        "hazard_shift_x": -0.15,
+        "lift_height": 0.16,
+        "lift_seconds": 8.0,
+        "mass": 2.0,
+        "min_span": 0.2,
+        "palm_x_offset": -0.065,
+        "physics_dt": 0.000625,
+        "seconds": 32.0,
+        "squeeze": 0.17,
+        "thumb_curl": null,
+        "wet_mu": 0.1,
+        "wide_span": 0.3
+      }
+    },
+    "800_dry": {
+      "floor": {
+        "inactive_tilt": 216,
+        "plane": 0
+      },
+      "model": "f10cf2eb988de3941e8433bf445c4006b647537ea01eade3a15f40851555af2a",
+      "parameters": {
+        "arm_gravity_comp": true,
+        "attempt_lift_after": 20.0,
+        "box_x": 0.34,
+        "broad_grip": true,
+        "curl": 0.65,
+        "force_control": true,
+        "grip_force": 7.0,
+        "handled_crate": true,
+        "hazard_shift_x": -0.15,
+        "lift_height": 0.16,
+        "lift_seconds": 8.0,
+        "mass": 2.0,
+        "min_span": 0.2,
+        "palm_x_offset": -0.065,
+        "physics_dt": 0.00125,
+        "seconds": 32.0,
+        "squeeze": 0.17,
+        "thumb_curl": null,
+        "wet_mu": 1.0,
+        "wide_span": 0.3
+      }
+    },
+    "800_low": {
+      "floor": {
+        "inactive_tilt": 216,
+        "plane": 0
+      },
+      "model": "fbd103642a1ef720b54c7495477bddb978d716a4f5cfebb083a4d31b806cafe5",
+      "parameters": {
+        "arm_gravity_comp": true,
+        "attempt_lift_after": 20.0,
+        "box_x": 0.34,
+        "broad_grip": true,
+        "curl": 0.65,
+        "force_control": true,
+        "grip_force": 7.0,
+        "handled_crate": true,
+        "hazard_shift_x": -0.15,
+        "lift_height": 0.16,
+        "lift_seconds": 8.0,
+        "mass": 2.0,
+        "min_span": 0.2,
+        "palm_x_offset": -0.065,
+        "physics_dt": 0.00125,
+        "seconds": 32.0,
+        "squeeze": 0.17,
+        "thumb_curl": null,
+        "wet_mu": 0.1,
+        "wide_span": 0.3
+      }
+    }
+  },
+  "offline": {
+    "packages": {
+      "Pillow": "13.0.0",
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.5",
+      "pypdf": "7.4.0",
+      "pytest": "9.2.0",
+      "reportlab": "5.1.3"
+    },
+    "python": "3.12.3"
+  },
+  "plans": {
+    "analysis-addendum.md": "616c392c07be53f5c76ad971a764793f7ffef9668bb9af9f05008121c71051ec",
+    "handle-plan.md": "be883d7893e465c75b12a684380a1eb41a1df0fd3bede022a05676e5140fc7d9",
+    "protocol-01.md": "6ea6fc36be9829f53cccb2e72d43db2fda674033eb5306084f0e4385f54d4cb3",
+    "protocol-02.md": "d6b9b16c082205b12c2ee9f269844271bf93e5912b2092e64533bcc80100b529",
+    "protocol-03.md": "c0f8858e4fdd4e31a3120487432df7a0623a2e16d86b417e8f8b085415445d32",
+    "protocol-04.md": "0ecbd2936bb243bc30409f260fa8d1f5a96929b9108ecfe6d451610a219bc51f",
+    "protocol-05.md": "a36e6c4593882788f6945ea84f29cedb39e1c440d0fe5da7e69379758151c58d",
+    "protocol-06.md": "397f3dc2c5bbff6b305661f88f5838abf667ed8c0a44e84e44ef789a40dba67c",
+    "protocol-07.md": "4fc29819412965c8c643cc82d6f426dee9d19e188114a66b91b1d6e367157de9",
+    "protocol-08.md": "d29a17a9cabbb05c3bd53f05b0a0b16aff810642ed1ef0cd9514843034bcdc30",
+    "protocol-09.md": "e51417f051084342de198001de4457c8e279e4c67f687bce4c5140860c944564"
+  },
+  "simulator": {
+    "collision_masks": "7b88283a68ca81875ba4f38a6450fadaf4b997db0099554f70c070fe66caef71",
+    "engine_sources": {
+      "tools/run_cargo_refined_mission.py": "e66c98aa46b393f692402c58f13b578ca670b3708646e77ecceea3bd38d30cb3",
+      "twinbench_engine/cargo.py": "c2c5dd2e4de695bfc63c964081137a0a29767aef8083ea1e6a742a537db3812e",
+      "twinbench_engine/cargo_foothold_control.py": "c0e2f051258f7601dd64459aa0da2061158780ee48ad4fb3618c6c7c60511860",
+      "twinbench_engine/cargo_metrics.py": "8c6cb8b787c1d4ad78bb4066d911f3a60392bd026a81a84043034de8af34b2f5",
+      "twinbench_engine/cargo_mission.py": "11326508019f6a935ef7d0164d3f063d9b5e58c9deabfc7aa3ed4f0042c825df",
+      "twinbench_engine/cargo_placement.py": "33d14ed45e14e67708d3fcb3b50761cab921ddefcb15e317d51cd4c0ac589e14",
+      "twinbench_engine/cargo_refined_benchmark.py": "f43bc009e8a49eef6588457c5e994142e768b180e336b42c0a6416ca81e45a30",
+      "twinbench_engine/cargo_wet_mission.py": "311039a5e057b407b698bcd386c0f6e8e4abe7a125c8068799cc5c004ebe81f7",
+      "twinbench_engine/control.py": "227d047e4173aca8feca496f9d5e503b0976f67d61fbf938d176bf90851f635a",
+      "twinbench_engine/g1_wbc.py": "b5f48722b8e31cc5bb41c4834378551412c4195e8b33cc38c6cb8f1340269fe2",
+      "twinbench_engine/recovery_checkpoint.py": "479694f1be2a6a26b35146bcd5c205b843b731d698111b087b47d513e119237e",
+      "twinbench_engine/sim.py": "56cbf67080db85170e7e59d7a33c75ddc0ecfcd3c550d6b32d307f2c690e88cc",
+      "twinbench_engine/task_assets.py": "d59e7f163ce19330c87e220b906bc5610e7dfcda684630c0a064008c73e2ea9a"
+    },
+    "policy": {
+      "checkpoints": {
+        "balance": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18",
+        "primary": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407"
+      },
+      "class": "G1WBCPolicy",
+      "name": "g1_wbc",
+      "onnx_sha256": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407",
+      "spec_sha256": "1c343f066d5d3015628bf5bac0279bf8cf3207f0b699a1c68682dd65509cbb0a"
+    },
+    "software": {
+      "mujoco": "4.0.1",
+      "numpy": "2.5.3",
+      "onnxruntime": "1.30.0",
+      "python": "3.14.4"
+    }
+  }
+}

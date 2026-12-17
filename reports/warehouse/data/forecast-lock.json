@@ -1,0 +1,27 @@
+{
+  "design": "e51417f051084342de198001de4457c8e279e4c67f687bce4c5140860c944564",
+  "evidence": {
+    "choice.json": "ab389f7e7be930bf8ad393468336f75e87e9efb05bcaad8a9a3fd60df2bd98ad",
+    "forecast-choices.csv": "b8d688e745594e712171423a6362eb87450668cbf1df12911c3cb5f0d83afe14",
+    "forecast-model.json": "2c8b9a2ef7a79d1957175745fad85fc3ddc1d886384f4811387e877edebe18d7",
+    "forecast-states.csv": "272ac921eb1a7cd52c6a8a495f52bc4dc2714b4d55fdbf1f552a0ec0574b7da0",
+    "forecast-training.csv": "fa8866c9fbe5fc2fbefc8c4ebfa957caed41f7ed2935b43c3bd5b973185aa655",
+    "replication.csv": "15a10479f838b03366b8bbf8d3226e671865648cb84364fb10563e2c05aa12ed"
+  },
+  "last_forecast": "2026-12-17T16:13:45.723344+00:00",
+  "n_approaches": 48,
+  "n_forecasts": 576,
+  "n_selected": 0,
+  "runner": {
+    "controls.py": "831e868d8ff9d6809028eda240def2d7970e0fbded17cc3f5e6ff9202744aedf",
+    "forecast.py": "b203cc66f72a177a801f0bca599269dc19b6a057ed1e6bec3c3afa74f6cde88f",
+    "forecast_model.py": "f180a52327f6cc639da1cbf575b6a23d45307376a178027d21c8f1f49b362813",
+    "forecast_trials.py": "461ccd8273bfdb98f5347572d95de5941e2c02b000fae1f0c7be50bf4c31f1de",
+    "gates.py": "3a4280c57d2a9d174e6d8993f1ff6a6cfed6235ddc1b500c7b1c901bc5d7fe7d",
+    "preparation.py": "020c34b3fcadd26ada7f7ddab64e780cd31960ccc504210b600c7cf25eadbdcd",
+    "prepare_trials.py": "e97bad8582e016b221786128ea86de2d65c8506274d472af7287cee4a9d8ba78",
+    "run_parent.py": "a331dc6511fe73753ff7936624a83774add5258077c9cb69e4eeb6c6c4615779",
+    "verify_parents.py": "ac203ababec3290d9f194363e9e243707968ed309ba18f5a857f82e9fdfa97e8"
+  },
+  "selection": "pace"
+}

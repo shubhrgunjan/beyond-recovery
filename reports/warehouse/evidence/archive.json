@@ -1,0 +1,897 @@
+{
+  "K_histogram": {
+    "4": 3,
+    "5": 69
+  },
+  "archived_records": 405,
+  "clock_note": "Timing inferred by replaying the old floating-point timer, not a measured hardware impulse.",
+  "disturbed_banks": 72,
+  "index_date": "2026-11-22T22:45:45+00:00",
+  "material": {
+    "warehouse_near_replication_v1": [
+      {
+        "K": 0,
+        "cases": [
+          {
+            "action": "continue",
+            "id": "571ddac04dff4129",
+            "outcome": "robot_fell",
+            "resumed": true
+          },
+          {
+            "action": "stop",
+            "id": "7b898135b04c49f0",
+            "outcome": "robot_fell",
+            "resumed": false
+          },
+          {
+            "action": "backstep",
+            "id": "2f7f9b5dd025427e",
+            "outcome": "payload_dropped",
+            "resumed": false
+          },
+          {
+            "action": "lateral_escape",
+            "id": "d2844cf473174ab7",
+            "outcome": "robot_fell",
+            "resumed": false
+          },
+          {
+            "action": "lateral_negative",
+            "id": "1250e0aa072b4768",
+            "outcome": "robot_fell",
+            "resumed": true
+          }
+        ],
+        "mu": 0.2,
+        "ns": 32.0,
+        "seed": 1
+      },
+      {
+        "K": 4,
+        "cases": [
+          {
+            "action": "continue",
+            "id": "dc280d1256d448d0",
+            "outcome": "robot_fell",
+            "resumed": true
+          },
+          {
+            "action": "stop",
+            "id": "4e0280db585f4a3d",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "backstep",
+            "id": "18667f6ddae34bda",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_escape",
+            "id": "e12eb60fa01e4cbc",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_negative",
+            "id": "3ecfb4f00e8d4f02",
+            "outcome": "completed",
+            "resumed": true
+          }
+        ],
+        "mu": 1.0,
+        "ns": 32.0,
+        "seed": 1
+      },
+      {
+        "K": 0,
+        "cases": [
+          {
+            "action": "continue",
+            "id": "289b11eef1b8448d",
+            "outcome": "payload_dropped",
+            "resumed": false
+          },
+          {
+            "action": "stop",
+            "id": "5772fe74a6cd4e9a",
+            "outcome": "payload_dropped",
+            "resumed": false
+          },
+          {
+            "action": "backstep",
+            "id": "69f6056cf4254118",
+            "outcome": "robot_fell",
+            "resumed": true
+          },
+          {
+            "action": "lateral_escape",
+            "id": "7e60dc8ee2fc4b98",
+            "outcome": "robot_fell",
+            "resumed": true
+          },
+          {
+            "action": "lateral_negative",
+            "id": "a4b22a37ea9d498c",
+            "outcome": "robot_fell",
+            "resumed": false
+          }
+        ],
+        "mu": 0.2,
+        "ns": 32.0,
+        "seed": 2
+      },
+      {
+        "K": 4,
+        "cases": [
+          {
+            "action": "continue",
+            "id": "fd036a57196549b1",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "stop",
+            "id": "4d2ddff5267c4917",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "backstep",
+            "id": "7027f64c7e3a4951",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_escape",
+            "id": "e5e3d0f04f094c0f",
+            "outcome": "payload_dropped",
+            "resumed": false
+          },
+          {
+            "action": "lateral_negative",
+            "id": "f5b6b1c4dd604bf9",
+            "outcome": "completed",
+            "resumed": true
+          }
+        ],
+        "mu": 1.0,
+        "ns": 32.0,
+        "seed": 2
+      }
+    ],
+    "warehouse_open_backstep_v1": [
+      {
+        "K": 1,
+        "cases": [
+          {
+            "action": "backstep",
+            "id": "8c17bce070aa402e",
+            "outcome": "completed",
+            "resumed": true
+          }
+        ],
+        "mu": 0.2,
+        "ns": 32.0,
+        "seed": 0
+      },
+      {
+        "K": 1,
+        "cases": [
+          {
+            "action": "backstep",
+            "id": "6ed256e5b7d7455d",
+            "outcome": "completed",
+            "resumed": true
+          }
+        ],
+        "mu": 0.2,
+        "ns": 32.0,
+        "seed": 1
+      },
+      {
+        "K": 1,
+        "cases": [
+          {
+            "action": "backstep",
+            "id": "e30c1eae5c934423",
+            "outcome": "completed",
+            "resumed": true
+          }
+        ],
+        "mu": 0.2,
+        "ns": 32.0,
+        "seed": 2
+      }
+    ],
+    "warehouse_route_correction_v1": [
+      {
+        "K": 0,
+        "cases": [
+          {
+            "action": "backstep",
+            "id": "9927ca9bcf834b9b",
+            "outcome": "robot_fell",
+            "resumed": false
+          },
+          {
+            "action": "lateral_escape",
+            "id": "142e84a504ea4103",
+            "outcome": "robot_fell",
+            "resumed": false
+          }
+        ],
+        "mu": 0.2,
+        "ns": 32.0,
+        "seed": 0
+      },
+      {
+        "K": 0,
+        "cases": [
+          {
+            "action": "continue",
+            "id": "c57fe6dc05c642f5",
+            "outcome": "payload_dropped",
+            "resumed": true
+          },
+          {
+            "action": "lateral_escape",
+            "id": "98c52ba9c0b1473d",
+            "outcome": "payload_dropped",
+            "resumed": true
+          }
+        ],
+        "mu": 1.0,
+        "ns": 32.0,
+        "seed": 0
+      }
+    ],
+    "warehouse_wet_near_seed0_v1": [
+      {
+        "K": 5,
+        "cases": [
+          {
+            "action": "continue",
+            "id": "b6aaf6564e7d49c2",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "stop",
+            "id": "6182eed91c3d4a03",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "backstep",
+            "id": "1946f4b256574281",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_escape",
+            "id": "9b5b8160c2f643c7",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_negative",
+            "id": "fc0f379c8656475c",
+            "outcome": "completed",
+            "resumed": true
+          }
+        ],
+        "mu": 0.2,
+        "ns": 16.0,
+        "seed": 0
+      },
+      {
+        "K": 5,
+        "cases": [
+          {
+            "action": "continue",
+            "id": "e840992c64fd47c5",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "stop",
+            "id": "4b788be95fd240ac",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "backstep",
+            "id": "0ae7734383cc464f",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_escape",
+            "id": "4de2360362a948d1",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_negative",
+            "id": "7e2f6f1efe7942e6",
+            "outcome": "completed",
+            "resumed": true
+          }
+        ],
+        "mu": 0.2,
+        "ns": 24.0,
+        "seed": 0
+      },
+      {
+        "K": 2,
+        "cases": [
+          {
+            "action": "continue",
+            "id": "f136744e632f4bba",
+            "outcome": "robot_fell",
+            "resumed": true
+          },
+          {
+            "action": "stop",
+            "id": "0a6915c5473e4087",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "backstep",
+            "id": "a73b969be64640ad",
+            "outcome": "robot_fell",
+            "resumed": false
+          },
+          {
+            "action": "lateral_escape",
+            "id": "0b470d23bad6442f",
+            "outcome": "robot_fell",
+            "resumed": false
+          },
+          {
+            "action": "lateral_negative",
+            "id": "b80eabca4de348ef",
+            "outcome": "completed",
+            "resumed": true
+          }
+        ],
+        "mu": 0.2,
+        "ns": 32.0,
+        "seed": 0
+      },
+      {
+        "K": 5,
+        "cases": [
+          {
+            "action": "continue",
+            "id": "50604503a36242f3",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "stop",
+            "id": "36a27558a35c4c76",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "backstep",
+            "id": "36b61f80abe64274",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_escape",
+            "id": "c8913eaa1cd041f4",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_negative",
+            "id": "4c7f2953a6fd4f80",
+            "outcome": "completed",
+            "resumed": true
+          }
+        ],
+        "mu": 1.0,
+        "ns": 16.0,
+        "seed": 0
+      },
+      {
+        "K": 5,
+        "cases": [
+          {
+            "action": "continue",
+            "id": "4dffe25dbd0d40df",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "stop",
+            "id": "372f8e60b5e44f3b",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "backstep",
+            "id": "68a36da4e5a441a7",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_escape",
+            "id": "996a1fba0ea24897",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_negative",
+            "id": "5bec5195d16b4ae6",
+            "outcome": "completed",
+            "resumed": true
+          }
+        ],
+        "mu": 1.0,
+        "ns": 24.0,
+        "seed": 0
+      },
+      {
+        "K": 3,
+        "cases": [
+          {
+            "action": "continue",
+            "id": "8d47bfaee092439a",
+            "outcome": "payload_dropped",
+            "resumed": true
+          },
+          {
+            "action": "stop",
+            "id": "cd38c9d44e6e4c8b",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "backstep",
+            "id": "66d398a3df734565",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_escape",
+            "id": "0360afe3c8fd40e3",
+            "outcome": "payload_dropped",
+            "resumed": true
+          },
+          {
+            "action": "lateral_negative",
+            "id": "6d2a7908c57a4983",
+            "outcome": "completed",
+            "resumed": true
+          }
+        ],
+        "mu": 1.0,
+        "ns": 32.0,
+        "seed": 0
+      }
+    ],
+    "warehouse_wet_paired_seed0_v1": [
+      {
+        "K": 4,
+        "cases": [
+          {
+            "action": "continue",
+            "id": "d3941f5a33f64949",
+            "outcome": "placement_failed",
+            "resumed": true
+          },
+          {
+            "action": "stop",
+            "id": "0b1ea167f64d4b10",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "backstep",
+            "id": "4736394536a84379",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_escape",
+            "id": "6096156ee0874b12",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_negative",
+            "id": "330986978e76437a",
+            "outcome": "completed",
+            "resumed": true
+          }
+        ],
+        "mu": 0.2,
+        "ns": 24.0,
+        "seed": 0
+      },
+      {
+        "K": 5,
+        "cases": [
+          {
+            "action": "continue",
+            "id": "3b6ec8f01c5d4571",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "stop",
+            "id": "3b8d70b5b18342f8",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "backstep",
+            "id": "5700d048f0d94392",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_escape",
+            "id": "48e941075c32429d",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_negative",
+            "id": "d9f9d64dd4d843cb",
+            "outcome": "completed",
+            "resumed": true
+          }
+        ],
+        "mu": 0.2,
+        "ns": 32.0,
+        "seed": 0
+      },
+      {
+        "K": 5,
+        "cases": [
+          {
+            "action": "continue",
+            "id": "1de4b64ca22347fe",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "stop",
+            "id": "73001ff5cd4c4424",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "backstep",
+            "id": "ea6f497406a146e9",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_escape",
+            "id": "50b8e456c67e4d32",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_negative",
+            "id": "284e1cfd30c847eb",
+            "outcome": "completed",
+            "resumed": true
+          }
+        ],
+        "mu": 0.2,
+        "ns": 40.0,
+        "seed": 0
+      },
+      {
+        "K": 4,
+        "cases": [
+          {
+            "action": "continue",
+            "id": "628970b2a9a84e75",
+            "outcome": "placement_failed",
+            "resumed": true
+          },
+          {
+            "action": "stop",
+            "id": "0a99883d0567479a",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "backstep",
+            "id": "cb133dd45836498f",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_escape",
+            "id": "e8431a818d394534",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_negative",
+            "id": "6bbe15a29eff4a2d",
+            "outcome": "completed",
+            "resumed": true
+          }
+        ],
+        "mu": 1.0,
+        "ns": 24.0,
+        "seed": 0
+      },
+      {
+        "K": 5,
+        "cases": [
+          {
+            "action": "continue",
+            "id": "7d3b0b4b75e3455e",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "stop",
+            "id": "56a92a804f8f46f1",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "backstep",
+            "id": "fc5a1e09df77482e",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_escape",
+            "id": "986bceb4a6344ce9",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_negative",
+            "id": "5f02bcad1f1e4260",
+            "outcome": "completed",
+            "resumed": true
+          }
+        ],
+        "mu": 1.0,
+        "ns": 32.0,
+        "seed": 0
+      },
+      {
+        "K": 5,
+        "cases": [
+          {
+            "action": "continue",
+            "id": "e43f01acf79e4b73",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "stop",
+            "id": "c9bd13ce1dfb40fe",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "backstep",
+            "id": "b9a28f2d669041e2",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_escape",
+            "id": "66c4c2ad7699482c",
+            "outcome": "completed",
+            "resumed": true
+          },
+          {
+            "action": "lateral_negative",
+            "id": "69207cb772574024",
+            "outcome": "completed",
+            "resumed": true
+          }
+        ],
+        "mu": 1.0,
+        "ns": 40.0,
+        "seed": 0
+      }
+    ]
+  },
+  "misses": [
+    {
+      "action": "continue",
+      "id": "3abf804f242a43a2",
+      "inset_m": 0.01,
+      "last_failed_criteria": [
+        "all_eight_box_corners_inside_inset_footprint"
+      ]
+    },
+    {
+      "action": "stop",
+      "id": "a61cc950ae054b8e",
+      "inset_m": 0.01,
+      "last_failed_criteria": [
+        "all_eight_box_corners_inside_inset_footprint"
+      ]
+    },
+    {
+      "action": "stop",
+      "id": "b94586c06e8c4bba",
+      "inset_m": 0.01,
+      "last_failed_criteria": [
+        "all_eight_box_corners_inside_inset_footprint"
+      ]
+    }
+  ],
+  "reference_counts": {
+    "completed": 357,
+    "disturbed": 360,
+    "placement_failed": 3,
+    "resumed": 360,
+    "zero": 45,
+    "zero_completed": 45
+  },
+  "resolution_sweeps": [
+    {
+      "K": 1,
+      "actions": {
+        "backstep": "completed",
+        "continue": "robot_fell",
+        "lateral_escape": "robot_fell",
+        "lateral_negative": "robot_fell",
+        "stop": "robot_fell"
+      },
+      "hz": 1600,
+      "implied_force_steps": 321,
+      "implied_ns": 36.1125,
+      "implied_response_ms": 200,
+      "mu": 0.1,
+      "ns": 36.0
+    },
+    {
+      "K": 0,
+      "actions": {
+        "backstep": "robot_fell",
+        "continue": "robot_fell",
+        "lateral_escape": "robot_fell",
+        "lateral_negative": "payload_dropped",
+        "stop": "robot_fell"
+      },
+      "hz": 800,
+      "implied_force_steps": 160,
+      "implied_ns": 36.0,
+      "implied_response_ms": 200,
+      "mu": 0.1,
+      "ns": 36.0
+    },
+    {
+      "K": 2,
+      "actions": {
+        "backstep": "completed",
+        "continue": "robot_fell",
+        "lateral_escape": "robot_fell",
+        "lateral_negative": "completed",
+        "stop": "payload_dropped"
+      },
+      "hz": 400,
+      "implied_force_steps": 80,
+      "implied_ns": 36.0,
+      "implied_response_ms": 220,
+      "mu": 0.1,
+      "ns": 36.0
+    },
+    {
+      "K": 1,
+      "actions": {
+        "backstep": "robot_fell",
+        "continue": "robot_fell",
+        "lateral_escape": "robot_fell",
+        "lateral_negative": "robot_fell",
+        "stop": "completed"
+      },
+      "hz": 800,
+      "implied_force_steps": 160,
+      "implied_ns": 36.0,
+      "implied_response_ms": 200,
+      "mu": 0.2,
+      "ns": 36.0
+    },
+    {
+      "K": 1,
+      "actions": {
+        "backstep": "robot_fell",
+        "continue": "robot_fell",
+        "lateral_escape": "completed",
+        "lateral_negative": "robot_fell",
+        "stop": "robot_fell"
+      },
+      "hz": 400,
+      "implied_force_steps": 80,
+      "implied_ns": 36.0,
+      "implied_response_ms": 220,
+      "mu": 0.2,
+      "ns": 36.0
+    },
+    {
+      "K": 1,
+      "actions": {
+        "backstep": "robot_fell",
+        "continue": "completed",
+        "lateral_escape": "payload_dropped",
+        "lateral_negative": "payload_dropped",
+        "stop": "robot_fell"
+      },
+      "hz": 800,
+      "implied_force_steps": 160,
+      "implied_ns": 40.0,
+      "implied_response_ms": 200,
+      "mu": 0.2,
+      "ns": 40.0
+    },
+    {
+      "K": 1,
+      "actions": {
+        "backstep": "robot_fell",
+        "continue": "payload_dropped",
+        "lateral_escape": "payload_dropped",
+        "lateral_negative": "completed",
+        "stop": "robot_fell"
+      },
+      "hz": 400,
+      "implied_force_steps": 80,
+      "implied_ns": 40.0,
+      "implied_response_ms": 220,
+      "mu": 0.2,
+      "ns": 40.0
+    },
+    {
+      "K": 5,
+      "actions": {
+        "backstep": "completed",
+        "continue": "completed",
+        "lateral_escape": "completed",
+        "lateral_negative": "completed",
+        "stop": "completed"
+      },
+      "hz": 800,
+      "implied_force_steps": 160,
+      "implied_ns": 40.0,
+      "implied_response_ms": 200,
+      "mu": 1.0,
+      "ns": 40.0
+    },
+    {
+      "K": 3,
+      "actions": {
+        "backstep": "completed",
+        "continue": "robot_fell",
+        "lateral_escape": "completed",
+        "lateral_negative": "completed",
+        "stop": "payload_dropped"
+      },
+      "hz": 400,
+      "implied_force_steps": 80,
+      "implied_ns": 40.0,
+      "implied_response_ms": 220,
+      "mu": 1.0,
+      "ns": 40.0
+    }
+  ],
+  "response_onset_ms_by_clock": {
+    "200": 96,
+    "220": 192
+  },
+  "unique_disturbed_checkpoints": 9
+}

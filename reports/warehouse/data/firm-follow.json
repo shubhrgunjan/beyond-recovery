@@ -1,0 +1,17 @@
+{
+  "histories": 6,
+  "results": {
+    "continue": {
+      "completed": 30
+    },
+    "lateral_negative": {
+      "payload_dropped": 30
+    }
+  },
+  "same_observed_delay": 60,
+  "same_terminal": 58,
+  "same_traces": 58,
+  "setting": "firm",
+  "switched": [],
+  "trials": 60
+}

@@ -1,0 +1,62 @@
+{
+  "columns": [
+    "frame",
+    "rate",
+    "left_index",
+    "left_time_s",
+    "left_tilt_deg",
+    "left_bottom_m",
+    "right_index",
+    "right_time_s",
+    "right_tilt_deg",
+    "right_bottom_m"
+  ],
+  "file": "one-second.mp4",
+  "fps": 25,
+  "frame_sha256": "f8df757ce1a831a25432cf06f44a4e7f6198809178d353d0e4a1ff2adeebab6f",
+  "frames": 713,
+  "holds_s": [
+    1.6,
+    2.0
+  ],
+  "notes": "Both clocks begin at first progress. The right follows the original until +1 s. Nearest recorded poses. Camera smoothing only. Three walls hidden and handles colored for display.",
+  "schedule": [
+    [
+      0.0,
+      4.0,
+      1.0
+    ],
+    [
+      4.0,
+      12.0,
+      2.0
+    ],
+    [
+      12.0,
+      36.0,
+      4.0
+    ],
+    [
+      36.0,
+      43.0,
+      2.0
+    ],
+    [
+      43.0,
+      45.36,
+      1.0
+    ],
+    [
+      154.0,
+      174.08,
+      4.0
+    ]
+  ],
+  "script_sha256": "9ebbff9826cbd7d338f673e7ee70aa412a5d04132445b1a57aa9453fdc764290",
+  "sha256": "93b85a58725feb948e20c78dadc5bb079d30709e19f9d6482f427e76106fbb90",
+  "sources": {
+    "s001-1600-dry-nominal-near-04-+36-lateral_negative": "95de88e08ba2c169f58db8c03b400b10c95d09ed76d68f09563ab553eff88bc8",
+    "t2468--none--flexion--continue": "ca7915cf1df224f66c8d66312ec6ebf074b8b690ce00b265afec6155801a39e0",
+    "t2518--none--flexion--continue": "e5fbaa738c6b4c6945532433e05dd0886252e9471b53e7500280c91df8a01655"
+  }
+}

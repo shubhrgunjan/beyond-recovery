@@ -1,0 +1,130 @@
+{
+  "continue": {
+    "carry_samples": 4295,
+    "matched_trace": 4742,
+    "max_upper_target_change_rad": 0.0,
+    "terminal": "a066f6af613cc4a235468921ddd069486f7ffd531d299b1429fc63b5c1107737"
+  },
+  "dev_warnings": {
+    "by_outcome": {
+      "completed": {
+        "cases": 88,
+        "flagged": 5,
+        "flagged_starts": 1,
+        "starts": 1
+      },
+      "payload_dropped": {
+        "cases": 1,
+        "flagged": 1,
+        "flagged_starts": 1,
+        "starts": 1
+      },
+      "placement_failed": {
+        "cases": 0,
+        "flagged": 0,
+        "flagged_starts": 0,
+        "starts": 0
+      },
+      "robot_fell": {
+        "cases": 7,
+        "flagged": 1,
+        "flagged_starts": 1,
+        "starts": 1
+      },
+      "task_timeout": {
+        "cases": 1,
+        "flagged": 0,
+        "flagged_starts": 0,
+        "starts": 1
+      }
+    },
+    "delayed_drop_ids": [
+      "s001-1600-dry-nominal-near-04-+36-lateral_negative"
+    ],
+    "delayed_drops": {
+      "cases": 1,
+      "flagged": 1,
+      "flagged_starts": 1,
+      "starts": 1
+    },
+    "n_total": 140,
+    "protocol": "be883d7893e465c75b12a684380a1eb41a1df0fd3bede022a05676e5140fc7d9",
+    "with_signal": {
+      "cases": 97,
+      "flagged": 7,
+      "flagged_starts": 1,
+      "starts": 1
+    }
+  },
+  "distinct_terminal_digests": 56,
+  "lateral_negative": {
+    "carry_samples": 2356,
+    "matched_trace": 2356,
+    "max_upper_target_change_rad": 0.0,
+    "terminal": "7334428c02adefdf16f32e63e36add6368a6f2fba1ee2247cf69093547af3388"
+  },
+  "matched_progress_m": {
+    "corner": 0.0012483637772078282,
+    "resumed": 0.0017843192938507002,
+    "straight": 0.00023295779412535467
+  },
+  "retention": {
+    "cutoff_s": 35,
+    "earliest_flexion_drop_s": 43.08,
+    "latest_original_drop_s": 32.86,
+    "observations": [
+      {
+        "body_deg": 7.525152683258057,
+        "bottom_m": 0.8034539222717285,
+        "horizontal_m": 0.2422375127732426,
+        "id": "lateral_negative--resumed--flexion--continue",
+        "left_n": 0.0,
+        "right_n": 9.405065536499023,
+        "sample": 1175,
+        "support": false
+      },
+      {
+        "body_deg": 4.851010799407959,
+        "bottom_m": 0.8067205548286438,
+        "horizontal_m": 0.2425570432467927,
+        "id": "lateral_negative--resumed--flexion--stop",
+        "left_n": 0.8722841739654541,
+        "right_n": 9.872135162353516,
+        "sample": 1175,
+        "support": false
+      },
+      {
+        "body_deg": 7.75108003616333,
+        "bottom_m": 0.8038591742515564,
+        "horizontal_m": 0.24203611194995583,
+        "id": "lateral_negative--resumed--flexion--backstep",
+        "left_n": 2.5583982467651367,
+        "right_n": 6.223485469818115,
+        "sample": 1175,
+        "support": false
+      },
+      {
+        "body_deg": 6.579938888549805,
+        "bottom_m": 0.8060346841812134,
+        "horizontal_m": 0.2427674319574637,
+        "id": "lateral_negative--resumed--flexion--lateral_escape",
+        "left_n": 4.601282119750977,
+        "right_n": 4.687045097351074,
+        "sample": 1175,
+        "support": false
+      },
+      {
+        "body_deg": 7.6204705238342285,
+        "bottom_m": 0.8094029426574707,
+        "horizontal_m": 0.2430495116071448,
+        "id": "lateral_negative--resumed--flexion--lateral_negative",
+        "left_n": 3.408479690551758,
+        "right_n": 3.9744598865509033,
+        "sample": 1175,
+        "support": false
+      }
+    ]
+  },
+  "trace_and_terminal_checks": 60,
+  "verified_checkpoints": 6
+}

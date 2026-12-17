@@ -1,0 +1,69 @@
+{
+  "audit_script_sha256": "c0487ab8403335d72f7334a523b5a3823724ea0a10d7b262f822c4f47254cc92",
+  "evidence": {
+    "load-development-actions.csv": "07a549804856057027a008cfa8d38bf995548aaad959122c1c52111385343f2f",
+    "load-development-controls.csv": "41324f6b4a8a18287b4ef9842b5d1fbc2b5dc76adfb2af0da87f276d17177b46"
+  },
+  "load_n": 120,
+  "protocol_sha256": "8015be35ac144ddef5a5687ea1a91274b02ca2f33d614553710535374a495ca8",
+  "runner": {
+    "controls.py": "831e868d8ff9d6809028eda240def2d7970e0fbded17cc3f5e6ff9202744aedf",
+    "grasp.py": "089993de739ef320c869fb64b641adc29edf86e6d2d8042af7830987d4b75e6d",
+    "load_design.py": "047bcaa93a966fa4e62e63a56631e664c833eb1bcaad8f9c3219b23ee6b80c8e",
+    "load_trials.py": "abb0cbbd1b6b671715c51e5bda29115e8a604dae241a44690581255cdcd2efa4",
+    "preparation.py": "020c34b3fcadd26ada7f7ddab64e780cd31960ccc504210b600c7cf25eadbdcd",
+    "run_parent.py": "a331dc6511fe73753ff7936624a83774add5258077c9cb69e4eeb6c6c4615779",
+    "support_model.py": "7cc6ecf3d00c9fc9f51bd646ed0601e00b53858a366bc1670622429e5d2dc929",
+    "verify_parents.py": "ac203ababec3290d9f194363e9e243707968ed309ba18f5a857f82e9fdfa97e8"
+  },
+  "untreated": {
+    "100": {
+      "by_rate": [
+        6,
+        6
+      ],
+      "count": 12,
+      "minimum_mix": 0
+    },
+    "120": {
+      "by_rate": [
+        6,
+        3
+      ],
+      "count": 9,
+      "minimum_mix": 0
+    },
+    "20": {
+      "by_rate": [
+        6,
+        6
+      ],
+      "count": 12,
+      "minimum_mix": 0
+    },
+    "40": {
+      "by_rate": [
+        6,
+        6
+      ],
+      "count": 12,
+      "minimum_mix": 0
+    },
+    "60": {
+      "by_rate": [
+        6,
+        6
+      ],
+      "count": 12,
+      "minimum_mix": 0
+    },
+    "80": {
+      "by_rate": [
+        6,
+        6
+      ],
+      "count": 12,
+      "minimum_mix": 0
+    }
+  }
+}

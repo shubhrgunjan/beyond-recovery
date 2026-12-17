@@ -1,0 +1,192 @@
+{
+  "cells": {
+    "continue_corner_flexion": {
+      "k": 5,
+      "original_k": 5,
+      "outcomes": {
+        "completed": 5
+      },
+      "paired_drop_time_delta_s": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      }
+    },
+    "continue_corner_unchanged": {
+      "k": 5,
+      "original_k": 5,
+      "outcomes": {
+        "completed": 5
+      },
+      "paired_drop_time_delta_s": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      }
+    },
+    "continue_resumed_flexion": {
+      "k": 5,
+      "original_k": 5,
+      "outcomes": {
+        "completed": 5
+      },
+      "paired_drop_time_delta_s": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      }
+    },
+    "continue_resumed_unchanged": {
+      "k": 5,
+      "original_k": 5,
+      "outcomes": {
+        "completed": 5
+      },
+      "paired_drop_time_delta_s": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      }
+    },
+    "continue_straight_flexion": {
+      "k": 5,
+      "original_k": 5,
+      "outcomes": {
+        "completed": 5
+      },
+      "paired_drop_time_delta_s": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      }
+    },
+    "continue_straight_unchanged": {
+      "k": 5,
+      "original_k": 5,
+      "outcomes": {
+        "completed": 5
+      },
+      "paired_drop_time_delta_s": {
+        "max": null,
+        "mean": null,
+        "median": null,
+        "min": null,
+        "n": 0
+      }
+    },
+    "lateral_negative_corner_flexion": {
+      "k": 0,
+      "original_k": 0,
+      "outcomes": {
+        "payload_dropped": 5
+      },
+      "paired_drop_time_delta_s": {
+        "max": 0.020000000000436557,
+        "mean": 0.004000000000087311,
+        "median": 0.0,
+        "min": -0.020000000000436557,
+        "n": 5
+      }
+    },
+    "lateral_negative_corner_unchanged": {
+      "k": 0,
+      "original_k": 0,
+      "outcomes": {
+        "payload_dropped": 5
+      },
+      "paired_drop_time_delta_s": {
+        "max": 0.020000000000436557,
+        "mean": 0.004000000000087311,
+        "median": 0.0,
+        "min": 0.0,
+        "n": 5
+      }
+    },
+    "lateral_negative_resumed_flexion": {
+      "k": 0,
+      "original_k": 0,
+      "outcomes": {
+        "payload_dropped": 5
+      },
+      "paired_drop_time_delta_s": {
+        "max": 0.5600000000122236,
+        "mean": 0.2480000000054133,
+        "median": 0.5000000000109139,
+        "min": -0.3800000000082946,
+        "n": 5
+      }
+    },
+    "lateral_negative_resumed_unchanged": {
+      "k": 0,
+      "original_k": 0,
+      "outcomes": {
+        "payload_dropped": 5
+      },
+      "paired_drop_time_delta_s": {
+        "max": 0.9200000000200816,
+        "mean": 0.37600000000820727,
+        "median": 0.3200000000069849,
+        "min": -0.08000000000174623,
+        "n": 5
+      }
+    },
+    "lateral_negative_straight_flexion": {
+      "k": 0,
+      "original_k": 0,
+      "outcomes": {
+        "payload_dropped": 5
+      },
+      "paired_drop_time_delta_s": {
+        "max": 0.9600000000209548,
+        "mean": 0.32400000000707224,
+        "median": 0.20000000000436557,
+        "min": -0.06000000000130967,
+        "n": 5
+      }
+    },
+    "lateral_negative_straight_unchanged": {
+      "k": 0,
+      "original_k": 0,
+      "outcomes": {
+        "payload_dropped": 5
+      },
+      "paired_drop_time_delta_s": {
+        "max": 0.18000000000392902,
+        "mean": 0.10000000000218279,
+        "median": 0.12000000000261934,
+        "min": 0.020000000000436557,
+        "n": 5
+      }
+    }
+  },
+  "history": {
+    "continue": {
+      "changed": 0,
+      "k": 30,
+      "n": 30,
+      "outcomes": {
+        "completed": 30
+      }
+    },
+    "lateral_negative": {
+      "changed": 0,
+      "k": 0,
+      "n": 30,
+      "outcomes": {
+        "payload_dropped": 30
+      }
+    }
+  },
+  "n": 60,
+  "protocol_sha256": "d29a17a9cabbb05c3bd53f05b0a0b16aff810642ed1ef0cd9514843034bcdc30"
+}

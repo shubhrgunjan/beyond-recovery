@@ -1,0 +1,49 @@
+{
+  "file": "beyond-recovery-delayed-drop.mp4",
+  "fps": 25,
+  "frame_sha256": "bd9c78b15b7185c57e4a0d55b261c8584df50099aeb4996de5d3f79cf116ecaa",
+  "frames": 785,
+  "hold_s": 2,
+  "notes": "Nearest sampled poses. Time labels use the policy clock. Camera smoothing only. Three outer walls hidden, turquoise handles for display.",
+  "schedule": [
+    [
+      0.0,
+      4.0,
+      1
+    ],
+    [
+      4.0,
+      40.0,
+      12
+    ],
+    [
+      40.0,
+      46.0,
+      2
+    ],
+    [
+      46.0,
+      54.0,
+      1
+    ],
+    [
+      54.0,
+      78.0,
+      4
+    ],
+    [
+      78.0,
+      81.0,
+      1
+    ],
+    [
+      81.0,
+      82.2,
+      0.5
+    ]
+  ],
+  "script_sha256": "fcb705e584946b17547fa8f47be00c671ff91092c1fd5075d4979f0d3de01bfa",
+  "sha256": "f17b5a39b4737cc808d5be4228b4dddeacc32ea5bf53815012c45e635711a114",
+  "source_run": "s001-1600-dry-nominal-near-04-+36-lateral_negative",
+  "trace_sha256": "95de88e08ba2c169f58db8c03b400b10c95d09ed76d68f09563ab553eff88bc8"
+}

@@ -1,0 +1,209 @@
+{
+  "all": {
+    "completed": 70,
+    "early_opposed": 0,
+    "early_shared": 0,
+    "force_error_n": 2.7284841053187847e-12,
+    "inverted": 0,
+    "loaded": 70,
+    "n": 70,
+    "opposed": 0,
+    "outcomes": {
+      "completed": 70
+    },
+    "peak_before_fall": {
+      "max": 4790.165192137669,
+      "mean": 1609.5859229079595,
+      "median": 1169.2063678424947,
+      "min": 626.2166218151997,
+      "n": 70
+    },
+    "penetration_m": {
+      "max": 0.004412329519564793,
+      "mean": 0.00165972937364585,
+      "median": 0.00132323653415103,
+      "min": 0.0005432521827567994,
+      "n": 70
+    },
+    "progressed_then_failed": 0,
+    "shared": 0,
+    "successes": {
+      "backstep": 14,
+      "continue": 14,
+      "lateral_escape": 14,
+      "lateral_negative": 14,
+      "stop": 14
+    },
+    "sustained_then_failed": 0
+  },
+  "change": {
+    "max": null,
+    "mean": null,
+    "median": null,
+    "min": null,
+    "n": 0
+  },
+  "controls": 14,
+  "difference": {
+    "max": null,
+    "mean": null,
+    "median": null,
+    "min": null,
+    "n": 0
+  },
+  "groups": {
+    "dry": {
+      "any": 14,
+      "by_rate": {
+        "1600": {
+          "completed": 35,
+          "early_opposed": 0,
+          "early_shared": 0,
+          "force_error_n": 2.0463630789890885e-12,
+          "inverted": 0,
+          "loaded": 35,
+          "n": 35,
+          "opposed": 0,
+          "outcomes": {
+            "completed": 35
+          },
+          "peak_before_fall": {
+            "max": 4215.474468808505,
+            "mean": 1661.946609471058,
+            "median": 1239.1735216853403,
+            "min": 626.2166218151997,
+            "n": 35
+          },
+          "penetration_m": {
+            "max": 0.0037041969510639384,
+            "mean": 0.0016294239878936001,
+            "median": 0.0012700629311047191,
+            "min": 0.0007165688076824382,
+            "n": 35
+          },
+          "progressed_then_failed": 0,
+          "shared": 0,
+          "successes": {
+            "backstep": 7,
+            "continue": 7,
+            "lateral_escape": 7,
+            "lateral_negative": 7,
+            "stop": 7
+          },
+          "sustained_then_failed": 0
+        },
+        "800": {
+          "completed": 35,
+          "early_opposed": 0,
+          "early_shared": 0,
+          "force_error_n": 2.7284841053187847e-12,
+          "inverted": 0,
+          "loaded": 35,
+          "n": 35,
+          "opposed": 0,
+          "outcomes": {
+            "completed": 35
+          },
+          "peak_before_fall": {
+            "max": 4790.165192137669,
+            "mean": 1557.2252363448606,
+            "median": 1154.0036720614644,
+            "min": 657.8963582887012,
+            "n": 35
+          },
+          "penetration_m": {
+            "max": 0.004412329519564793,
+            "mean": 0.0016900347593980997,
+            "median": 0.0013893668490624787,
+            "min": 0.0005432521827567994,
+            "n": 35
+          },
+          "progressed_then_failed": 0,
+          "shared": 0,
+          "successes": {
+            "backstep": 7,
+            "continue": 7,
+            "lateral_escape": 7,
+            "lateral_negative": 7,
+            "stop": 7
+          },
+          "sustained_then_failed": 0
+        }
+      },
+      "completed": 70,
+      "early_opposed": 0,
+      "early_shared": 0,
+      "force_error_n": 2.7284841053187847e-12,
+      "gained": 14,
+      "inverted": 0,
+      "legacy": 56,
+      "loaded": 70,
+      "lost": 0,
+      "n": 70,
+      "opposed": 0,
+      "outcomes": {
+        "completed": 70
+      },
+      "peak_before_fall": {
+        "max": 4790.165192137669,
+        "mean": 1609.5859229079595,
+        "median": 1169.2063678424947,
+        "min": 626.2166218151997,
+        "n": 70
+      },
+      "penetration_m": {
+        "max": 0.004412329519564793,
+        "mean": 0.00165972937364585,
+        "median": 0.00132323653415103,
+        "min": 0.0005432521827567994,
+        "n": 70
+      },
+      "progressed_then_failed": 0,
+      "same_contact_time": 70,
+      "same_prefix": 70,
+      "shared": 0,
+      "states": 14,
+      "successes": {
+        "backstep": 14,
+        "continue": 14,
+        "lateral_escape": 14,
+        "lateral_negative": 14,
+        "stop": 14
+      },
+      "sustained_then_failed": 0
+    }
+  },
+  "missing": [],
+  "mode": "timing-dry",
+  "paired_states": 0,
+  "previous": {
+    "max": null,
+    "mean": null,
+    "median": null,
+    "min": null,
+    "n": 0
+  },
+  "qualified": 14,
+  "setting": "firm",
+  "sign_change": {
+    "max": null,
+    "mean": null,
+    "median": null,
+    "min": null,
+    "n": 0
+  },
+  "strict_loss": {
+    "max": null,
+    "mean": null,
+    "median": null,
+    "min": null,
+    "n": 0
+  },
+  "strict_reverse": {
+    "max": null,
+    "mean": null,
+    "median": null,
+    "min": null,
+    "n": 0
+  }
+}

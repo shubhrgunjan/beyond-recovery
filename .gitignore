@@ -19,3 +19,6 @@ dist/
 *.tar.gz
 .vercel
 .env*
+
+# Local export previews
+/tmp/pdfs/

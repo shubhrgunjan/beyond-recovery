@@ -1,0 +1,22 @@
+{
+  "notes": "Pose replay only. The three outer walls are hidden and handle color highlighted for display.",
+  "poses": {
+    "continue": {
+      "corner": "800a11070589dc7cd24e6d96452c90410d69b321f000e75b20a7908c8be0778f",
+      "resumed": "75740a3c181b5d94fcddd13b46da64dc4fcedf68a3e08940cd33d594864c71a6",
+      "straight": "75183dd8ac7fd25bc57cc1a3d15c293df7365e93a038f7f312dd960a0773f7ea"
+    },
+    "lateral_negative": {
+      "corner": "38465d2924436f5acf4acc8de272ae8012efb8531efbdccf26a9617c47afd9a7",
+      "resumed": "f90a98ce9c882be8ca09a4e9c60dfb0d93fd9981a05789cb92d812cc161298fb",
+      "straight": "485b5c494bc21b8275e632b985ab82929165154efb8b831230cc604bc0b2be42"
+    }
+  },
+  "script_sha256": "2441621e09ac1865fc423ee839d494518e4a58da21571ca595620021ebb8fb9f",
+  "sha256": "edf5bcafeb443931011b490877b0432773d22002b5f0ea614ffe9a67763ca484",
+  "view": [
+    180,
+    -18,
+    1.22
+  ]
+}

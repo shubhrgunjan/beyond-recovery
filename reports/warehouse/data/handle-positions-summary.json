@@ -1,0 +1,151 @@
+{
+  "descriptive": {
+    "by_outcome": {
+      "completed": {
+        "cases": 622,
+        "flagged": 10,
+        "flagged_starts": 9,
+        "starts": 20
+      },
+      "payload_dropped": {
+        "cases": 3,
+        "flagged": 0,
+        "flagged_starts": 0,
+        "starts": 3
+      },
+      "placement_failed": {
+        "cases": 2,
+        "flagged": 1,
+        "flagged_starts": 1,
+        "starts": 2
+      },
+      "robot_fell": {
+        "cases": 18,
+        "flagged": 0,
+        "flagged_starts": 0,
+        "starts": 11
+      },
+      "task_timeout": {
+        "cases": 3,
+        "flagged": 0,
+        "flagged_starts": 0,
+        "starts": 3
+      }
+    },
+    "delayed_drop_ids": [],
+    "delayed_drops": {
+      "cases": 0,
+      "flagged": 0,
+      "flagged_starts": 0,
+      "starts": 0
+    },
+    "n_total": 800,
+    "protocol": "be883d7893e465c75b12a684380a1eb41a1df0fd3bede022a05676e5140fc7d9",
+    "with_signal": {
+      "cases": 648,
+      "flagged": 11,
+      "flagged_starts": 10,
+      "starts": 20
+    }
+  },
+  "evaluation": {
+    "by_outcome": {
+      "completed": {
+        "cases": 530,
+        "flagged": 9,
+        "flagged_starts": 8,
+        "starts": 17
+      },
+      "payload_dropped": {
+        "cases": 3,
+        "flagged": 0,
+        "flagged_starts": 0,
+        "starts": 3
+      },
+      "placement_failed": {
+        "cases": 2,
+        "flagged": 1,
+        "flagged_starts": 1,
+        "starts": 2
+      },
+      "robot_fell": {
+        "cases": 16,
+        "flagged": 0,
+        "flagged_starts": 0,
+        "starts": 10
+      },
+      "task_timeout": {
+        "cases": 3,
+        "flagged": 0,
+        "flagged_starts": 0,
+        "starts": 3
+      }
+    },
+    "delayed_drop_ids": [],
+    "delayed_drops": {
+      "cases": 0,
+      "flagged": 0,
+      "flagged_starts": 0,
+      "starts": 0
+    },
+    "n_total": 680,
+    "protocol": "be883d7893e465c75b12a684380a1eb41a1df0fd3bede022a05676e5140fc7d9",
+    "with_signal": {
+      "cases": 554,
+      "flagged": 10,
+      "flagged_starts": 9,
+      "starts": 17
+    }
+  },
+  "timing": {
+    "by_outcome": {
+      "completed": {
+        "cases": 88,
+        "flagged": 5,
+        "flagged_starts": 1,
+        "starts": 1
+      },
+      "payload_dropped": {
+        "cases": 1,
+        "flagged": 1,
+        "flagged_starts": 1,
+        "starts": 1
+      },
+      "placement_failed": {
+        "cases": 0,
+        "flagged": 0,
+        "flagged_starts": 0,
+        "starts": 0
+      },
+      "robot_fell": {
+        "cases": 7,
+        "flagged": 1,
+        "flagged_starts": 1,
+        "starts": 1
+      },
+      "task_timeout": {
+        "cases": 1,
+        "flagged": 0,
+        "flagged_starts": 0,
+        "starts": 1
+      }
+    },
+    "delayed_drop_ids": [
+      "s001-1600-dry-nominal-near-04-+36-lateral_negative"
+    ],
+    "delayed_drops": {
+      "cases": 1,
+      "flagged": 1,
+      "flagged_starts": 1,
+      "starts": 1
+    },
+    "n_total": 140,
+    "protocol": "be883d7893e465c75b12a684380a1eb41a1df0fd3bede022a05676e5140fc7d9",
+    "with_signal": {
+      "cases": 97,
+      "flagged": 7,
+      "flagged_starts": 1,
+      "starts": 1
+    }
+  }
+}

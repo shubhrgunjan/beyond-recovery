@@ -1,0 +1,35 @@
+# Can a successful delivery hide a loss of options for the next disturbance?
+
+17 December 2026 UTC. New prospective comparison. The choice of loading pattern is informed by the six development trials on seed 200 at 800 Hz in protocol 13. All six completed. A 100 N pulse left about 34 mm of handle displacement after five seconds, and a 120 N pulse gave about 91 mm of displacement at 0.7 s. No repeated-load trials or outcomes on seeds 400–423 have been observed. This is a separate experiment with a fixed first exposure, paired histories and a later challenge. It does not extend the load range or change the single-incident selection rule of 13.
+
+## What would count as evidence?
+
+A robot may look as if it has recovered because it would still finish the entire task if left alone. Test whether it now has fewer ways to finish after another load. Require three observations on the same start and simulation rate for a strict example.
+
+1. With no second load, both the untouched and the previously loaded history finish the original delivery. The milestone must be reached carrying the crate.
+2. With a common second load, at least one of four commands below delivers on the untouched history.
+3. On the previously loaded history, none of the four commands delivers. Report the subset in which all four end in a fall or dropped cargo. Count the reverse and all intermediate cases too. The term “loss” is limited to the stated response set.
+
+The **primary measurement** is the change in the count of successful commands from zero first load to 100 N first load with ordinary grip, at the **later** milestone with a **100 N** second load. Report untouched minus previously loaded, so positive means loss. The **primary prevention comparison** is the delivery difference with ordinary walking between tightening after the first load and tightening after the second load at this same milestone and magnitude. Positive means earlier was better. Also show this timing contrast without a first load, no-second completion cost, and the difference between timing contrasts with and without prior loading.
+
+Report count, paired switches and the number of starts with a strict example at either and at both rates. Compare early and late at fixed second force using a difference of the two history contrasts. This measures an interaction with task position, including the turn. It cannot isolate elapsed time from gait, route geometry or progress. The 120 N challenge and earlier milestone are sensitivity checks. Keep all comparisons visible and label exploratory patterns. A fall in counts and a loss of *all* options are different findings. An ordinary trajectory that would have failed without the later pulse is a separate result.
+
+## Design
+
+Use 24 new pickup starts, seeds 400 through 423, each at 800 and 1,600 Hz with the same 50 Hz policy. As in 13, start from the original low-traction nominal pickup. Transfer at the near checkpoint to firm support and retain all dynamic state including time, controller and warm start. Check for west-tile interaction until the first load and verify the ordinary zero/zero terminal physical digest against the independent original parent. Retain all control failures. No replacements.
+
+For each seed use three separately shuffled assignments to six equally spaced threshold offsets in (0, 0.07) m, with each assignment balanced in groups of six starts. Use the same assignments at both rates and across histories. This controls the location of the challenge without imposing equal gait phase. Use the first policy boundary crossing each threshold in the indicated carry segment.
+
+- First exposure is northbound at y = 16.20 m plus the first offset. Apply either zero or 100 N downward to the box for 0.20 s, with a world Y torque of −0.13 times the load in N m. Use the same world wrench convention as 13.
+- Early second exposure is northbound at y = 16.84 m plus the second offset.
+- Late second exposure is eastbound at x = 0.30 m plus the third offset after the turn. This is a separate continuation of the same history without the early second exposure.
+
+The second exposure is 100 N or 120 N downward for 0.20 s. Its line of action is displaced 0.13 m to the left of the nominal travel direction from the instantaneous crate center of mass. Therefore the torque is in negative world Y for northbound travel and negative world X for eastbound travel. The line does not rotate with the crate. The torque and force model is an imposed simulator stress, with no assertion that a particular object would create it. Neither event applies a wrench to the robot.
+
+Cross each first-load condition with ordinary and immediately strengthened grip. Strengthening means the familiar half-second ramp from 0.65 to 0.90 after the pulse, maintained through carry until the original placement controller takes over. Each history is run with no second load to the original 900 s endpoint. Save the two exposure states and qualify them by repeating the unperturbed suffix from the first milestone, requiring exact agreement at the later milestone and at the terminal state. Verify that first-load arms share the same start and that the two hand policies match completely until the pulse ends.
+
+For the two histories retaining ordinary grip, test the four responses formed by crossing continue or two-second stop with unchanged grip or the half-second tightening ramp starting at the end of the second pulse. For the two previously tightened histories test the two movements while retaining the stronger grip. Compare these with the corresponding after-second tightening trials. All responses to a challenge must have identical full state before the challenge and through its last substep within the history. If the robot has already dropped its cargo or failed, it receives zero effective options. Distinguish from missing technical data. Check exposure timing, achieved impulses, motion and hand targets, actuator limits by actuator **name**, hand loading, support and penetration, progress, interval between events, and pre-challenge handle displacement and crate tilt. Compare the two milestones and retain the failures. Use the documented final placement and 3 s verification, including release, for every success.
+
+## Inference and scope
+
+Average rates within each paired start before summarizing. Give the complete roster, each rate and paired estimates with 20,000 bootstrap resamples over starts using NumPy seed 20261216 and a descriptive two-sided exact sign test of nonzero differences. Report worst-case bounds on the planned averages for missing starts using ±4 for option count, ±1 for binary success, and twice these for differences of contrasts. Include the conditional comparisons restricted to pairs that complete both histories without a second event. Do not count correlated forks, milestones, commands, exposures or rates as new starts. No global safety probability or general threshold can follow from this experiment. The intervention changes both grasp and gait. It estimates a total effect and cannot assign the mechanism to a specific finger, gait variable or support reaction.

@@ -1,0 +1,583 @@
+{
+  "contact": {
+    "both_contact": 70,
+    "both_failed": 12,
+    "both_success": 31,
+    "change_dx_m": {
+      "max": 0.03536545749560427,
+      "mean": 0.005295002218357367,
+      "median": 0.0002288695987343048,
+      "min": -0.00884511703403712,
+      "n": 70
+    },
+    "dry_only": 25,
+    "first_foot": {
+      "right_ankle_roll_link": 70
+    },
+    "low_only": 2,
+    "n": 70,
+    "same_contact": 70,
+    "same_post_push": 70,
+    "same_prefix": 70,
+    "supported_change_dx_m": {
+      "max": 0.03536545749560427,
+      "mean": 0.005295002218357367,
+      "median": 0.0002288695987343048,
+      "min": -0.00884511703403712,
+      "n": 70
+    },
+    "tile_s": {
+      "max": 0.62875,
+      "mean": 0.5220089285714286,
+      "median": 0.5009375,
+      "min": 0.45875,
+      "n": 70
+    }
+  },
+  "csv_sha256": "3d1de481c50db455adc7f8023374063cf48eb3155a9032bd574ce9390cb6ec54",
+  "designs": {
+    "protocol-01.md": "6ea6fc36be9829f53cccb2e72d43db2fda674033eb5306084f0e4385f54d4cb3",
+    "protocol-02.md": "d6b9b16c082205b12c2ee9f269844271bf93e5912b2092e64533bcc80100b529",
+    "protocol-03.md": "c0f8858e4fdd4e31a3120487432df7a0623a2e16d86b417e8f8b085415445d32",
+    "protocol-04.md": "0ecbd2936bb243bc30409f260fa8d1f5a96929b9108ecfe6d451610a219bc51f"
+  },
+  "diagnostic_plan": "616c392c07be53f5c76ad971a764793f7ffef9668bb9af9f05008121c71051ec",
+  "gates": 4,
+  "missing": [],
+  "parent_elapsed_s": {
+    "max": 470.9000000045415,
+    "mean": 470.0400000059734,
+    "median": 470.0400000059734,
+    "min": 469.1800000074054,
+    "n": 4
+  },
+  "parent_outcomes": {
+    "completed": 4
+  },
+  "parent_paths_identical": 2,
+  "parents": 4,
+  "profiles": {
+    "1600_dry": {
+      "any": 7,
+      "best_subsets_descriptive": {
+        "1": {
+          "actions": [
+            "lateral_escape"
+          ],
+          "count": 7
+        },
+        "2": {
+          "actions": [
+            "continue",
+            "stop"
+          ],
+          "count": 7
+        },
+        "3": {
+          "actions": [
+            "continue",
+            "stop",
+            "backstep"
+          ],
+          "count": 7
+        },
+        "4": {
+          "actions": [
+            "continue",
+            "stop",
+            "backstep",
+            "lateral_escape"
+          ],
+          "count": 7
+        },
+        "5": {
+          "actions": [
+            "continue",
+            "stop",
+            "backstep",
+            "lateral_escape",
+            "lateral_negative"
+          ],
+          "count": 7
+        }
+      },
+      "counts": [
+        5,
+        4,
+        4,
+        4,
+        2,
+        3,
+        4
+      ],
+      "fixed": {
+        "backstep": 5,
+        "continue": 5,
+        "lateral_escape": 7,
+        "lateral_negative": 4,
+        "stop": 5
+      },
+      "k": {
+        "max": 5.0,
+        "mean": 3.7142857142857144,
+        "median": 4.0,
+        "min": 2.0,
+        "n": 7
+      },
+      "n": 7,
+      "strict_zero": 0,
+      "vx": [
+        -0.1733819234870258,
+        -0.01666291898102299,
+        0.07149274239723812,
+        0.15358323827902665,
+        0.09675366600994263,
+        -0.038291912299011716,
+        -0.12225877203976517
+      ],
+      "x_m": [
+        -1.300825841249211,
+        -1.306919887992926,
+        -1.3038965068186974,
+        -1.2947200493950746,
+        -1.2827671033374388,
+        -1.2817008034728288,
+        -1.2886119019972542
+      ],
+      "y_m": [
+        14.241618369248549,
+        14.251875352354407,
+        14.26149221665589,
+        14.271143101901789,
+        14.281689344989761,
+        14.290726404383118,
+        14.300329497962215
+      ]
+    },
+    "1600_low": {
+      "any": 5,
+      "best_subsets_descriptive": {
+        "1": {
+          "actions": [
+            "stop"
+          ],
+          "count": 4
+        },
+        "2": {
+          "actions": [
+            "stop",
+            "backstep"
+          ],
+          "count": 5
+        },
+        "3": {
+          "actions": [
+            "continue",
+            "stop",
+            "backstep"
+          ],
+          "count": 5
+        },
+        "4": {
+          "actions": [
+            "continue",
+            "stop",
+            "backstep",
+            "lateral_escape"
+          ],
+          "count": 5
+        },
+        "5": {
+          "actions": [
+            "continue",
+            "stop",
+            "backstep",
+            "lateral_escape",
+            "lateral_negative"
+          ],
+          "count": 5
+        }
+      },
+      "counts": [
+        5,
+        3,
+        3,
+        0,
+        0,
+        1,
+        2
+      ],
+      "fixed": {
+        "backstep": 2,
+        "continue": 3,
+        "lateral_escape": 4,
+        "lateral_negative": 1,
+        "stop": 4
+      },
+      "k": {
+        "max": 5.0,
+        "mean": 2.0,
+        "median": 2.0,
+        "min": 0.0,
+        "n": 7
+      },
+      "n": 7,
+      "strict_zero": 2,
+      "vx": [
+        -0.1733819234870258,
+        -0.01666291898102299,
+        0.07149274239723812,
+        0.15358323827902665,
+        0.09675366600994263,
+        -0.038291912299011716,
+        -0.12225877203976517
+      ],
+      "x_m": [
+        -1.300825841249211,
+        -1.306919887992926,
+        -1.3038965068186974,
+        -1.2947200493950746,
+        -1.2827671033374388,
+        -1.2817008034728288,
+        -1.2886119019972542
+      ],
+      "y_m": [
+        14.241618369248549,
+        14.251875352354407,
+        14.26149221665589,
+        14.271143101901789,
+        14.281689344989761,
+        14.290726404383118,
+        14.300329497962215
+      ]
+    },
+    "800_dry": {
+      "any": 7,
+      "best_subsets_descriptive": {
+        "1": {
+          "actions": [
+            "stop"
+          ],
+          "count": 7
+        },
+        "2": {
+          "actions": [
+            "continue",
+            "stop"
+          ],
+          "count": 7
+        },
+        "3": {
+          "actions": [
+            "continue",
+            "stop",
+            "backstep"
+          ],
+          "count": 7
+        },
+        "4": {
+          "actions": [
+            "continue",
+            "stop",
+            "backstep",
+            "lateral_escape"
+          ],
+          "count": 7
+        },
+        "5": {
+          "actions": [
+            "continue",
+            "stop",
+            "backstep",
+            "lateral_escape",
+            "lateral_negative"
+          ],
+          "count": 7
+        }
+      },
+      "counts": [
+        4,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4
+      ],
+      "fixed": {
+        "backstep": 4,
+        "continue": 6,
+        "lateral_escape": 7,
+        "lateral_negative": 6,
+        "stop": 7
+      },
+      "k": {
+        "max": 5.0,
+        "mean": 4.285714285714286,
+        "median": 4.0,
+        "min": 4.0,
+        "n": 7
+      },
+      "n": 7,
+      "strict_zero": 0,
+      "vx": [
+        0.10692059151280738,
+        0.1773918148232905,
+        0.02653197095318821,
+        -0.07691770478699068,
+        -0.16395909331472144,
+        -0.0780105960691274,
+        0.03370035074860475
+      ],
+      "x_m": [
+        -1.3005800261986444,
+        -1.2884272637360432,
+        -1.281099628630946,
+        -1.2842319573626708,
+        -1.2941277982461,
+        -1.3058042758153074,
+        -1.3064206204045434
+      ],
+      "y_m": [
+        14.242379038059582,
+        14.252618538907466,
+        14.262260805247193,
+        14.271298054333924,
+        14.28135557163317,
+        14.292417193715144,
+        14.302016279335602
+      ]
+    },
+    "800_low": {
+      "any": 7,
+      "best_subsets_descriptive": {
+        "1": {
+          "actions": [
+            "stop"
+          ],
+          "count": 7
+        },
+        "2": {
+          "actions": [
+            "continue",
+            "stop"
+          ],
+          "count": 7
+        },
+        "3": {
+          "actions": [
+            "continue",
+            "stop",
+            "backstep"
+          ],
+          "count": 7
+        },
+        "4": {
+          "actions": [
+            "continue",
+            "stop",
+            "backstep",
+            "lateral_escape"
+          ],
+          "count": 7
+        },
+        "5": {
+          "actions": [
+            "continue",
+            "stop",
+            "backstep",
+            "lateral_escape",
+            "lateral_negative"
+          ],
+          "count": 7
+        }
+      },
+      "counts": [
+        1,
+        4,
+        2,
+        3,
+        3,
+        2,
+        4
+      ],
+      "fixed": {
+        "backstep": 3,
+        "continue": 1,
+        "lateral_escape": 2,
+        "lateral_negative": 6,
+        "stop": 7
+      },
+      "k": {
+        "max": 4.0,
+        "mean": 2.7142857142857144,
+        "median": 3.0,
+        "min": 1.0,
+        "n": 7
+      },
+      "n": 7,
+      "strict_zero": 0,
+      "vx": [
+        0.10692059151280738,
+        0.1773918148232905,
+        0.02653197095318821,
+        -0.07691770478699068,
+        -0.16395909331472144,
+        -0.0780105960691274,
+        0.03370035074860475
+      ],
+      "x_m": [
+        -1.3005800261986444,
+        -1.2884272637360432,
+        -1.281099628630946,
+        -1.2842319573626708,
+        -1.2941277982461,
+        -1.3058042758153074,
+        -1.3064206204045434
+      ],
+      "y_m": [
+        14.242379038059582,
+        14.252618538907466,
+        14.262260805247193,
+        14.271298054333924,
+        14.28135557163317,
+        14.292417193715144,
+        14.302016279335602
+      ]
+    }
+  },
+  "progress": {
+    "empty_arrivals": [],
+    "ever_fall": 48,
+    "failed": 51,
+    "force_before_threshold": 0,
+    "force_outliers": 4,
+    "n": 140,
+    "outcomes": {
+      "completed": 89,
+      "payload_dropped": 13,
+      "placement_failed": 0,
+      "robot_fell": 37,
+      "task_timeout": 1
+    },
+    "peak_n": 271130.88380124164,
+    "progress_s": {
+      "false_negative": 0,
+      "false_positive": 30,
+      "false_positive_outcomes": {
+        "payload_dropped": 7,
+        "robot_fell": 22,
+        "task_timeout": 1
+      },
+      "signal_time_s": {
+        "max": 49.36,
+        "mean": 7.691260504201681,
+        "median": 7.88,
+        "min": 1.7,
+        "n": 119
+      },
+      "signaled": 119,
+      "true_negative": 21,
+      "true_positive": 89
+    },
+    "separated": 23,
+    "sustained_s": {
+      "false_negative": 1,
+      "false_positive": 9,
+      "false_positive_outcomes": {
+        "payload_dropped": 1,
+        "robot_fell": 7,
+        "task_timeout": 1
+      },
+      "signal_time_s": {
+        "max": 50.36,
+        "mean": 9.895876288659794,
+        "median": 9.86,
+        "min": 2.82,
+        "n": 97
+      },
+      "signaled": 97,
+      "true_negative": 42,
+      "true_positive": 88
+    }
+  },
+  "rules": {
+    "dry": {
+      "all": {
+        "action": "lateral_escape",
+        "n": 14,
+        "predicted_k": 4,
+        "successes": {
+          "backstep": 9,
+          "continue": 11,
+          "lateral_escape": 14,
+          "lateral_negative": 10,
+          "stop": 12
+        }
+      },
+      "negative": {
+        "action": "lateral_escape",
+        "n": 7,
+        "predicted_k": 4,
+        "successes": {
+          "backstep": 5,
+          "continue": 6,
+          "lateral_escape": 7,
+          "lateral_negative": 5,
+          "stop": 5
+        }
+      },
+      "nonnegative": {
+        "action": "stop",
+        "n": 7,
+        "predicted_k": 4,
+        "successes": {
+          "backstep": 4,
+          "continue": 5,
+          "lateral_escape": 7,
+          "lateral_negative": 5,
+          "stop": 7
+        }
+      }
+    },
+    "low": {
+      "all": {
+        "action": "stop",
+        "n": 14,
+        "predicted_k": 2.357142857142857,
+        "successes": {
+          "backstep": 5,
+          "continue": 4,
+          "lateral_escape": 6,
+          "lateral_negative": 7,
+          "stop": 11
+        }
+      },
+      "negative": {
+        "action": "stop",
+        "n": 7,
+        "predicted_k": 2.7142857142857144,
+        "successes": {
+          "backstep": 4,
+          "continue": 2,
+          "lateral_escape": 3,
+          "lateral_negative": 4,
+          "stop": 6
+        }
+      },
+      "nonnegative": {
+        "action": "stop",
+        "n": 7,
+        "predicted_k": 2,
+        "successes": {
+          "backstep": 1,
+          "continue": 2,
+          "lateral_escape": 3,
+          "lateral_negative": 3,
+          "stop": 5
+        }
+      }
+    }
+  },
+  "unique_outcomes": 140
+}

@@ -1,5 +1,17 @@
 # Beyond Recovery
 
+## Warehouse delivery study · December 2026
+
+[Plain-language overview](reports/warehouse/README.md) · [Read the illustrated report](output/pdf/beyond-recovery-evidence.pdf) · [Repaired-floor comparison](reports/warehouse/SUPPORT.md) · [Original 20 starts](reports/warehouse/REPLICATION.md) · [Intervention timing](reports/warehouse/INTERVENTION.md) · [Contact audit](reports/warehouse/CONTACT.md) · [Reproduce](studies/warehouse/README.md)
+
+**Changing the contact model turned 223 deliveries out of 400 into 400 out of 400.** The original difference between low and high traction disappeared. This rules out interpreting the original failures as evidence of a general loss of recovery options on slippery tiles.
+
+On one simulated G1 delivery, tightening the fingers at first progress saved all five responses. Waiting a second left one. The robot appeared more upright while its choices shrank. In this example a toe had become trapped under a simulated tile. Extending the tile bases alone turned the original drop into a delivery. The later tests describe a particular damaged grasp. [Watch the original replay](reports/warehouse/media/beyond-recovery-delayed-drop.mp4) or inspect the [matched follow-ups](reports/warehouse/DELAYED.md), [timing survey](reports/warehouse/TIMING.md), [archive audit](reports/warehouse/AUDIT.md) and [research context](reports/warehouse/RELATED.md).
+
+The December reports, compact tables and checks are in this repository. [See the two-jolt study and build criteria](studies/warehouse/decision.md). They use the TwinBench G1-43 model, GEAR-WBC lower-body policy and simulation-state arm control on AGX Thor. The November endurance results and public links below describe earlier work.
+
+## Earlier public baseline
+
 [Public research site](https://beyond-recovery.vercel.app) · [Full report](https://beyond-recovery.vercel.app/report/) · [Data and downloads](https://beyond-recovery.vercel.app/downloads/) · [Raw research release](https://github.com/shubhrgunjan/beyond-recovery/releases/tag/research-2026-11-15) · [Live simulator](https://beyond-recovery.vercel.app/lab)
 
 The public site is static and remains readable independently of Thor. The shared live lab runs native physics on AGX Thor through a Cloudflare Quick Tunnel. Its availability depends on Thor and the tunnel staying online; restarting the tunnel changes its address. Publication settings live in [deployment/public.json](deployment/public.json).

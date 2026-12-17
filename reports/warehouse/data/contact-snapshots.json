@@ -1,0 +1,353 @@
+{
+  "continue": {
+    "corner": {
+      "after_push_s": 35.44,
+      "body_deg": 7.102331855572594,
+      "contacts": [
+        {
+          "crate_part": "cargo_left_handle_0",
+          "normal_n": 4.674393489939329,
+          "other": "left_hand_thumb_1_link"
+        },
+        {
+          "crate_part": "cargo_left_handle_0",
+          "normal_n": 22.380254227053474,
+          "other": "left_wrist_yaw_link"
+        },
+        {
+          "crate_part": "cargo_left_handle_2",
+          "normal_n": 5.4269831772391655,
+          "other": "left_hand_thumb_2_link"
+        },
+        {
+          "crate_part": "cargo_right_handle_0",
+          "normal_n": 21.474221656696763,
+          "other": "right_wrist_yaw_link"
+        },
+        {
+          "crate_part": "cargo_right_handle_2",
+          "normal_n": 3.3603829132973075,
+          "other": "right_hand_thumb_2_link"
+        }
+      ],
+      "digest": "800a11070589dc7cd24e6d96452c90410d69b321f000e75b20a7908c8be0778f",
+      "handle_in_palm_m": [
+        [
+          -0.02893564579432154,
+          -0.030250748466789955,
+          0.03379806222809821
+        ],
+        [
+          -0.029746235554183834,
+          0.029398439001012917,
+          0.03418783918421232
+        ]
+      ],
+      "progress_m": 33.602312144469394,
+      "shift_m": [
+        0.0007112044677919994,
+        0.0003742751646732649
+      ]
+    },
+    "resumed": {
+      "after_push_s": 8.58,
+      "body_deg": 5.492163059261314,
+      "contacts": [
+        {
+          "crate_part": "cargo_left_handle_0",
+          "normal_n": 1.494253573056696,
+          "other": "left_hand_thumb_1_link"
+        },
+        {
+          "crate_part": "cargo_left_handle_0",
+          "normal_n": 24.103497296468724,
+          "other": "left_wrist_yaw_link"
+        },
+        {
+          "crate_part": "cargo_left_handle_2",
+          "normal_n": 5.532072912597289,
+          "other": "left_hand_thumb_2_link"
+        },
+        {
+          "crate_part": "cargo_right_handle_0",
+          "normal_n": 18.482831548015483,
+          "other": "right_wrist_yaw_link"
+        },
+        {
+          "crate_part": "cargo_right_handle_2",
+          "normal_n": 4.082261518899522,
+          "other": "right_hand_thumb_2_link"
+        }
+      ],
+      "digest": "75740a3c181b5d94fcddd13b46da64dc4fcedf68a3e08940cd33d594864c71a6",
+      "handle_in_palm_m": [
+        [
+          -0.029276102177335953,
+          -0.029994364444132213,
+          0.033585694478985025
+        ],
+        [
+          -0.029537642454668906,
+          0.029720771490048526,
+          0.03391107281595907
+        ]
+      ],
+      "progress_m": 30.702036968206976,
+      "shift_m": [
+        0.00033562688151539947,
+        0.0006148009597108764
+      ]
+    },
+    "straight": {
+      "after_push_s": 19.04,
+      "body_deg": 4.9867981073986565,
+      "contacts": [
+        {
+          "crate_part": "cargo_left_handle_0",
+          "normal_n": 2.962774640693975,
+          "other": "left_hand_thumb_1_link"
+        },
+        {
+          "crate_part": "cargo_left_handle_0",
+          "normal_n": 23.90523434459397,
+          "other": "left_wrist_yaw_link"
+        },
+        {
+          "crate_part": "cargo_left_handle_2",
+          "normal_n": 5.146554675240046,
+          "other": "left_hand_thumb_2_link"
+        },
+        {
+          "crate_part": "cargo_right_handle_0",
+          "normal_n": 19.732085299372482,
+          "other": "right_wrist_yaw_link"
+        },
+        {
+          "crate_part": "cargo_right_handle_2",
+          "normal_n": 3.5943622260429544,
+          "other": "right_hand_thumb_2_link"
+        }
+      ],
+      "digest": "75183dd8ac7fd25bc57cc1a3d15c293df7365e93a038f7f312dd960a0773f7ea",
+      "handle_in_palm_m": [
+        [
+          -0.02943582073609977,
+          -0.029974337804735372,
+          0.033763348226726206
+        ],
+        [
+          -0.02986281195355618,
+          0.029580882246529883,
+          0.03415494019847345
+        ]
+      ],
+      "progress_m": 32.00138157137437,
+      "shift_m": [
+        0.0001451782525362928,
+        0.00020818030634294288
+      ]
+    }
+  },
+  "lateral_negative": {
+    "corner": {
+      "after_push_s": 77.86,
+      "body_deg": 7.688201597551167,
+      "contacts": [
+        {
+          "crate_part": "cargo_left_handle_0",
+          "normal_n": 18.11510395023134,
+          "other": "left_elbow_link"
+        },
+        {
+          "crate_part": "cargo_right_handle_0",
+          "normal_n": 8.165363670374504,
+          "other": "right_wrist_yaw_link"
+        },
+        {
+          "crate_part": "crate",
+          "normal_n": 4.8274371457159235,
+          "other": "right_wrist_pitch_link"
+        },
+        {
+          "crate_part": "crate",
+          "normal_n": 14.108095826523662,
+          "other": "right_wrist_roll_link"
+        }
+      ],
+      "digest": "38465d2924436f5acf4acc8de272ae8012efb8531efbdccf26a9617c47afd9a7",
+      "handle_in_palm_m": [
+        [
+          -0.12079341122081302,
+          -0.06202661470122326,
+          0.012708420401597633
+        ],
+        [
+          0.026281864429083018,
+          -0.012615553854966852,
+          0.056427892900703026
+        ]
+      ],
+      "progress_m": 33.601063780692186,
+      "shift_m": [
+        0.09895496156068663,
+        0.07382958698821708
+      ]
+    },
+    "resumed": {
+      "after_push_s": 50.58,
+      "body_deg": 5.2236877745585195,
+      "contacts": [
+        {
+          "crate_part": "cargo_left_handle_0",
+          "normal_n": 7.732126827428154,
+          "other": "left_hand_index_0_link"
+        },
+        {
+          "crate_part": "cargo_left_handle_0",
+          "normal_n": 13.731986510560898,
+          "other": "left_hand_thumb_0_link"
+        },
+        {
+          "crate_part": "cargo_left_handle_2",
+          "normal_n": 5.061902572055125,
+          "other": "left_hand_thumb_2_link"
+        },
+        {
+          "crate_part": "cargo_right_handle_0",
+          "normal_n": 6.728835442316725,
+          "other": "right_hand_index_0_link"
+        },
+        {
+          "crate_part": "cargo_right_handle_2",
+          "normal_n": 4.0242189770311665,
+          "other": "right_hand_index_1_link"
+        },
+        {
+          "crate_part": "crate",
+          "normal_n": 2.9189247333859787,
+          "other": "right_hand_thumb_2_link"
+        }
+      ],
+      "digest": "f90a98ce9c882be8ca09a4e9c60dfb0d93fd9981a05789cb92d812cc161298fb",
+      "handle_in_palm_m": [
+        [
+          -0.03723489097013697,
+          -0.036352932533413845,
+          0.032634731886373676
+        ],
+        [
+          0.02584877121578457,
+          -0.012153035216311349,
+          0.06304521092623756
+        ]
+      ],
+      "progress_m": 30.700252648913125,
+      "shift_m": [
+        0.010047086046946587,
+        0.07550734767758875
+      ]
+    },
+    "straight": {
+      "after_push_s": 61.06,
+      "body_deg": 6.321023891839907,
+      "contacts": [
+        {
+          "crate_part": "cargo_left_handle_0",
+          "normal_n": 12.82208059082864,
+          "other": "left_elbow_link"
+        },
+        {
+          "crate_part": "cargo_left_handle_2",
+          "normal_n": 1.3995165245030838,
+          "other": "left_hand_thumb_2_link"
+        },
+        {
+          "crate_part": "cargo_right_handle_0",
+          "normal_n": 6.225131184522492,
+          "other": "right_hand_index_0_link"
+        },
+        {
+          "crate_part": "cargo_right_handle_2",
+          "normal_n": 5.037847012775158,
+          "other": "right_hand_index_1_link"
+        },
+        {
+          "crate_part": "crate",
+          "normal_n": 0.8931454483937467,
+          "other": "right_hand_thumb_1_link"
+        },
+        {
+          "crate_part": "crate",
+          "normal_n": 6.2546862017410465,
+          "other": "right_hand_thumb_2_link"
+        },
+        {
+          "crate_part": "crate",
+          "normal_n": 2.3815615191599595,
+          "other": "right_wrist_pitch_link"
+        }
+      ],
+      "digest": "485b5c494bc21b8275e632b985ab82929165154efb8b831230cc604bc0b2be42",
+      "handle_in_palm_m": [
+        [
+          -0.09355349386459444,
+          -0.05350261242286727,
+          0.04329551008791273
+        ],
+        [
+          0.031175221915122182,
+          -0.02072007026211798,
+          0.05579080065653968
+        ]
+      ],
+      "progress_m": 32.00114861358024,
+      "shift_m": [
+        0.06884578907439956,
+        0.08214698127491038
+      ]
+    }
+  },
+  "pre_push": {
+    "body_deg": 4.808024655178623,
+    "contacts": [
+      {
+        "crate_part": "cargo_left_handle_0",
+        "normal_n": 2.6428103163465364,
+        "other": "left_hand_thumb_1_link"
+      },
+      {
+        "crate_part": "cargo_left_handle_0",
+        "normal_n": 23.783454053441815,
+        "other": "left_wrist_yaw_link"
+      },
+      {
+        "crate_part": "cargo_left_handle_2",
+        "normal_n": 5.242636072662396,
+        "other": "left_hand_thumb_2_link"
+      },
+      {
+        "crate_part": "cargo_right_handle_0",
+        "normal_n": 19.365121864026015,
+        "other": "right_wrist_yaw_link"
+      },
+      {
+        "crate_part": "cargo_right_handle_2",
+        "normal_n": 3.6100205871858506,
+        "other": "right_hand_thumb_2_link"
+      }
+    ],
+    "handle_in_palm_m": [
+      [
+        -0.029574424534927594,
+        -0.029945244692189926,
+        0.033731421705424855
+      ],
+      [
+        -0.03006631019335848,
+        0.029592200416124544,
+        0.03419735959714238
+      ]
+    ]
+  },
+  "pre_push_digest": "98eec24250856fbf6b6f771b5a5efc05671110778ed9574dd81d16f1cca58482"
+}

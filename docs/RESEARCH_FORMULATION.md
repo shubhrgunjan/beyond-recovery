@@ -1,5 +1,13 @@
 # Research formulation after baseline characterization
 
+> **Contact warning.** A [physics audit](../reports/warehouse/CONTACT.md) found that a foot could penetrate a thin tile and be squeezed between its underside and the floor. These original replays describe that simulator. The tile results cannot establish how a real change in traction affects recovery.
+
+The [December delivery study](../studies/warehouse/README.md) tests this formulation using native G1 carry states. It keeps three quantities separate. The count of successful commands describes the tested choices. The existence of any successful choice is an upper bound for a selector. The outcome of a fixed response measures what a prescribed rule can actually deliver. The [case study](../reports/warehouse/TIMING.md) also measures how long a robot can keep walking before a delayed cargo loss.
+
+The [preventive comparison](../studies/warehouse/protocol-06.md) branches from the same upstream state, changes the approach, verifies unpushed completion and tests a shared disturbance position. It records the total effect of the approach including any gait and time changes. It leaves the original physics, release requirement and mission deadline in place. The related [prior work](../reports/warehouse/RELATED.md) helps identify what further evidence a learning claim would need.
+
+## Original formulation
+
 The current system measures controller-specific task continuation. It does not yet learn to preserve recovery options or establish physical viability.
 
 Let `z = (physical state, task state, controller memory)` be the state. Task state includes the current subgoal, elapsed budget and any carried-object/contact commitments. Controller memory matters: identical joint poses do not imply identical responses from a history-conditioned policy. In hardware, `z` would be a belief with state and model uncertainty.

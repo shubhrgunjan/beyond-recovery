@@ -1,0 +1,10 @@
+# Preserve the source bytes that identify experimental runs and locked predictions.
+studies/warehouse/*.py text eol=lf
+studies/warehouse/*.md text eol=lf
+reports/warehouse/data/* -text
+reports/warehouse/evidence/*.json -text
+reports/warehouse/evidence/pilot.csv -text whitespace=cr-at-eol
+# A patch uses a single space to mark blank context lines. SVG paths come from Matplotlib.
+reports/warehouse/evidence/*.patch -text whitespace=-blank-at-eol
+reports/warehouse/figures/*.svg linguist-generated=true whitespace=-blank-at-eol
+output/pdf/*.pdf binary

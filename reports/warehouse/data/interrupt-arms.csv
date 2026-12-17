@@ -1,0 +1,13 @@
+mark,scale,grip,after_push_s,k,max_shift_m,body_deg,duration_mean_s,shift_1s_m,continue,stop,backstep,lateral_escape,lateral_negative
+resumed,half,unchanged,50.58,0,0.07421865995489316,,5.736,0.07342556077522405,payload_dropped,payload_dropped,payload_dropped,payload_dropped,payload_dropped
+resumed,half,flexion,50.58,0,0.07421865995489316,,7.336,0.07759023424828392,payload_dropped,payload_dropped,payload_dropped,payload_dropped,payload_dropped
+resumed,full,unchanged,50.58,0,0.07421865995489316,,3.94,0.0740900090222266,payload_dropped,payload_dropped,payload_dropped,payload_dropped,payload_dropped
+resumed,full,flexion,50.58,0,0.07421865995489316,,5.404,0.07716694691734392,payload_dropped,payload_dropped,payload_dropped,payload_dropped,payload_dropped
+straight,half,unchanged,61.06,0,0.08216004316373926,,11.088000000000001,0.08812499048950674,payload_dropped,payload_dropped,payload_dropped,payload_dropped,payload_dropped
+straight,half,flexion,61.06,0,0.08216004316373926,,9.808,0.08211846150446449,payload_dropped,payload_dropped,payload_dropped,payload_dropped,payload_dropped
+straight,full,unchanged,61.06,0,0.08216004316373926,,13.292,0.08650925468757283,payload_dropped,payload_dropped,payload_dropped,payload_dropped,payload_dropped
+straight,full,flexion,61.06,0,0.08216004316373926,,28.204,0.08127769673237543,payload_dropped,payload_dropped,payload_dropped,payload_dropped,payload_dropped
+corner,half,unchanged,77.86,0,0.09966437858565226,,4.068,0.10100099146090571,payload_dropped,payload_dropped,payload_dropped,payload_dropped,payload_dropped
+corner,half,flexion,77.86,0,0.09966437858565226,,4.144,0.10099913551614614,payload_dropped,payload_dropped,payload_dropped,payload_dropped,payload_dropped
+corner,full,unchanged,77.86,0,0.09966437858565226,,3.116,0.10258394694619727,payload_dropped,payload_dropped,payload_dropped,payload_dropped,payload_dropped
+corner,full,flexion,77.86,0,0.09966437858565226,,3.196,0.10258837701911079,payload_dropped,payload_dropped,payload_dropped,payload_dropped,payload_dropped

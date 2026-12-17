@@ -1,0 +1,57 @@
+{
+  "evidence": {
+    "development-actions.csv": "fda26c57ead71e0c3dc4f3d6301bc7afbe8ab5cf68a4f3555a56653dbab8b36a",
+    "development-scores.csv": "a93d5aa01fc4ed314a372f8d23902be875b55e1c527c1f34d6ae6980043ee569",
+    "development-setups.csv": "531865ead0c8efad7719f5b1759d2bc8b729190da983370035cd26e53f01e832"
+  },
+  "plan_sha256": "00868fd999cca85805f69af0dc299fb9dc22e2bc9d465df5ab36218e9fec74a0",
+  "protocol_sha256": "397f3dc2c5bbff6b305661f88f5838abf667ed8c0a44e84e44ef789a40dba67c",
+  "selection": "pace",
+  "source_sha256": "020c34b3fcadd26ada7f7ddab64e780cd31960ccc504210b600c7cf25eadbdcd",
+  "table": {
+    "clearance": {
+      "eligible": true,
+      "mean_k": 2.0833333333333335,
+      "mean_s": 470.6500000059868,
+      "min_rate": 1.6666666666666667,
+      "rate_means": [
+        2.5,
+        1.6666666666666667
+      ],
+      "stop": 8
+    },
+    "grip": {
+      "eligible": true,
+      "mean_k": 1.9166666666666667,
+      "mean_s": 468.5866666726084,
+      "min_rate": 1.5,
+      "rate_means": [
+        2.3333333333333335,
+        1.5
+      ],
+      "stop": 8
+    },
+    "ordinary": {
+      "eligible": true,
+      "mean_k": 2.25,
+      "mean_s": 470.4516666726491,
+      "min_rate": 1.8333333333333333,
+      "rate_means": [
+        2.6666666666666665,
+        1.8333333333333333
+      ],
+      "stop": 7
+    },
+    "pace": {
+      "eligible": true,
+      "mean_k": 2.5,
+      "mean_s": 475.94000000610225,
+      "min_rate": 1.8333333333333333,
+      "rate_means": [
+        3.1666666666666665,
+        1.8333333333333333
+      ],
+      "stop": 8
+    }
+  }
+}

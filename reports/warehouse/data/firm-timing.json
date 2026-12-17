@@ -1,0 +1,329 @@
+{
+  "all": {
+    "completed": 140,
+    "early_opposed": 0,
+    "early_shared": 0,
+    "force_error_n": 2.7284841053187847e-12,
+    "inverted": 0,
+    "loaded": 140,
+    "n": 140,
+    "opposed": 0,
+    "outcomes": {
+      "completed": 140
+    },
+    "peak_before_fall": {
+      "max": 4790.165192137669,
+      "mean": 1520.2871875329959,
+      "median": 1271.904750594546,
+      "min": 531.1184643280272,
+      "n": 140
+    },
+    "penetration_m": {
+      "max": 0.004412329519564793,
+      "mean": 0.0018615242203578813,
+      "median": 0.001668570634387744,
+      "min": 0.0005432521827567994,
+      "n": 140
+    },
+    "progressed_then_failed": 0,
+    "shared": 0,
+    "successes": {
+      "backstep": 28,
+      "continue": 28,
+      "lateral_escape": 28,
+      "lateral_negative": 28,
+      "stop": 28
+    },
+    "sustained_then_failed": 0
+  },
+  "change": {
+    "max": 0.0,
+    "mean": -1.6428571428571428,
+    "median": -1.5,
+    "min": -4.0,
+    "n": 14
+  },
+  "controls": 28,
+  "difference": {
+    "max": 0.0,
+    "mean": 0.0,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 14
+  },
+  "groups": {
+    "dry": {
+      "any": 14,
+      "by_rate": {
+        "1600": {
+          "completed": 35,
+          "early_opposed": 0,
+          "early_shared": 0,
+          "force_error_n": 2.0463630789890885e-12,
+          "inverted": 0,
+          "loaded": 35,
+          "n": 35,
+          "opposed": 0,
+          "outcomes": {
+            "completed": 35
+          },
+          "peak_before_fall": {
+            "max": 4215.474468808505,
+            "mean": 1661.946609471058,
+            "median": 1239.1735216853403,
+            "min": 626.2166218151997,
+            "n": 35
+          },
+          "penetration_m": {
+            "max": 0.0037041969510639384,
+            "mean": 0.0016294239878936001,
+            "median": 0.0012700629311047191,
+            "min": 0.0007165688076824382,
+            "n": 35
+          },
+          "progressed_then_failed": 0,
+          "shared": 0,
+          "successes": {
+            "backstep": 7,
+            "continue": 7,
+            "lateral_escape": 7,
+            "lateral_negative": 7,
+            "stop": 7
+          },
+          "sustained_then_failed": 0
+        },
+        "800": {
+          "completed": 35,
+          "early_opposed": 0,
+          "early_shared": 0,
+          "force_error_n": 2.7284841053187847e-12,
+          "inverted": 0,
+          "loaded": 35,
+          "n": 35,
+          "opposed": 0,
+          "outcomes": {
+            "completed": 35
+          },
+          "peak_before_fall": {
+            "max": 4790.165192137669,
+            "mean": 1557.2252363448606,
+            "median": 1154.0036720614644,
+            "min": 657.8963582887012,
+            "n": 35
+          },
+          "penetration_m": {
+            "max": 0.004412329519564793,
+            "mean": 0.0016900347593980997,
+            "median": 0.0013893668490624787,
+            "min": 0.0005432521827567994,
+            "n": 35
+          },
+          "progressed_then_failed": 0,
+          "shared": 0,
+          "successes": {
+            "backstep": 7,
+            "continue": 7,
+            "lateral_escape": 7,
+            "lateral_negative": 7,
+            "stop": 7
+          },
+          "sustained_then_failed": 0
+        }
+      },
+      "completed": 70,
+      "early_opposed": 0,
+      "early_shared": 0,
+      "force_error_n": 2.7284841053187847e-12,
+      "gained": 14,
+      "inverted": 0,
+      "legacy": 56,
+      "loaded": 70,
+      "lost": 0,
+      "n": 70,
+      "opposed": 0,
+      "outcomes": {
+        "completed": 70
+      },
+      "peak_before_fall": {
+        "max": 4790.165192137669,
+        "mean": 1609.5859229079595,
+        "median": 1169.2063678424947,
+        "min": 626.2166218151997,
+        "n": 70
+      },
+      "penetration_m": {
+        "max": 0.004412329519564793,
+        "mean": 0.00165972937364585,
+        "median": 0.00132323653415103,
+        "min": 0.0005432521827567994,
+        "n": 70
+      },
+      "progressed_then_failed": 0,
+      "same_contact_time": 70,
+      "same_prefix": 70,
+      "shared": 0,
+      "states": 14,
+      "successes": {
+        "backstep": 14,
+        "continue": 14,
+        "lateral_escape": 14,
+        "lateral_negative": 14,
+        "stop": 14
+      },
+      "sustained_then_failed": 0
+    },
+    "low": {
+      "any": 14,
+      "by_rate": {
+        "1600": {
+          "completed": 35,
+          "early_opposed": 0,
+          "early_shared": 0,
+          "force_error_n": 2.2737367544323206e-12,
+          "inverted": 0,
+          "loaded": 35,
+          "n": 35,
+          "opposed": 0,
+          "outcomes": {
+            "completed": 35
+          },
+          "peak_before_fall": {
+            "max": 2992.2100289113746,
+            "mean": 1537.7973987740952,
+            "median": 1558.9725265651996,
+            "min": 604.4398400745939,
+            "n": 35
+          },
+          "penetration_m": {
+            "max": 0.0036979289548860718,
+            "mean": 0.0021061283857598573,
+            "median": 0.001883403987560174,
+            "min": 0.0011073871870409075,
+            "n": 35
+          },
+          "progressed_then_failed": 0,
+          "shared": 0,
+          "successes": {
+            "backstep": 7,
+            "continue": 7,
+            "lateral_escape": 7,
+            "lateral_negative": 7,
+            "stop": 7
+          },
+          "sustained_then_failed": 0
+        },
+        "800": {
+          "completed": 35,
+          "early_opposed": 0,
+          "early_shared": 0,
+          "force_error_n": 1.5916157281026244e-12,
+          "inverted": 0,
+          "loaded": 35,
+          "n": 35,
+          "opposed": 0,
+          "outcomes": {
+            "completed": 35
+          },
+          "peak_before_fall": {
+            "max": 2715.2141851737597,
+            "mean": 1324.1795055419698,
+            "median": 1037.5945554576426,
+            "min": 531.1184643280272,
+            "n": 35
+          },
+          "penetration_m": {
+            "max": 0.004046526379037482,
+            "mean": 0.002020509748379968,
+            "median": 0.0018397868039112348,
+            "min": 0.0006784214585792208,
+            "n": 35
+          },
+          "progressed_then_failed": 0,
+          "shared": 0,
+          "successes": {
+            "backstep": 7,
+            "continue": 7,
+            "lateral_escape": 7,
+            "lateral_negative": 7,
+            "stop": 7
+          },
+          "sustained_then_failed": 0
+        }
+      },
+      "completed": 70,
+      "early_opposed": 0,
+      "early_shared": 0,
+      "force_error_n": 2.2737367544323206e-12,
+      "gained": 37,
+      "inverted": 0,
+      "legacy": 33,
+      "loaded": 70,
+      "lost": 0,
+      "n": 70,
+      "opposed": 0,
+      "outcomes": {
+        "completed": 70
+      },
+      "peak_before_fall": {
+        "max": 2992.2100289113746,
+        "mean": 1430.9884521580325,
+        "median": 1440.9446333431765,
+        "min": 531.1184643280272,
+        "n": 70
+      },
+      "penetration_m": {
+        "max": 0.004046526379037482,
+        "mean": 0.0020633190670699126,
+        "median": 0.0018434581737628635,
+        "min": 0.0006784214585792208,
+        "n": 70
+      },
+      "progressed_then_failed": 0,
+      "same_contact_time": 70,
+      "same_prefix": 70,
+      "shared": 0,
+      "states": 14,
+      "successes": {
+        "backstep": 14,
+        "continue": 14,
+        "lateral_escape": 14,
+        "lateral_negative": 14,
+        "stop": 14
+      },
+      "sustained_then_failed": 0
+    }
+  },
+  "missing": [],
+  "mode": "timing",
+  "paired_states": 14,
+  "previous": {
+    "max": 4.0,
+    "mean": 1.6428571428571428,
+    "median": 1.5,
+    "min": 0.0,
+    "n": 14
+  },
+  "qualified": 28,
+  "setting": "firm",
+  "sign_change": {
+    "max": 0.0,
+    "mean": 0.0,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 14
+  },
+  "strict_loss": {
+    "max": 0.0,
+    "mean": 0.0,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 14
+  },
+  "strict_reverse": {
+    "max": 0.0,
+    "mean": 0.0,
+    "median": 0.0,
+    "min": 0.0,
+    "n": 14
+  }
+}
